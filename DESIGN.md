@@ -61,3 +61,6 @@ Sélecteur compact des chapitres, navigation secondaire active, missions futures
 
 ## v0.31.1 — Finitions du carnet de route
 Libellés singulier/pluriel, état de la case de mission explicite, message vide adapté au filtre, cadenas vectoriels monochromes et espacements ciblés de la fiche. Aucun changement de données, sauvegarde ou protection anti-spoiler. Tests sur iPad à effectuer.
+
+## v0.32.0 — Cinematic Character Journal
+Vue d’ensemble uniquement : portraits existants intégrés, objectifs explicites, synthèses relation et finances, navigation harmonisée. Aucun changement de données, historique, progression ou anti-spoiler. Validation visuelle et fonctionnelle sur iPad requise.

@@ -99,10 +99,10 @@ html[data-view=accueil] .sidebar .wordmark{visibility:hidden}
 /* v0.30.5 — Ambrosia artwork. */
 @media(orientation:portrait),(max-width:760px){:root[data-region=ambrosia]{--image:url('./ambrosia-portrait.webp')}}
 
-/* v0.31.1 — Mount Kalaga artwork. */
+/* v0.32.0 — Mount Kalaga artwork. */
 @media(orientation:portrait),(max-width:760px){:root[data-region=kalaga]{--image:url('./kalaga-portrait.webp')}}
 
-/* v0.31.1 — carnet de route */
+/* v0.32.0 — carnet de route */
 .adventure-tools{display:flex;flex-wrap:wrap;gap:4px;padding:5px;background:rgba(var(--rgb),.75);border:1px solid #ffffff20;border-radius:15px;width:fit-content;margin-bottom:18px}
 .adventure-tools .action{border-color:transparent;min-height:44px;background:transparent}
 .adventure-tools .action.primary{background:var(--accent);color:var(--base)}
@@ -120,7 +120,7 @@ html[data-view=accueil] .sidebar .wordmark{visibility:hidden}
 .route-empty{padding:14px;color:var(--secondary)}.mission-actions{justify-content:space-between}
 @media(max-width:540px){.route-chapters{gap:4px}.route-chapter strong{font-size:16px}.route-chapter small{font-size:9px}.adventure-tools{width:100%}.adventure-tools .action{flex:1 1 40%}}
 
-/* v0.31.1 — finitions du carnet de route */
+/* v0.32.0 — finitions du carnet de route */
 .route-lock-icon{width:16px;height:16px;display:inline-block;vertical-align:middle}
 .route-chapter small{min-height:16px;display:flex;align-items:center;justify-content:center}
 .mission-chevron .route-lock-icon{width:19px;height:19px}
@@ -130,3 +130,29 @@ html[data-view=accueil] .sidebar .wordmark{visibility:hidden}
 .mission-detail .objective{margin-top:8px;margin-bottom:8px}
 .mission-detail .tools{margin-top:8px;margin-bottom:10px}
 @media(orientation:landscape) and (min-width:761px){.mission-detail .section-head{margin-top:12px;margin-bottom:6px}.mission-detail .route-mission-header{padding:12px 16px}.mission-detail .objective{padding-block:12px}}
+
+/* v0.32.0 — Cinematic Character Journal, overview only */
+html[data-view=duo] .duo-tabs{display:inline-flex;max-width:100%;gap:3px;padding:5px;border:1px solid #ffffff25;border-radius:15px;background:rgba(var(--rgb),.82)}
+html[data-view=duo] .duo-tabs .action{flex:0 1 auto;border-color:transparent;background:transparent;padding-inline:16px}
+html[data-view=duo] .duo-tabs .action.primary{background:var(--accent);color:#163039}
+.character-journal{gap:14px}
+.character-journal>*{min-width:0}
+.character-card{position:relative;overflow:hidden;min-height:250px;display:flex;align-items:center;padding:22px;border-top:2px solid var(--accent)}
+.character-card.lucia{border-top-color:var(--accent2)}
+.character-art{position:absolute;inset:0 0 0 auto;width:42%;background-image:url('./duo-portraits.webp');background-size:200% 100%;background-repeat:no-repeat;mask-image:linear-gradient(to right,transparent,#000 27%);-webkit-mask-image:linear-gradient(to right,transparent,#000 27%)}
+.character-card.jason .character-art{background-position:left center}
+.character-card.lucia .character-art{background-position:right center}
+.character-copy{position:relative;width:65%;min-width:0;text-shadow:0 1px 5px #0008}
+.character-copy .eyebrow{font-size:clamp(20px,3vw,34px);letter-spacing:1px;text-transform:uppercase;font-weight:700;color:var(--ink)}
+.character-copy .character-label{margin:12px 0 3px}
+.character-copy h2,.character-summary h2{margin:0 0 10px;font-size:clamp(19px,2.2vw,27px);overflow-wrap:anywhere}
+.character-target{display:grid;gap:2px;margin:0 0 14px!important}
+.character-journal .action{max-width:100%;white-space:normal;text-align:left}
+.character-relation{display:flex;gap:16px;align-items:center}
+.character-pair{width:34%;aspect-ratio:1.15;flex-shrink:0;border-radius:12px;background:url('./duo-portraits.webp') center/cover no-repeat;border:1px solid #ffffff30}
+.character-summary{min-width:0}
+.character-summary .eyebrow{margin-bottom:8px}
+.character-finances p{margin:7px 0}
+.character-finances .action{margin-top:8px}
+@media(max-width:760px){.character-card{min-height:220px;padding:16px}.character-copy{width:68%}.character-relation{gap:10px}html[data-view=duo] .duo-tabs .action{padding-inline:10px}}
+@media(max-width:540px){.character-journal{grid-template-columns:1fr}.character-art{width:40%}.character-card{min-height:220px}}
