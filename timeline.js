@@ -1,4 +1,4 @@
-/* v0.15 — chapitre 3, audit groupé */
+/* v0.16 — chapitre 4, audit groupé */
 window.LEONIDA_TIMELINE = {
   "chapter": "1",
   "missions": [
@@ -726,6 +726,198 @@ window.LEONIDA_TIMELINE = {
         }
       },
       "notes": "Ordre indicatif selon PowerPyx ; certaines missions simultanées. Les 38 entrées du sommaire sont représentées par des missions ou des sous-objectifs. Les activités ouvertes sans déclencheur précis sont rattachées à titre de repère."
+    },
+    "4": {
+      "chapter": "4",
+      "missions": [
+        "c4-ocean",
+        "c4-life",
+        "c4-pool",
+        "c4-cars",
+        "c4-lawyer",
+        "c4-heavy",
+        "c4-party",
+        "c4-photo",
+        "c4-gainz",
+        "c4-blood",
+        "c4-baggage",
+        "c4-watch",
+        "c4-amateur",
+        "c4-cash",
+        "c4-dirty",
+        "c4-babysitting",
+        "c4-evidence",
+        "c4-child",
+        "c4-power",
+        "c4-surveillance",
+        "c4-delivery",
+        "c4-team",
+        "c4-catered",
+        "c4-headliners",
+        "c4-heist",
+        "c4-loose",
+        "c4-sunset",
+        "c4-zero"
+      ],
+      "links": {
+        "c4-old-home": {
+          "mission": "c4-ocean",
+          "timing": "before",
+          "category": "urgent"
+        },
+        "c4-freecar": {
+          "mission": "c4-cars",
+          "timing": "during",
+          "category": "relation"
+        },
+        "c4-date": {
+          "mission": "c4-heavy",
+          "timing": "after",
+          "category": "relation"
+        },
+        "c4-fee": {
+          "mission": "c4-party",
+          "timing": "after",
+          "category": "general",
+          "reminderUntil": "c4-sunset"
+        },
+        "felipe": {
+          "mission": "c4-party",
+          "timing": "after",
+          "category": "urgent",
+          "reminderUntil": "c4-power"
+        },
+        "c4-felipe-choice": {
+          "mission": "c4-party",
+          "timing": "after",
+          "category": "story",
+          "reminderUntil": "c4-power"
+        },
+        "c4-felipe-gift": {
+          "mission": "c4-party",
+          "timing": "later",
+          "category": "unique"
+        },
+        "c4-eddie": {
+          "mission": "c4-photo",
+          "timing": "after",
+          "category": "relation"
+        },
+        "c4-nate-choice": {
+          "mission": "c4-gainz",
+          "timing": "during",
+          "category": "story"
+        },
+        "c4-remote": {
+          "mission": "c4-blood",
+          "timing": "after",
+          "category": "collect"
+        },
+        "c4-call-nate": {
+          "mission": "c4-amateur",
+          "timing": "after",
+          "category": "general"
+        },
+        "c4-nate-wait": {
+          "mission": "c4-dirty",
+          "timing": "after",
+          "category": "general"
+        },
+        "c4-rafa": {
+          "mission": "c4-babysitting",
+          "timing": "after",
+          "category": "general"
+        },
+        "c4-shayna": {
+          "mission": "c4-child",
+          "timing": "after",
+          "category": "urgent",
+          "reminderUntil": "c4-sunset"
+        },
+        "c4-shayna-choice": {
+          "mission": "c4-child",
+          "timing": "after",
+          "category": "story",
+          "requires": "c4-shayna"
+        },
+        "c4-plans": {
+          "mission": "c4-catered",
+          "timing": "after",
+          "category": "general"
+        },
+        "c4-heist-item": {
+          "mission": "c4-heist",
+          "timing": "during",
+          "category": "unique"
+        },
+        "c4-money": {
+          "mission": "c4-loose",
+          "timing": "after",
+          "category": "general"
+        },
+        "c4-valentina": {
+          "mission": "c4-loose",
+          "timing": "after",
+          "category": "general"
+        },
+        "ch4-save": {
+          "mission": "c4-sunset",
+          "timing": "before",
+          "category": "save"
+        },
+        "c4-relation": {
+          "mission": "c4-sunset",
+          "timing": "before",
+          "category": "relation"
+        },
+        "c4-pete1": {
+          "mission": "c4-pool",
+          "timing": "after",
+          "category": "general"
+        },
+        "pete-gun": {
+          "mission": "c4-pool",
+          "timing": "after",
+          "category": "unique"
+        },
+        "c4-pete2": {
+          "mission": "c4-pool",
+          "timing": "later",
+          "category": "general",
+          "requires": "c4-pete1"
+        },
+        "c4-pete3": {
+          "mission": "c4-pool",
+          "timing": "later",
+          "category": "general",
+          "requires": "c4-pete2"
+        },
+        "c4-pete4": {
+          "mission": "c4-pool",
+          "timing": "later",
+          "category": "general",
+          "requires": "c4-pete3"
+        },
+        "c4-pete5": {
+          "mission": "c4-pool",
+          "timing": "later",
+          "category": "general",
+          "requires": "c4-pete4"
+        },
+        "c4-billy4": {
+          "mission": "c4-pool",
+          "timing": "later",
+          "category": "general",
+          "requires": "c3-billy"
+        },
+        "c4-billy5": {
+          "mission": "c4-pool",
+          "timing": "later",
+          "category": "general",
+          "requires": "c4-billy4"
+        }
+      },
+      "notes": "39 étapes de référence couvertes, tâches courtes et options regroupées ; ordre indicatif. Plusieurs sources ne sont accessibles que par extraits. Les titres anglais ne sont pas présentés comme des traductions officielles."
     }
   }
 };
