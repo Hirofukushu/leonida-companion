@@ -1,4 +1,4 @@
-/* v0.10 — audit ciblé et titres protégés */
+/* v0.11 — audit ciblé des activités facultatives, sans changement des IDs */
 window.LEONIDA_DATA = [
   {
     "id": "0",
@@ -371,12 +371,13 @@ window.LEONIDA_DATA = [
             "kind": "urgent",
             "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
-              "https://www.jeuxvideo.com/news/2115477/shirley-gta-6-comment-finir-les-missions-annexes-de-la-voisine.htm"
+              "https://www.gta6walk.com/fr/soluce/get-shirleys-rum-scooter-soluce/",
+              "https://gta6solutions.com/fr/wiki/soluce/recuperer-scooter-shirley/",
+              "https://gtavifrance.com/mission/1-get-shirley-s-rum.html"
             ],
             "availability": "missable",
-            "hint": "Après le premier service, retourne voir Shirley quand une nouvelle demande est disponible.",
-            "solution": "La seconde course est décrite dans le guide français. Termine-la avant de poursuivre au-delà de la fin du chapitre."
+            "hint": "Après le premier service, retourne voir Shirley lorsqu'une seconde demande apparaît. Termine-la avant la transition de chapitre.",
+            "solution": "Si la conversation avec Peggy est encore en cours, effectue une autre activité puis reviens. Lorsque la demande est disponible, récupère le scooter de Peggy et conduis-le à l'intérieur de l'espace indiqué chez Shirley pour valider la livraison. Échéance : avant Tourist Trap. Le délai de déblocage exact reste inconnu."
           },
           {
             "id": "down-meditate",
@@ -574,9 +575,15 @@ window.LEONIDA_DATA = [
             "detail": "Objectif facultatif répertorié après Feng Shui. Récupérer puis déposer les courses en suivant les indications du jeu.",
             "kind": "relation",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.supersoluce.com/soluce/gta-vi/les-missions-optionnelles-du-chapitre-1?support=ps5",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-1-toutes-les-missions-dans-lordre/",
+              "https://vifieldguide.com/guides/optional-jobs/",
+              "https://respawnerz.in/gta-6-chapter-1-optional-missions-guide"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "availability": "missable",
+            "hint": "Effectue cette préparation facultative dès qu'elle apparaît, avant de lancer la mission principale suivante. Ne te fie pas à une heure limite non confirmée.",
+            "solution": "Suis le marqueur de l'épicerie de Key Lento, récupère les provisions et rapporte-les. Termine cette préparation avant Coming Home. Le montant et la liste exacte des articles restent à confirmer."
           },
           {
             "id": "ch1-flowers",
@@ -584,30 +591,48 @@ window.LEONIDA_DATA = [
             "detail": "Objectif facultatif répertorié avant Coming Home. Suivre le marqueur lorsqu'il apparaît.",
             "kind": "relation",
             "sources": [
-              "https://www.powerpyx.com/gta-6-buy-flowers-walkthrough/"
+              "https://www.supersoluce.com/soluce/gta-vi/les-missions-optionnelles-du-chapitre-1?support=ps5",
+              "https://spica.wiki/gta6/fr/guide/chapter-1/",
+              "https://gtasixmissions.com/chapter-1-missions/",
+              "https://gta6solutions.com/fr/wiki/soluce/commander-fleurs-lucia/"
             ],
             "confidence": "sourced",
-            "hint": "Surveille les préparatifs facultatifs après Feng Shui."
+            "hint": "Effectue cette préparation facultative dès qu'elle apparaît, avant de lancer la mission principale suivante. Ne te fie pas à une heure limite non confirmée.",
+            "availability": "missable",
+            "solution": "Rends-toi au stand de fleurs signalé sur la carte, dans le sud de Key Lento. Choisis un bouquet ; le marchand organise sa livraison. Les tarifs dépendent du choix. Fais-le avant Coming Home."
           },
           {
             "id": "ch1-necklace",
-            "title": "Acheter un collier pour Lucia (Buy Lucia a Necklace)",
+            "title": "Acheter un collier à Lucia (Buy Lucia a Necklace)",
             "detail": "Préparation facultative répertoriée avant Coming Home. Le prix et les conséquences narratives ne sont pas établis par la source consultée.",
             "kind": "relation",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.supersoluce.com/soluce/gta-vi/les-missions-optionnelles-du-chapitre-1?support=ps5",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-1-toutes-les-missions-dans-lordre/",
+              "https://sixsourced.com/fr/missions/feng-shui/",
+              "https://allgtaworld.com/fr/guides/gta-6-elements-manquables",
+              "https://mygta6map.com/fr/guides/soluce/chapitre-1/coming-home/"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "availability": "missable",
+            "hint": "Effectue cette préparation facultative dès qu'elle apparaît, avant de lancer la mission principale suivante. Ne te fie pas à une heure limite non confirmée.",
+            "solution": "La bijouterie The Siren’s Chest est située au sud-ouest de Key Lento. Prévois environ 475 $ : les sources donnent des prix divergents (425 à 475 $). Vérifie le prix affiché en jeu. Achète le cadeau avant Coming Home. Aucun effet précis sur la fin n'est confirmé."
           },
           {
             "id": "ch1-haircut",
-            "title": "Passer chez le coiffeur (Get The Chop)",
+            "title": "Se faire couper les cheveux (Get The Chop)",
             "detail": "Activité facultative répertoriée avant Coming Home.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-get-the-chop-walkthrough/"
+              "https://www.supersoluce.com/soluce/gta-vi/les-missions-optionnelles-du-chapitre-1?support=ps5",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-1-toutes-les-missions-dans-lordre/",
+              "https://vifieldguide.com/guides/optional-jobs/",
+              "https://mygta6map.com/fr/guides/soluce/chapitre-1/coming-home/"
             ],
-            "confidence": "sourced"
+            "confidence": "sourced",
+            "availability": "missable",
+            "hint": "Effectue cette préparation facultative dès qu'elle apparaît, avant de lancer la mission principale suivante. Ne te fie pas à une heure limite non confirmée.",
+            "solution": "Rends-toi au salon The Chop lorsque son marqueur facultatif apparaît. Choisis ta coupe avant Coming Home. Aucun style particulier n'est établi comme nécessaire."
           },
           {
             "id": "ch1-clothes",
@@ -615,10 +640,15 @@ window.LEONIDA_DATA = [
             "detail": "Récupérer les vêtements de Lucia avant de lancer Coming Home. Cette préparation facultative peut être manquée définitivement.",
             "kind": "relation",
             "sources": [
-              "https://www.powerpyx.com/gta-6-get-lucias-clothes-walkthrough/"
+              "https://www.supersoluce.com/soluce/gta-vi/les-missions-optionnelles-du-chapitre-1?support=ps5",
+              "https://atlasgta6.com/fr-FR/missions/coming-home",
+              "https://grandsix.gg/fr/missions/feng-shui/",
+              "https://missiondex.com/fr/missions-principales/mission-coming-home/"
             ],
             "confidence": "sourced",
-            "hint": "Termine les préparatifs proposés avant de lancer la mission principale suivante."
+            "hint": "Effectue cette préparation facultative dès qu'elle apparaît, avant de lancer la mission principale suivante. Ne te fie pas à une heure limite non confirmée.",
+            "availability": "missable",
+            "solution": "Va au Manatee’s Rest et parle à l'amie de Lucia pour récupérer ses vêtements. Fais cette course avant Coming Home. Les guides orthographient différemment le prénom de cette amie ; le nom exact affiché en jeu reste à confirmer."
           },
           {
             "id": "ch1-clockout",
@@ -626,9 +656,14 @@ window.LEONIDA_DATA = [
             "detail": "Après Permission de Sortie, Lucia peut appeler Jason dans la journée pour lui demander de venir la chercher. Réponds à l'invitation si tu souhaites vivre cette interaction ; délai de disparition non confirmé.",
             "kind": "relation",
             "sources": [
-              "https://www.powerpyx.com/gta-6-clock-out-walkthrough/"
+              "https://vifieldguide.com/guides/optional-jobs/",
+              "https://gtasixmissions.com/chapter-1-missions/",
+              "https://respawnerz.in/gta-6-chapter-1-optional-missions-guide"
             ],
-            "confidence": "sourced"
+            "confidence": "sourced",
+            "availability": "missable",
+            "hint": "Si tu reçois une invitation facultative, réponds et donne-lui la priorité. Elle comporte une limite horaire en jeu.",
+            "solution": "Après Day Release, accepte l'appel quand il se présente et rejoins le lieu indiqué avant 16 h, heure du jeu. Deux guides indiquent cette échéance, sans confirmation directe du texte PS5 français."
           },
           {
             "id": "ch1-deposit",

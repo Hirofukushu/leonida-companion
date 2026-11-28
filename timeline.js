@@ -1,4 +1,4 @@
-/* v0.9 — audit partiel du chapitre 1 */
+/* v0.11 — audit ciblé des activités facultatives, sans changement des IDs */
 window.LEONIDA_TIMELINE = {
   "chapter": "1",
   "missions": [
@@ -153,27 +153,32 @@ window.LEONIDA_TIMELINE = {
     "ch1-groceries": {
       "mission": "route-feng",
       "timing": "after",
-      "category": "relation"
+      "category": "relation",
+      "reminderUntil": "route-coming"
     },
     "ch1-flowers": {
       "mission": "route-feng",
       "timing": "after",
-      "category": "relation"
+      "category": "relation",
+      "reminderUntil": "route-coming"
     },
     "ch1-necklace": {
       "mission": "route-feng",
       "timing": "after",
-      "category": "relation"
+      "category": "relation",
+      "reminderUntil": "route-coming"
     },
     "ch1-haircut": {
       "mission": "route-feng",
       "timing": "after",
-      "category": "general"
+      "category": "general",
+      "reminderUntil": "route-coming"
     },
     "ch1-clothes": {
       "mission": "route-feng",
       "timing": "after",
-      "category": "relation"
+      "category": "relation",
+      "reminderUntil": "route-coming"
     },
     "ch1-clockout": {
       "mission": "route-release",
@@ -201,5 +206,5 @@ window.LEONIDA_TIMELINE = {
       "category": "collect"
     }
   },
-  "notes": "Les liens définissent le moment pratique d'affichage, pas une preuve de fenêtre d'apparition ou de caractère manquable. Les échéances incertaines sont indiquées dans chaque fiche. Les identifiants des objectifs restent stables. v0.8 : ordre indicatif d'après PowerPyx ; plusieurs missions peuvent être réalisées dans un ordre différent. Seules les fenêtres explicitement étayées produisent un rappel persistant."
+  "notes": "Les liens définissent le moment pratique d'affichage, pas une preuve de fenêtre d'apparition ou de caractère manquable. Les échéances incertaines sont indiquées dans chaque fiche. Les identifiants des objectifs restent stables. v0.8 : ordre indicatif d'après PowerPyx ; plusieurs missions peuvent être réalisées dans un ordre différent. Seules les fenêtres explicitement étayées produisent un rappel persistant. v0.11 : rappels des cinq préparatifs avant Coming Home ; fenêtre établie par des extraits de guides, non testée en jeu."
 };
