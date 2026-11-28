@@ -1,4 +1,4 @@
-/* Catalogue de travail audité chapitre 1 (2026-11-28). Sources liées à chaque fiche ; autres chapitres provisoires. Ne pas supprimer/renommer les IDs existants pour préserver les sauvegardes. */
+/* Audit v0.4 : priorité aux activités facultatives, choix et objets — les trophées ne sont pas un objectif. IDs existants maintenus. */
 window.LEONIDA_DATA = [
   {
     "id": "0",
@@ -344,24 +344,24 @@ window.LEONIDA_DATA = [
         "items": [
           {
             "id": "shirley-rum",
-            "title": "Get Shirley’s Rum — activité",
-            "detail": "Vérifier si Shirley demande du rhum et terminer sa demande si elle est disponible. Mission facultative propre au chapitre 1 ; elle n'est pas nécessaire pour les trophées ni le 100 %.",
+            "title": "Shirley — Get Shirley’s Rum (rhum)",
+            "detail": "Parler à Shirley près de la maison de Jason lorsqu'elle propose son service. Acheter une bouteille de rhum Salty Squid à Three Sheets Liquor, puis la lui rapporter. À terminer AVANT de lancer Tourist Trap : cette activité disparaît ensuite.",
             "kind": "urgent",
             "confidence": "crosschecked",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
-              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+              "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+              "https://gta6versity.com/fr/guides/gta-6-shirley-side-missions-get-shirleys-rum-steal-the-scooter"
             ]
           },
           {
             "id": "shirley-scoot",
-            "title": "Steal the Scooter — activité",
-            "detail": "Si Shirley propose une deuxième mission, l'effectuer avant le changement de chapitre. Mission facultative propre au chapitre 1 ; elle n'est pas nécessaire pour les trophées ni le 100 %.",
+            "title": "Shirley — Steal the Scooter (scooter)",
+            "detail": "Après la première course pour Shirley, attendre qu'elle propose un second service (des guides évoquent environ un jour en jeu). Récupérer le scooter de Peggy et le rapporter à Shirley. À terminer AVANT Tourist Trap.",
             "kind": "urgent",
             "confidence": "crosschecked",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
-              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+              "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/",
+              "https://gta6versity.com/fr/guides/gta-6-shirley-side-missions-get-shirleys-rum-steal-the-scooter"
             ]
           },
           {
@@ -376,10 +376,14 @@ window.LEONIDA_DATA = [
           },
           {
             "id": "cal-bar",
-            "title": "Ring the Bell! — activité",
-            "detail": "Si Cal propose un rendez-vous au bar, vérifier s'il est temporaire.",
+            "title": "Cal — Ring the Bell! (sortie au Rusty Anchor)",
+            "detail": "Surveiller l'invitation de Cal et privilégier cette sortie avant d'enchaîner les missions principales. La fenêtre exacte d'apparition est contradictoire selon les guides : ne pas considérer l'échéance comme certaine.",
             "kind": "urgent",
-            "confidence": "check"
+            "confidence": "check",
+            "sources": [
+              "https://gta-top.com/en/gta-6/missables",
+              "https://www.gta6walk.com/fr/soluce/chapitre-1/"
+            ]
           }
         ]
       },
@@ -395,18 +399,19 @@ window.LEONIDA_DATA = [
           },
           {
             "id": "donnie-glasses",
-            "title": "Bye Bye Don (Don Gone) — lunettes de Donnie",
-            "detail": "Lunettes aviateur signalées dans la salle de bains de sa caravane. Ce point n'apparaît pas dans la soluce détaillée PowerPyx : à vérifier en jeu.",
+            "title": "Bye Bye Don (Don Gone) — lunettes aviateur",
+            "detail": "Certains guides signalent des lunettes dans la salle de bains de la caravane, mais la soluce détaillée PowerPyx ne les confirme pas. Inspecter librement les lieux sans considérer cette récompense comme établie.",
             "kind": "unique",
             "confidence": "check",
             "sources": [
-              "https://www.gta6.fr/guide/soluce.html"
+              "https://leonipedia.com/fr/guides/missables/",
+              "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
             ]
           },
           {
             "id": "donnie-revolver",
-            "title": "Bye Bye Don (Don Gone) — H&L .38 de Donnie",
-            "detail": "Avant de détruire la voiture de Donnie, ouvrir son coffre et récupérer la variante unique du revolver H&L .38. Objet manquable.",
+            "title": "Bye Bye Don (Don Gone) — revolver H&L .38",
+            "detail": "La mission commence immédiatement après Bourbier (Swamped). Récupérer la variante unique du revolver dans le COFFRE de la voiture de Donnie AVANT de détruire le véhicule. Cette arme est signalée comme définitivement manquable.",
             "kind": "unique",
             "confidence": "crosschecked",
             "sources": [
@@ -438,6 +443,75 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
             ]
+          }
+        ]
+      },
+      {
+        "title": "Interactions et découvertes à faire avant la transition",
+        "items": [
+          {
+            "id": "ch1-shirley-check",
+            "title": "Shirley — vérifier les deux services accomplis",
+            "detail": "Avant Tourist Trap, s'assurer d'avoir terminé le rhum puis le scooter. Ces deux missions annexes peuvent disparaître définitivement.",
+            "kind": "urgent",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+              "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "ch1-donnie-bag",
+            "title": "Bye Bye Don — objets requis de la caravane",
+            "detail": "Dans la caravane, récupérer le sac sur le lit, puis rassembler photo, horaire de vol, vêtements, pièce d'identité, message téléphonique et carte sur le réfrigérateur. Ce sont des objectifs de la mission, pas nécessairement des objets conservables.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "ch1-donnie-choice",
+            "title": "Bye Bye Don — éviter ou affronter les trois hommes",
+            "detail": "À la sortie de la caravane, le guide décrit deux approches : rejoindre directement la voiture ou combattre. Choisis selon ton interprétation du profil Professionnel ; aucune incidence sur la fin n'est confirmée.",
+            "kind": "story",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "ch1-lostdrugs",
+            "title": "Find the Lost Drugs — activité de Cal",
+            "detail": "Une mission de récupération de marchandises est documentée au chapitre 1, mais sa disponibilité après le chapitre varie selon les guides. Vérifier les offres avant la transition sans la présenter comme forcément perdue.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-chapter-1-optional-missions"
+            ],
+            "confidence": "check"
+          },
+          {
+            "id": "ch1-kenton",
+            "title": "Kenton — plongée et épaves",
+            "detail": "Activités d'exploration indiquées comme poursuivables après le chapitre 1. Pas besoin de les finir avant Tourist Trap.",
+            "kind": "general",
+            "sources": [
+              "https://www.gta6walk.com/fr/soluce/chapitre-1/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "ch1-cal-fishing",
+            "title": "Cal — sortie de pêche",
+            "detail": "Une activité de pêche avec Cal est mentionnée dans les guides, mais elle n'est pas établie comme manquable en chapitre 1. À faire selon ton envie, sans urgence artificielle.",
+            "kind": "general",
+            "sources": [
+              "https://gta6-explorer.com/en/guides-tips/gta-6-walkthrough-missions-by-chapter-side-quests-missable-missions",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ],
+            "confidence": "check"
           }
         ]
       },
