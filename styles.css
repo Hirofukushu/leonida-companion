@@ -99,5 +99,23 @@ html[data-view=accueil] .sidebar .wordmark{visibility:hidden}
 /* v0.30.5 — Ambrosia artwork. */
 @media(orientation:portrait),(max-width:760px){:root[data-region=ambrosia]{--image:url('./ambrosia-portrait.webp')}}
 
-/* v0.30.6 — Mount Kalaga artwork. */
+/* v0.31.0 — Mount Kalaga artwork. */
 @media(orientation:portrait),(max-width:760px){:root[data-region=kalaga]{--image:url('./kalaga-portrait.webp')}}
+
+/* v0.31.0 — carnet de route */
+.adventure-tools{display:flex;flex-wrap:wrap;gap:4px;padding:5px;background:rgba(var(--rgb),.75);border:1px solid #ffffff20;border-radius:15px;width:fit-content;margin-bottom:18px}
+.adventure-tools .action{border-color:transparent;min-height:44px;background:transparent}
+.adventure-tools .action.primary{background:var(--accent);color:var(--base)}
+.route-chapters{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px;margin-bottom:18px}
+.route-chapter{display:grid;justify-items:center;gap:3px;min-width:0;padding:9px 3px;min-height:58px}
+.route-chapter strong{font-size:21px}.route-chapter small{font-size:11px}
+.route-resume{margin:12px 0 20px;border-color:var(--accent)}.route-resume h2{margin:7px 0 12px}
+.full-mission-picker .mission-option{min-height:52px;padding:9px 11px}.route-done .mission-number{opacity:.75}.route-done .mission-chevron{color:var(--accent)}
+.route-protected{border:1px solid #ffffff24;border-radius:12px;padding:10px;background:rgba(var(--rgb),.78)}
+.route-protected summary{cursor:pointer;min-height:44px;padding:10px 4px;color:var(--secondary)}.route-protected .mission-option{margin-top:5px;width:100%}.route-protected .mission-option:before{display:none}
+.route-locked{opacity:.8}.route-mission-header{padding:16px 18px}.route-mission-header h2{margin:6px 0}.route-mission-header .tools{margin:8px 0 0}
+.mission-detail>.objective,.mission-detail .group,.mission-detail .objective{border-color:#ffffff25}
+.mission-detail input[type=checkbox]{appearance:none;width:24px;height:24px;min-width:24px;border:2px solid var(--secondary);border-radius:7px;background:transparent;display:grid;place-content:center}
+.mission-detail input[type=checkbox]:checked{background:var(--accent);border-color:var(--accent)}.mission-detail input[type=checkbox]:checked:after{content:"✓";color:var(--base);font-weight:800}
+.route-empty{padding:14px;color:var(--secondary)}.mission-actions{justify-content:space-between}
+@media(max-width:540px){.route-chapters{gap:4px}.route-chapter strong{font-size:16px}.route-chapter small{font-size:9px}.adventure-tools{width:100%}.adventure-tools .action{flex:1 1 40%}}
