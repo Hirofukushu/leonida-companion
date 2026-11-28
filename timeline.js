@@ -1,4 +1,4 @@
-/* v0.11 — audit ciblé des activités facultatives, sans changement des IDs */
+/* v0.12 — audit ciblé de la transition */
 window.LEONIDA_TIMELINE = {
   "chapter": "1",
   "missions": [
@@ -106,7 +106,7 @@ window.LEONIDA_TIMELINE = {
       "category": "choice"
     },
     "ch1-save": {
-      "mission": "route-tourist",
+      "mission": "route-recalibration",
       "timing": "before",
       "category": "precaution"
     },
@@ -126,7 +126,7 @@ window.LEONIDA_TIMELINE = {
       "category": "choice"
     },
     "ch1-lostdrugs": {
-      "mission": "route-buck",
+      "mission": "route-swamped",
       "timing": "after",
       "category": "side"
     },
@@ -204,7 +204,13 @@ window.LEONIDA_TIMELINE = {
       "mission": "route-pipework",
       "timing": "during",
       "category": "collect"
+    },
+    "ch1-transition-finances": {
+      "mission": "route-recalibration",
+      "timing": "before",
+      "category": "precaution",
+      "reminderUntil": "route-tourist"
     }
   },
-  "notes": "Les liens définissent le moment pratique d'affichage, pas une preuve de fenêtre d'apparition ou de caractère manquable. Les échéances incertaines sont indiquées dans chaque fiche. Les identifiants des objectifs restent stables. v0.8 : ordre indicatif d'après PowerPyx ; plusieurs missions peuvent être réalisées dans un ordre différent. Seules les fenêtres explicitement étayées produisent un rappel persistant. v0.11 : rappels des cinq préparatifs avant Coming Home ; fenêtre établie par des extraits de guides, non testée en jeu."
+  "notes": "Les liens définissent le moment pratique d'affichage, pas une preuve de fenêtre d'apparition ou de caractère manquable. Les échéances incertaines sont indiquées dans chaque fiche. Les identifiants des objectifs restent stables. v0.8 : ordre indicatif d'après PowerPyx ; plusieurs missions peuvent être réalisées dans un ordre différent. Seules les fenêtres explicitement étayées produisent un rappel persistant. v0.11 : rappels des cinq préparatifs avant Coming Home ; fenêtre établie par des extraits de guides, non testée en jeu. v0.12 : la sauvegarde préventive est avancée avant Recalibration par prudence ; l'échéance exacte est contradictoire entre deux guides."
 };
