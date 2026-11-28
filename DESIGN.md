@@ -39,3 +39,6 @@ Clé localStorage historique inchangée : leonida-companion-state-v1. Format JSO
 - Modules secondaires cliquables en entier, vigilance sans alerte plus discrète, portraits existants intégrés à Jason & Lucia, journal visible plus haut en paysage.
 - Verre plus fin, bordures et reflets sobres, fond moins assombri, dock portrait recentré avec marges et dégagement de fin de page.
 - Pas de nouveaux fonds ou portraits ; aucun changement de catalogue, de règles, de sauvegardes ni de protection anti-spoiler. Le rendu réel en portrait et paysage reste à valider.
+
+## v0.30.2 — Vice City
+Deux cadrages de l'illustration validée (source 1672 × 941, recadrée et rééchantillonnée, sans nouvelle composition générée) : vice-landscape.webp 2360 × 1640 et vice-portrait.webp 1640 × 2360. Palette rose poudré, turquoise, violet profond. Activation par le sélecteur régional existant, cache hors connexion. Quatre fonds restent à créer. Corrections mineures du contraste des textes secondaires et du doublon de marque sur l'accueil en paysage. Aucun changement de catalogue, navigation ou sauvegarde. Attendre le transfert des deux images avant fusion.
