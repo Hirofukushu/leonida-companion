@@ -1,4 +1,4 @@
-/* v0.12 — audit ciblé de la transition */
+/* v0.13 — contrôle de couverture, audit non exhaustif */
 window.LEONIDA_DATA = [
   {
     "id": "0",
@@ -22,7 +22,7 @@ window.LEONIDA_DATA = [
   {
     "id": "1",
     "title": "Chapitre 1",
-    "subtitle": "Un goût de paradis",
+    "subtitle": "Chapitre 1 — Just Like Paradise (titre français à confirmer)",
     "groups": [
       {
         "title": "Parcours des missions principales — titres FR attestés",
@@ -33,9 +33,11 @@ window.LEONIDA_DATA = [
             "detail": "Mission principale du début du chapitre. Le titre français exact dans les menus PS5 reste à confirmer.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-just-scratch",
@@ -44,9 +46,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-lab-fees",
@@ -55,9 +59,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-unwanted",
@@ -66,9 +72,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-pipework",
@@ -77,9 +85,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-arnold",
@@ -88,9 +98,11 @@ window.LEONIDA_DATA = [
             "kind": "story",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-island",
@@ -99,9 +111,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-feng",
@@ -110,9 +124,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-coming",
@@ -121,9 +137,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-buck",
@@ -132,9 +150,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-clean",
@@ -143,9 +163,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-earth",
@@ -154,9 +176,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-clear",
@@ -165,10 +189,12 @@ window.LEONIDA_DATA = [
             "kind": "urgent",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
               "https://www.gta6.fr/guide/soluce.html"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-building",
@@ -176,9 +202,11 @@ window.LEONIDA_DATA = [
             "detail": "Mission principale ; intitulé français en jeu à confirmer.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-release",
@@ -187,9 +215,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-swamped",
@@ -198,9 +228,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-dongone",
@@ -209,9 +241,10 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked",
+            "confidence": "sourced",
             "hint": "Inspecte les éléments accessibles avant de terminer la mission."
           },
           {
@@ -220,6 +253,8 @@ window.LEONIDA_DATA = [
             "detail": "Mission principale précédant la séquence de transition de chapitre.",
             "kind": "general",
             "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/",
               "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
             ],
@@ -233,6 +268,8 @@ window.LEONIDA_DATA = [
             "detail": "POINT DE NON-RETOUR : créer une sauvegarde séparée et terminer les activités facultatives souhaitées AVANT de lancer cette mission.",
             "kind": "urgent",
             "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
               "https://www.gta6.fr/guide/soluce-tourist-trap.html"
             ],
@@ -247,9 +284,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           },
           {
             "id": "route-discharge",
@@ -257,9 +296,11 @@ window.LEONIDA_DATA = [
             "detail": "Fin du chapitre. Intitulé français exact dans le jeu à confirmer.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           }
         ]
       },
@@ -286,11 +327,13 @@ window.LEONIDA_DATA = [
             "title": "Partie de Pêche (Gone Fishing) — mission principale",
             "detail": "Première mission principale du chapitre 1 après le prologue. Vérifier les interactions disponibles avant de quitter la zone.",
             "kind": "general",
-            "confidence": "crosschecked",
+            "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
-            ]
+            ],
+            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
           }
         ]
       },
@@ -404,7 +447,8 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://gta-top.com/en/gta-6/missables",
               "https://www.gta6walk.com/fr/soluce/chapitre-1/"
-            ]
+            ],
+            "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé."
           }
         ]
       },
@@ -416,7 +460,8 @@ window.LEONIDA_DATA = [
             "title": "Day Release — lunettes de Lucia",
             "detail": "Inspecter le yacht et parler aux personnages accessibles avant de partir.",
             "kind": "unique",
-            "confidence": "check"
+            "confidence": "check",
+            "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé."
           },
           {
             "id": "donnie-glasses",
@@ -429,7 +474,7 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
             ],
             "safeTitle": "Accessoire facultatif à vérifier",
-            "hint": "Explore les pièces accessibles avant de partir."
+            "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé."
           },
           {
             "id": "donnie-revolver",
@@ -600,8 +645,7 @@ window.LEONIDA_DATA = [
               "https://respawnerz.in/gta-6-chapter-1-optional-missions-guide"
             ],
             "confidence": "sourced",
-            "availability": "missable",
-            "hint": "Effectue cette préparation facultative dès qu'elle apparaît, avant de lancer la mission principale suivante. Ne te fie pas à une heure limite non confirmée.",
+            "hint": "Effectue cette préparation si elle est proposée avant la mission suivante. Le caractère définitivement manquable n'est pas établi par la liste principale consultée.",
             "solution": "Suis le marqueur de l'épicerie de Key Lento, récupère les provisions et rapporte-les. Termine cette préparation avant Coming Home. Le montant et la liste exacte des articles restent à confirmer."
           },
           {
@@ -616,8 +660,7 @@ window.LEONIDA_DATA = [
               "https://gta6solutions.com/fr/wiki/soluce/commander-fleurs-lucia/"
             ],
             "confidence": "sourced",
-            "hint": "Effectue cette préparation facultative dès qu'elle apparaît, avant de lancer la mission principale suivante. Ne te fie pas à une heure limite non confirmée.",
-            "availability": "missable",
+            "hint": "Effectue cette préparation si elle est proposée avant la mission suivante. Le caractère définitivement manquable n'est pas établi par la liste principale consultée.",
             "solution": "Rends-toi au stand de fleurs signalé sur la carte, dans le sud de Key Lento. Choisis un bouquet ; le marchand organise sa livraison. Les tarifs dépendent du choix. Fais-le avant Coming Home."
           },
           {
@@ -633,8 +676,7 @@ window.LEONIDA_DATA = [
               "https://mygta6map.com/fr/guides/soluce/chapitre-1/coming-home/"
             ],
             "confidence": "sourced",
-            "availability": "missable",
-            "hint": "Effectue cette préparation facultative dès qu'elle apparaît, avant de lancer la mission principale suivante. Ne te fie pas à une heure limite non confirmée.",
+            "hint": "Effectue cette préparation si elle est proposée avant la mission suivante. Le caractère définitivement manquable n'est pas établi par la liste principale consultée.",
             "solution": "La bijouterie The Siren’s Chest est située au sud-ouest de Key Lento. Prévois environ 475 $ : les sources donnent des prix divergents (425 à 475 $). Vérifie le prix affiché en jeu. Achète le cadeau avant Coming Home. Aucun effet précis sur la fin n'est confirmé."
           },
           {
@@ -649,8 +691,7 @@ window.LEONIDA_DATA = [
               "https://mygta6map.com/fr/guides/soluce/chapitre-1/coming-home/"
             ],
             "confidence": "sourced",
-            "availability": "missable",
-            "hint": "Effectue cette préparation facultative dès qu'elle apparaît, avant de lancer la mission principale suivante. Ne te fie pas à une heure limite non confirmée.",
+            "hint": "Effectue cette préparation si elle est proposée avant la mission suivante. Le caractère définitivement manquable n'est pas établi par la liste principale consultée.",
             "solution": "Rends-toi au salon The Chop lorsque son marqueur facultatif apparaît. Choisis ta coupe avant Coming Home. Aucun style particulier n'est établi comme nécessaire."
           },
           {
@@ -665,8 +706,7 @@ window.LEONIDA_DATA = [
               "https://missiondex.com/fr/missions-principales/mission-coming-home/"
             ],
             "confidence": "sourced",
-            "hint": "Effectue cette préparation facultative dès qu'elle apparaît, avant de lancer la mission principale suivante. Ne te fie pas à une heure limite non confirmée.",
-            "availability": "missable",
+            "hint": "Effectue cette préparation si elle est proposée avant la mission suivante. Le caractère définitivement manquable n'est pas établi par la liste principale consultée.",
             "solution": "Va au Manatee’s Rest et parle à l'amie de Lucia pour récupérer ses vêtements. Fais cette course avant Coming Home. Les guides orthographient différemment le prénom de cette amie ; le nom exact affiché en jeu reste à confirmer."
           },
           {
@@ -690,9 +730,11 @@ window.LEONIDA_DATA = [
             "detail": "Étape du parcours après Down to Earth. Suivre le montant demandé par le jeu.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-deposit-cash-into-buckme-walkthrough/"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Utilise l'application bancaire pour localiser un distributeur.",
+            "solution": "Dans BuckMe, utilise le localisateur de distributeurs et dépose une partie de ton argent liquide sur le compte courant. Ne confonds pas ce compte avec l'épargne familiale, dont les dépôts sont irréversibles."
           },
           {
             "id": "ch1-savefuture",
@@ -700,9 +742,11 @@ window.LEONIDA_DATA = [
             "detail": "Étape recensée après le dépôt d'argent. Aucun seuil pour une fin particulière n'est affirmé.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "L'épargne familiale est facultative et peut être alimentée progressivement.",
+            "solution": "Transfère de l'argent depuis le compte courant via BuckMe. Le premier palier documenté est de 5 000 $. Attention : ces fonds ne sont pas retirables. Aucun besoin d'atteindre les paliers ultérieurs pour terminer l'histoire."
           }
         ]
       },
@@ -751,6 +795,54 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/",
               "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Exploration et missions facultatives — audit v0.13",
+        "items": [
+          {
+            "id": "ch1-find-lost-drugs",
+            "title": "Find the Lost Drugs",
+            "safeTitle": "Mission facultative de recherche",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Mission distincte de Donnie’s Lost Drugs.",
+            "hint": "Surveille les appels après Terre à Terre.",
+            "solution": "Avec Jason, après l'appel de Brian ou Donnie, explore les quatre zones de recherche indiquées dans les marais et récupère les colis en suivant les signaux sonores, puis rapporte-les à la caravane de Donnie. La fenêtre exacte de disparition reste à vérifier.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough/",
+              "https://www.gtabase.com/gta-6/missions/find-the-lost-drugs"
+            ]
+          },
+          {
+            "id": "ch1-kirk-start",
+            "title": "Search for the Skunk Ape",
+            "safeTitle": "Kirk — enquête facultative",
+            "kind": "general",
+            "confidence": "crosschecked",
+            "detail": "Quête d'exploration disponible au chapitre 1.",
+            "hint": "Cherche une annonce dans un bar de Hamlet, puis appelle le nouveau contact. Rendez-vous de nuit.",
+            "solution": "Lis l'affiche au bar Skeeter’s à Hamlet, appelle Kirk depuis les contacts et rejoins le marqueur près de Pelican River de nuit. Suis son enquête, inspecte les indices et utilise la lampe si nécessaire. La quête se poursuit dans le chapitre suivant ; inutile de la précipiter.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/",
+              "https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/",
+              "https://www.gta6.fr/guide/soluce-search-for-the-skunk-ape.html"
+            ]
+          },
+          {
+            "id": "ch1-kirk-effigies",
+            "title": "Search for Tree Effigies",
+            "safeTitle": "Kirk — poursuite de l’enquête",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suite facultative de l'enquête de Kirk.",
+            "hint": "Après la première enquête, attends son SMS. Aucun besoin de terminer immédiatement.",
+            "solution": "Une fois le SMS reçu, recherche trois effigies dans la zone de Pelican Valley et examine-les dans l'ordre de ton choix. Les cartes de la source indiquent les trois emplacements.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/",
+              "https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/"
             ]
           }
         ]
