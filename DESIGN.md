@@ -42,3 +42,6 @@ Clé localStorage historique inchangée : leonida-companion-state-v1. Format JSO
 
 ## v0.30.2 — Vice City
 Deux cadrages de l'illustration validée (source 1672 × 941, recadrée et rééchantillonnée, sans nouvelle composition générée) : vice-landscape.webp 2360 × 1640 et vice-portrait.webp 1640 × 2360. Palette rose poudré, turquoise, violet profond. Activation par le sélecteur régional existant, cache hors connexion. Quatre fonds restent à créer. Corrections mineures du contraste des textes secondaires et du doublon de marque sur l'accueil en paysage. Aucun changement de catalogue, navigation ou sauvegarde. Attendre le transfert des deux images avant fusion.
+
+## v0.30.3 — Grassrivers
+Illustration validée : marais subtropicaux, cyprès et mousse espagnole, faune, cabane de pêche et hydroglisseur dans la brume matinale. Palette olive, sauge et or pâle. Deux cadrages rééchantillonnés de la source 1672 × 941 : grass-landscape.webp 2360 × 1640 et grass-portrait.webp 1640 × 2360, cadrage portrait privilégiant le cyprès et l'eau. Activation par le sélecteur régional existant, cache hors connexion. Trois fonds restent à créer. Aucun changement de catalogue, navigation ou sauvegarde. Attendre le transfert des deux images avant fusion.
