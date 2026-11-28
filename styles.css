@@ -156,3 +156,20 @@ html[data-view=duo] .duo-tabs .action.primary{background:var(--accent);color:#16
 .character-finances .action{margin-top:8px}
 @media(max-width:760px){.character-card{min-height:220px;padding:16px}.character-copy{width:68%}.character-relation{gap:10px}html[data-view=duo] .duo-tabs .action{padding-inline:10px}}
 @media(max-width:540px){.character-journal{grid-template-columns:1fr}.character-art{width:40%}.character-card{min-height:220px}}
+
+/* v0.32.3 — alignment journal */
+html[data-view=profils] .duo-tabs{display:inline-flex;max-width:100%;gap:3px;padding:5px;border:1px solid #ffffff25;border-radius:15px;background:rgba(var(--rgb),.82)}
+html[data-view=profils] .duo-tabs .action{flex:0 1 auto;border-color:transparent;background:transparent;padding-inline:16px}
+html[data-view=profils] .duo-tabs .action.primary{background:var(--accent);color:var(--base)}
+.profile-intro{margin:0 0 16px}.profile-intro p{margin:0}
+.profile-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-bottom:16px;align-items:start}
+.profile-card{min-width:0;border-top:2px solid var(--accent)}
+.profile-card.lucia{border-top-color:var(--accent2)}
+.profile-heading{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+.profile-art{width:30%;max-width:120px;aspect-ratio:3/4;flex-shrink:0;background-size:contain;background-position:center;background-repeat:no-repeat;border-radius:10px}
+.profile-art.jason{background-image:url('./jason-portrait.webp')}
+.profile-art.lucia{background-image:url('./lucia-portrait.webp')}
+.profile-copy{min-width:0;overflow-wrap:anywhere}.profile-copy h3{margin:0 0 8px;font-size:26px}.profile-copy p{margin:5px 0}.profile-current{font-size:clamp(18px,2vw,24px)}
+.profile-entry{display:flex;flex-wrap:wrap;gap:8px}.profile-entry select{flex:1 1 200px;min-width:0;width:100%}.profile-entry button{flex:0 0 auto}
+.profile-history{margin-top:12px;border-left:2px solid var(--accent);padding-left:12px}.profile-history p{display:grid;gap:4px;padding:8px 0;margin:0;border-bottom:1px solid #ffffff20}.profile-history .action{margin-top:12px}
+@media(max-width:620px){.profile-grid{grid-template-columns:1fr}html[data-view=profils] .duo-tabs .action{padding-inline:10px}}
