@@ -1,4 +1,4 @@
-/* v0.13 — contrôle de couverture, audit non exhaustif */
+/* v0.14 — chapitre 2, audit groupé */
 window.LEONIDA_DATA = [
   {
     "id": "0",
@@ -852,38 +852,607 @@ window.LEONIDA_DATA = [
   {
     "id": "2",
     "title": "Chapitre 2",
-    "subtitle": "Nouvelles possibilités",
+    "subtitle": "Paradise Lost",
     "groups": [
       {
-        "title": "Motel et activités",
+        "title": "Missions principales et repères",
         "items": [
           {
+            "id": "c2-bag",
+            "title": "What’s in the Bag?",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Inspecte les éléments demandés dans le logement.",
+            "hint": "Inspecte les éléments demandés dans le logement.",
+            "solution": "Le guide classe cette ouverture comme une mission distincte ; suis les interactions du journal. Titre français exact non vérifié.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ]
+          },
+          {
+            "id": "c2-care",
+            "title": "Premiers secours (Take Care of Jason)",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Reviens régulièrement au logement.",
+            "hint": "Reviens régulièrement au logement.",
+            "solution": "Cette tâche s'étend sur plusieurs missions ; surveille les appels et les indications du journal. Le marqueur peut ne pas être affiché. Ne reste pas bloqué à attendre : avance sur les autres tâches.",
+            "sources": [
+              "https://vicesoluce.fr/actus/gta-6-chapitre-2-toutes-les-missions-soluce",
+              "https://www.gta6walk.com/fr/soluce/chapitre-2/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ]
+          },
+          {
+            "id": "c2-moved",
+            "title": "Just Moved In",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Récupère les fournitures indiquées.",
+            "hint": "Récupère les fournitures indiquées.",
+            "solution": "L'Alpha Convenience Store est en face du motel. Prends les huit fournitures signalées, paie et retourne au logement.",
+            "sources": [
+              "https://www.gta6walk.com/fr/soluce/chapitre-2/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ]
+          },
+          {
+            "id": "c2-girls",
+            "title": "Virées entre filles (Girl’s Trip)",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Privilégie l'apaisement si une discussion se tend.",
+            "hint": "Privilégie l'apaisement si une discussion se tend.",
+            "solution": "Suis les objectifs de recherche puis les marqueurs. Pour le choix de dialogue, consulte la fiche complémentaire.",
+            "sources": [
+              "https://gtavifrance.com/en/mission/2-girl-s-trip.html",
+              "https://lootmapped.com/fr/gta-6/walkthrough/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ]
+          },
+          {
+            "id": "c2-moses",
+            "title": "Moses",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vérifie le véhicule demandé et les indications de l'application.",
+            "hint": "Vérifie le véhicule demandé et les indications de l'application.",
+            "solution": "Le mécanicien propose l'enregistrement d'une voiture compatible. Choisis selon tes préférences et conserve ton véhicule en bon état.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ]
+          },
+          {
+            "id": "c2-supplier",
+            "title": "Painkiller Supplier",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Surveille les appels et les objectifs en cours.",
+            "hint": "Surveille les appels et les objectifs en cours.",
+            "solution": "Suis le journal pour cette étape. Les guides la listent séparément, sans détail suffisamment vérifié ici.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ]
+          },
+          {
+            "id": "c2-ambulance",
+            "title": "Ambulance Chaser",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Traite rapidement cette demande lorsqu'elle apparaît.",
+            "hint": "Traite rapidement cette demande lorsqu'elle apparaît.",
+            "solution": "Certains guides signalent une échéance liée à Slam Dunk. Vérifie le marqueur avant de lancer cette dernière ; effet exact sur la relation non confirmé.",
+            "sources": [
+              "https://lootmapped.com/gta-6/story/choices/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ]
+          },
+          {
+            "id": "c2-slam",
+            "title": "Slam Dunk",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vérifie d'abord les demandes précédentes.",
+            "hint": "Vérifie d'abord les demandes précédentes.",
+            "solution": "Suis les objectifs du journal. Cette étape ouvre de nouvelles possibilités avec Dunk.",
+            "sources": [
+              "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ]
+          },
+          {
+            "id": "c2-driver",
+            "title": "Daily Driver",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Surveille le message du mécanicien.",
+            "hint": "Surveille le message du mécanicien.",
+            "solution": "Après Moses, une photo indique le véhicule recherché. Le guide indique une récompense de 1 250 $ et un bonus de 500 $ pour une livraison en bon état ; le garage est offert ensuite.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ]
+          },
+          {
+            "id": "c2-breakfast",
+            "title": "Course matinale (Breakfast Run)",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Attends l'appel et termine les demandes en cours.",
+            "hint": "Attends l'appel et termine les demandes en cours.",
+            "solution": "Après Slam Dunk et les missions en attente, l'appel peut prendre environ une demi-journée de jeu. Le motel devient le point de départ. La mission suivante s'enchaîne automatiquement.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-breakfast-run-check-on-jason-walkthrough/",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-2-toutes-les-missions-soluce",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ]
+          },
+          {
+            "id": "c2-coffee",
+            "title": "Pause café (Coffee Break)",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Les activités débloquées ensuite peuvent être faites dans plusieurs ordres.",
+            "hint": "Les activités débloquées ensuite peuvent être faites dans plusieurs ordres.",
+            "solution": "La cuisine est dans l'angle sud du motel. Achète le café à 2 $. Après la scène, le changement de personnage devient disponible et plusieurs marqueurs apparaissent.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-2-toutes-les-missions-soluce",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ]
+          },
+          {
+            "id": "c2-afternoon",
+            "title": "Afternoon Delight",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Un choix permet de découvrir une séquence facultative.",
+            "hint": "Un choix permet de découvrir une séquence facultative.",
+            "solution": "Les deux variantes aboutissent au même résultat selon PowerPyx ; consulte la fiche de choix si tu souhaites vivre davantage de scènes.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ]
+          },
+          {
+            "id": "c2-checkout",
+            "title": "Checking Out",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Sauvegarde et termine les découvertes locales avant de lancer cette étape.",
+            "hint": "Sauvegarde et termine les découvertes locales avant de lancer cette étape.",
+            "solution": "Le guide indique que le point de non-retour est l'interaction avec la porte de salle de bains dans la chambre, une fois les conditions de progression réunies.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Activités et découvertes",
+        "items": [
+          {
+            "id": "c2-rent-intro",
+            "title": "Frais de nuit (Overnight Charges)",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Parle à la gérante.",
+            "hint": "Parle à la gérante.",
+            "solution": "Linda se trouve à la réception. Le montant et les conséquences de la discussion sont indiqués en jeu.",
+            "sources": [
+              "https://gtavimap.org/missions/overnight-charges/",
+              "https://www.gtasix.fr/missions/chapitre-2/"
+            ]
+          },
+          {
+            "id": "c2-rent",
+            "title": "Régler la note (Behind on Payments)",
+            "kind": "relation",
+            "confidence": "sourced",
+            "detail": "Vérifie les affaires laissées en garantie avant de partir.",
+            "hint": "Vérifie les affaires laissées en garantie avant de partir.",
+            "solution": "Règle les 900 $ indiqués dans les guides auprès de Linda pour récupérer le collier si tu l'avais acheté au chapitre 1. Vérifie le montant affiché.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-behind-on-payments-walkthrough/",
+              "https://metaforge.app/gta-6/gta-6-chapter-2-missables-point-of-no-return"
+            ]
+          },
+          {
             "id": "motel-mags",
-            "title": "Inspecter les lectures du motel",
-            "detail": "Les guides communautaires mentionnent Help Me Help You Help Me et Wizard Wang. Leur emplacement et caractère unique restent à vérifier.",
+            "title": "Lectures du motel — Help Me Help You Help Me",
             "kind": "collect",
-            "confidence": "check"
+            "confidence": "sourced",
+            "detail": "Explore la réception.",
+            "hint": "Explore la réception.",
+            "solution": "Lis le magazine posé à la réception. Cet emplacement risque de disparaître ; l'existence d'un autre exemplaire n'est pas établie.",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-2-liste/",
+              "https://warppipes.com/fr/gta-6/magazines-books-comics/mag-help-me-help-you-help-me"
+            ]
+          },
+          {
+            "id": "c2-wizard",
+            "title": "Lecture du motel — Wizard Wang",
+            "kind": "collect",
+            "confidence": "sourced",
+            "detail": "Explore la cafétéria.",
+            "hint": "Explore la cafétéria.",
+            "solution": "Cherche sur la table ou près de la radio. Le titre varie selon les guides (Children of Wizard Wang). Des joueurs rapportent un autre emplacement, donc le caractère définitivement manquable reste incertain.",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-2-liste/",
+              "https://www.gta-companion.com/collectibles/magazines-books-comics/wizard-wang",
+              "https://game-checklists.com/gta6/guides/missables/"
+            ]
           },
           {
             "id": "motel-cards",
-            "title": "Inspecter les cartes à collectionner",
-            "detail": "Rechercher les cartes disponibles au motel pendant le séjour.",
+            "title": "Carte du motel — Victor Maravilla",
             "kind": "collect",
-            "confidence": "check"
+            "confidence": "sourced",
+            "detail": "Inspecte la cuisine commune.",
+            "hint": "Inspecte la cuisine commune.",
+            "solution": "La carte est sur le réfrigérateur. Le guide signale le risque de perdre l'accès à cet exemplaire.",
+            "sources": [
+              "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
+              "https://www.gta6walk.com/collectibles/missables/"
+            ]
+          },
+          {
+            "id": "c2-vicki",
+            "title": "Carte du motel — Vicki",
+            "kind": "collect",
+            "confidence": "sourced",
+            "detail": "Inspecte les sanitaires de la réception.",
+            "hint": "Inspecte les sanitaires de la réception.",
+            "solution": "La carte est près des toilettes du bureau. Des joueurs disent l'avoir récupérée plus tard ; ne pas considérer la perte comme certaine.",
+            "sources": [
+              "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
+              "https://game-checklists.com/gta6/guides/missables/"
+            ]
+          },
+          {
+            "id": "c2-bryson",
+            "title": "Carte du motel — Bryson Powers",
+            "kind": "collect",
+            "confidence": "check",
+            "detail": "Explore la laverie.",
+            "hint": "Explore la laverie.",
+            "solution": "Cherche au-dessus d'une machine à laver. Les sources divergent sur le caractère manquable.",
+            "sources": [
+              "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
+              "https://oggo.gg/guides/gta-6-chapter-2-walkthrough-missions-missables-point-of-no-return"
+            ]
+          },
+          {
+            "id": "c2-wyman",
+            "title": "Interaction facultative avec Wyman",
+            "kind": "relation",
+            "confidence": "sourced",
+            "detail": "Observe les habitants du parking.",
+            "hint": "Observe les habitants du parking.",
+            "solution": "Cherche Wyman près de son véhicule au motel. Aide-le si l'interaction apparaît ; l'échéance exacte de cette rencontre est incertaine.",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-2-liste/",
+              "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+            ]
+          },
+          {
+            "id": "c2-defuse",
+            "title": "Choix de dialogue — profil Professionnel",
+            "kind": "story",
+            "confidence": "sourced",
+            "detail": "Privilégie deux réponses d'apaisement.",
+            "hint": "Privilégie deux réponses d'apaisement.",
+            "solution": "Choisis Defuse deux fois (libellé français exact non vérifié). Plusieurs guides signalent un gain de réputation Professionnel et l'absence de confrontation. Aucun effet précis sur la fin n'est démontré.",
+            "sources": [
+              "https://gtavifrance.com/en/mission/2-girl-s-trip.html",
+              "https://gtafieldguide.com/missions/chapter-2/girls-trip/"
+            ]
+          },
+          {
+            "id": "c2-gun",
+            "title": "Pick Up A Gun",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Surveille la proposition d'équipement.",
+            "hint": "Surveille la proposition d'équipement.",
+            "solution": "Tâche facultative répertoriée après Girl’s Trip. Suis le repère du journal ; l'unicité de la récompense n'est pas confirmée.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c2-look",
+            "title": "New Look",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Un changement d'apparence est proposé.",
+            "hint": "Un changement d'apparence est proposé.",
+            "solution": "Passe au salon indiqué, puis vérifie les objectifs suivants. Aucun style requis n'est confirmé.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://gtaculture.com/guides/gta-6-mission-list"
+            ]
+          },
+          {
+            "id": "c2-howlook",
+            "title": "How Do I Look?",
+            "kind": "relation",
+            "confidence": "sourced",
+            "detail": "Termine le changement d'apparence proposé.",
+            "hint": "Termine le changement d'apparence proposé.",
+            "solution": "Suis le marqueur du journal. L'intitulé français exact reste à confirmer.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c2-moses-sales",
+            "title": "Services de Moses",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Découvre les services de personnalisation.",
+            "hint": "Découvre les services de personnalisation.",
+            "solution": "Le garage permet de gérer les véhicules et, après déblocage, d'en vendre. Les véhicules admissibles sont indiqués par le jeu.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/"
+            ]
+          },
+          {
+            "id": "c2-photos",
+            "title": "Enquête cachée — personnes disparues",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Examine les affiches au motel puis explore les environs du garage.",
+            "hint": "Examine les affiches au motel puis explore les environs du garage.",
+            "solution": "Le numéro de signalement se trouve sur les affiches du motel. En face de chez Moses, explore le bâtiment et photographie les trois indices. Les cartes de la source montrent trois lieux à examiner à Port Gellhorn. La conclusion nécessite les deux personnages disponibles. Retourne au repère après le dernier appel. La possibilité de terminer plus tard n'est pas confirmée.",
+            "sources": [
+              "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-creepy-photos-missing-persons-side-mission-in-gta-6-chapter-2"
+            ]
+          },
+          {
+            "id": "c2-kyle1",
+            "title": "Kyle — Check Out McKittrick Farm",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Explore le contact facultatif de Kyle.",
+            "hint": "Explore le contact facultatif de Kyle.",
+            "solution": "Première mission de Kyle ; suis son marqueur. L'arc peut se poursuivre plus tard, sans échéance certaine.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "c2-kyle2",
+            "title": "Kyle — Collect Chemicals for Kyle",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Attends le message suivant de Kyle.",
+            "hint": "Attends le message suivant de Kyle.",
+            "solution": "Après sa première mission, Kyle envoie un message. Suis les objectifs ; son arc continue au chapitre suivant.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "c2-dunk",
+            "title": "Services et conseils de Dunk",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Consulte les nouvelles possibilités proposées.",
+            "hint": "Consulte les nouvelles possibilités proposées.",
+            "solution": "Les guides signalent le déblocage de Dunk après Slam Dunk. Vérifie ses indications dans le journal ; les activités ultérieures ne sont pas toutes nécessaires maintenant.",
+            "sources": [
+              "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "c2-garage",
+            "title": "Garage offert",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Attends le message de Moses.",
+            "hint": "Attends le message de Moses.",
+            "solution": "Peu après Daily Driver, un message débloque le garage de Port Gellhorn et l'application immobilière.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/"
+            ]
+          },
+          {
+            "id": "c2-moses-jobs",
+            "title": "Moses — Steal Vehicles for Moses",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Surveille les demandes du mécanicien.",
+            "hint": "Surveille les demandes du mécanicien.",
+            "solution": "Série de livraisons facultatives répertoriée par PowerPyx. Elle n'est pas signalée comme définitivement manquable.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "c2-moses-gift",
+            "title": "Moses — Collect Moses’ Gift",
+            "kind": "unique",
+            "confidence": "sourced",
+            "detail": "Vérifie les messages après ses demandes.",
+            "hint": "Vérifie les messages après ses demandes.",
+            "solution": "Dernière étape de cette série ; suis le marqueur lorsqu'il apparaît.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "c2-billy1",
+            "title": "Billy — Thrillbillies",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Découvre le Mud Club.",
+            "hint": "Découvre le Mud Club.",
+            "solution": "Après Pause café, le contact de Wyman mène au Mud Club. Le guide français mentionne les tenues, la location de moto et la course. La série reste jouable plus tard.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
+              "https://www.gta6walk.com/fr/soluce/chapitre-2/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "c2-billy2",
+            "title": "Billy — Twist Wrist, Smash, Grab",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Attends l'invitation suivante.",
+            "hint": "Attends l'invitation suivante.",
+            "solution": "Deuxième activité de Billy après la première course. L'arc se poursuit dans les chapitres suivants.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "c2-avery",
+            "title": "Hit Avery Pawn",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Consulte le nouveau marqueur.",
+            "hint": "Consulte le nouveau marqueur.",
+            "solution": "L'activité figure parmi les propositions après Pause café. Les guides ne s'accordent pas sur son classement obligatoire ou facultatif. Suis le journal.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/"
+            ]
+          },
+          {
+            "id": "c2-bowling",
+            "title": "Hit Kingpin Bowling",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Consulte le nouveau marqueur.",
+            "hint": "Consulte le nouveau marqueur.",
+            "solution": "L'activité figure parmi les propositions après Pause café. Les guides ne s'accordent pas sur son classement obligatoire ou facultatif. Suis le journal.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/"
+            ]
+          },
+          {
+            "id": "c2-impound",
+            "title": "Impounded Vehicle",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Consulte le nouveau marqueur.",
+            "hint": "Consulte le nouveau marqueur.",
+            "solution": "L'activité figure parmi les propositions après Pause café. Les guides ne s'accordent pas sur son classement obligatoire ou facultatif. Suis le journal.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/"
+            ]
+          },
+          {
+            "id": "c2-budget",
+            "title": "Prepare for Vice City — préparation financière",
+            "kind": "urgent",
+            "confidence": "sourced",
+            "detail": "Vérifie le montant demandé pour progresser.",
+            "hint": "Vérifie le montant demandé pour progresser.",
+            "solution": "La transition exige au moins 15 000 $ et les missions principales requises. Le guide indique une récompense différée lors d'une mission ultérieure ; inutile de multiplier les activités si tu atteins le montant.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
+              "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/"
+            ]
+          },
+          {
+            "id": "c2-bret",
+            "title": "Bret — Veteran Hunted",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Surveille les contacts lorsque Jason est disponible.",
+            "hint": "Surveille les contacts lorsque Jason est disponible.",
+            "solution": "Cette rencontre est réservée à Jason. Les guides la situent au chapitre 2 ; aucune échéance définitive n'est documentée.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "c2-hunt",
+            "title": "Bret — Hunting Decks",
+            "kind": "collect",
+            "confidence": "sourced",
+            "detail": "Poursuis la série selon ton envie.",
+            "hint": "Poursuis la série selon ton envie.",
+            "solution": "Les activités de chasse de Bret sont répertoriées comme une série facultative, sans urgence de terminer avant la transition.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "c2-kirk",
+            "title": "Kirk — poursuivre l'enquête",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Reprends l'enquête déjà commencée si le contact revient.",
+            "hint": "Reprends l'enquête déjà commencée si le contact revient.",
+            "solution": "La dernière mission de Kirk est réservée à Lucia et se déclenche de nuit. Elle est répertoriée comme disponible à partir du chapitre 2.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "c2-choice",
+            "title": "Choix de séquence facultative",
+            "kind": "story",
+            "confidence": "sourced",
+            "detail": "Accepter la proposition permet de voir davantage de scènes.",
+            "hint": "Accepter la proposition permet de voir davantage de scènes.",
+            "solution": "Selon PowerPyx, accepter d'aider donne une séquence et un achat de vêtements supplémentaires. Refuser raccourcit la mission. Le résultat principal est identique ; aucun bonus Professionnel n'est établi.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/"
+            ]
           },
           {
             "id": "ch2-side",
-            "title": "Terminer les activités signalées comme temporaires",
-            "detail": "Surveiller les icônes ou invitations à durée limitée avant de changer de chapitre.",
+            "title": "Vérifier les activités locales",
             "kind": "urgent",
-            "confidence": "general"
+            "confidence": "sourced",
+            "detail": "Vérifie tes rappels avant de partir.",
+            "hint": "Vérifie tes rappels avant de partir.",
+            "solution": "Priorise les objets et interactions du motel. Les séries de Kyle, Moses, Billy et Bret sont généralement poursuivables plus tard ; n'impose pas de tout finir.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+            ]
           },
           {
             "id": "ch2-save",
-            "title": "Sauvegarde avant la transition",
-            "detail": "Créer une sauvegarde avant Checking Out si cette mission est disponible.",
+            "title": "Sauvegarde de précaution",
             "kind": "save",
-            "confidence": "check"
+            "confidence": "sourced",
+            "detail": "Crée un emplacement manuel séparé avant le lancement.",
+            "hint": "Crée un emplacement manuel séparé avant le lancement.",
+            "solution": "Le guide situe le point de non-retour au déclenchement de la mission dans la chambre. Sauvegarde avant d'interagir avec la porte.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/"
+            ]
           }
         ]
       }
