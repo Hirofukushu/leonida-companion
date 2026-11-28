@@ -64,3 +64,6 @@ Libellés singulier/pluriel, état de la case de mission explicite, message vide
 
 ## v0.32.0 — Cinematic Character Journal
 Vue d’ensemble uniquement : portraits existants intégrés, objectifs explicites, synthèses relation et finances, navigation harmonisée. Aucun changement de données, historique, progression ou anti-spoiler. Validation visuelle et fonctionnelle sur iPad requise.
+
+## v0.32.1 — Character Artwork
+Trois ressources distinctes, ratios conservés, recadrage proportionnel des portraits et illustration commune 16:9. Ressources à ajouter avant fusion. Validation iPad requise.
