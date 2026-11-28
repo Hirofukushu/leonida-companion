@@ -1,4 +1,4 @@
-/* v0.11 — audit ciblé des activités facultatives, sans changement des IDs */
+/* v0.12 — audit ciblé de la transition */
 window.LEONIDA_DATA = [
   {
     "id": "0",
@@ -220,10 +220,12 @@ window.LEONIDA_DATA = [
             "detail": "Mission principale précédant la séquence de transition de chapitre.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
-              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+              "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/",
+              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Avant de rejoindre le marqueur, termine les activités auxquelles tu tiens et conserve une sauvegarde séparée.",
+            "solution": "L'étape démarre au retour au domicile après un appel. Le guide de cette mission et celui de la suivante divergent sur la dernière fenêtre exacte d'exploration : mieux vaut anticiper."
           },
           {
             "id": "route-tourist",
@@ -231,10 +233,12 @@ window.LEONIDA_DATA = [
             "detail": "POINT DE NON-RETOUR : créer une sauvegarde séparée et terminer les activités facultatives souhaitées AVANT de lancer cette mission.",
             "kind": "urgent",
             "sources": [
-              "https://www.jeuxvideo.com/news/2116209/derniere-mission-du-chapitre-1-gta-6-la-liste-des-choses-a-faire-avant-le-point-de-non-retour.htm"
+              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
+              "https://www.gta6.fr/guide/soluce-tourist-trap.html"
             ],
             "confidence": "sourced",
-            "hint": "Crée une sauvegarde séparée avant de lancer cette mission et vérifie tes activités facultatives."
+            "hint": "Vérifie ta sauvegarde et les activités facultatives avant de commencer.",
+            "solution": "Cette mission est explicitement décrite comme un point de non-retour pour le chapitre 1. Les activités de plongée de Kenton, de pêche de Cal et les repaires Kingfishers sont signalées comme accessibles à nouveau plus tard."
           },
           {
             "id": "route-home",
@@ -430,16 +434,17 @@ window.LEONIDA_DATA = [
           {
             "id": "donnie-revolver",
             "title": "Bye Bye Don (Don Gone) — revolver H&L .38",
-            "detail": "Pendant Bye Bye Don, récupérer la variante Donnie’s H&L .38 dans le coffre de la voiture avant de terminer l'objectif concernant le véhicule.",
+            "detail": "Variante unique à récupérer avant la fin de la mission.",
             "kind": "unique",
-            "confidence": "check",
+            "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
+              "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/",
+              "https://www.actugaming.net/soluce-bye-bye-don-gta-6-834724/"
             ],
             "availability": "missable",
-            "safeTitle": "Équipement particulier à récupérer",
-            "hint": "Inspecte les espaces de rangement du véhicule avant de terminer la mission.",
-            "solution": "Vérifie le coffre du véhicule avant l'objectif final. L'unicité de cette variante est signalée par le guide existant ; vérification indépendante encore nécessaire."
+            "safeTitle": "Équipement unique à récupérer",
+            "hint": "Inspecte le coffre du véhicule avant de terminer l'objectif.",
+            "solution": "Dans le coffre de la voiture de Donnie, récupère la variante Donnie’s H&L .38 avant de détruire le véhicule. Ce guide indique qu'elle est définitivement manquable."
           }
         ]
       },
@@ -458,13 +463,18 @@ window.LEONIDA_DATA = [
           },
           {
             "id": "ch1-save",
-            "title": "Sauvegarde avant Piège à Touristes (Tourist Trap)",
+            "title": "Sauvegarde avant la transition du chapitre",
             "detail": "Créer une sauvegarde manuelle dédiée après Recalibrage et avant Piège à Touristes. C'est la dernière période d'exploration libre du chapitre.",
             "kind": "save",
-            "confidence": "crosschecked",
+            "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
-            ]
+              "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/",
+              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
+              "https://www.gta6.fr/guide/soluce-tourist-trap.html"
+            ],
+            "safeTitle": "Sauvegarde de précaution avant la transition",
+            "hint": "Garde une sauvegarde manuelle séparée avant de rentrer au domicile pour Recalibrage.",
+            "solution": "Les deux guides PowerPyx ne sont pas parfaitement cohérents sur le dernier instant de libre exploration. Par prudence, sauvegarde avant Recalibrage et conserve ce fichier. Si une nouvelle sauvegarde est possible avant Piège à touristes, utilise un autre emplacement."
           }
         ]
       },
@@ -488,11 +498,13 @@ window.LEONIDA_DATA = [
             "detail": "Dans la caravane, récupérer le sac sur le lit, puis rassembler photo, horaire de vol, vêtements, pièce d'identité, message téléphonique et carte sur le réfrigérateur. Ce sont des objectifs de la mission, pas nécessairement des objets conservables.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
+              "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/",
+              "https://www.supersoluce.com/soluce/gta-vi/bye-bye-don"
             ],
-            "confidence": "crosschecked",
+            "confidence": "sourced",
             "safeTitle": "Objets nécessaires à la mission",
-            "hint": "Inspecte les lieux et suis les objectifs affichés."
+            "hint": "Utilise le mode de repérage pour trouver les objets dans la caravane.",
+            "solution": "Prends le sac sur le lit, la photo près de la télévision, le document sur la table de nuit, les vêtements sur l'étagère face au lit, la pièce d'identité près de la porte, écoute le téléphone et examine la carte sur le réfrigérateur."
           },
           {
             "id": "ch1-donnie-choice",
@@ -502,20 +514,23 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
             ],
-            "confidence": "crosschecked",
-            "safeTitle": "Approche facultative",
-            "hint": "Privilégie une approche calme lorsque le jeu te laisse le choix."
+            "confidence": "sourced",
+            "safeTitle": "Choix d'approche",
+            "hint": "Une confrontation peut être évitée.",
+            "solution": "Tu peux rejoindre la voiture et partir sans affronter les trois hommes. Cette option est compatible avec ton style discret, mais aucun gain de profil précis n'est confirmé."
           },
           {
             "id": "ch1-lostdrugs",
-            "title": "Find the Lost Drugs — activité de Cal",
+            "title": "Donnie’s Lost Drugs — mission facultative",
             "detail": "Une mission de récupération de marchandises est documentée au chapitre 1, mais sa disponibilité après le chapitre varie selon les guides. Vérifier les offres avant la transition sans la présenter comme forcément perdue.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-              "https://www.nexzyapp.com/games/grand-theft-auto-vi/guide/gta-6-chapter-1-optional-missions"
+              "https://www.powerpyx.com/gta-6-donnies-lost-drugs-walkthrough/"
             ],
-            "confidence": "check"
+            "confidence": "sourced",
+            "safeTitle": "Récupération sous-marine facultative",
+            "hint": "Prends un bateau pour rejoindre le marqueur en mer.",
+            "solution": "Après Bourbier, rejoins la zone de recherche au large du nord de Key Lento. Dans sa partie sud-est, plonge jusqu'à l'épave et ouvre le rangement arrière. La livraison au dépôt de Brian rapporte 1 200 $ selon PowerPyx. Disponibilité ultérieure non confirmée."
           },
           {
             "id": "ch1-kenton",
@@ -523,10 +538,12 @@ window.LEONIDA_DATA = [
             "detail": "Les recherches sous-marines de Kenton peuvent être reprises quand il recontacte Jason plus tard. Inutile de tout terminer avant la transition.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
+              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
             ],
             "confidence": "sourced",
-            "availability": "temporary"
+            "availability": "temporary",
+            "hint": "Tu peux poursuivre cette série d'activités ultérieurement.",
+            "solution": "Le guide indique que les marqueurs de Kenton disparaissent temporairement puis reviennent plus tard."
           },
           {
             "id": "ch1-cal-fishing",
@@ -534,10 +551,12 @@ window.LEONIDA_DATA = [
             "detail": "Une activité de pêche avec Cal est mentionnée dans les guides, mais elle n'est pas établie comme manquable en chapitre 1. À faire selon ton envie, sans urgence artificielle.",
             "kind": "general",
             "sources": [
-              "https://gta6-explorer.com/en/guides-tips/gta-6-walkthrough-missions-by-chapter-side-quests-missable-missions",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
             ],
-            "confidence": "check"
+            "confidence": "sourced",
+            "availability": "temporary",
+            "hint": "Cette activité peut attendre.",
+            "solution": "Les activités de pêche de Cal redeviennent disponibles plus tard selon le guide."
           }
         ]
       },
@@ -713,6 +732,25 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Préparation de la transition — v0.12",
+        "items": [
+          {
+            "id": "ch1-transition-finances",
+            "title": "Préparation financière avant la transition",
+            "safeTitle": "Préparation financière avant la transition",
+            "kind": "urgent",
+            "confidence": "sourced",
+            "detail": "Vérifie tes économies avant d'avancer.",
+            "hint": "Pense à déposer ton argent dans l'épargne familiale avant de poursuivre.",
+            "solution": "PowerPyx recommande de placer au moins 5 000 $ dans l'épargne familiale avant la transition. Il s'agit d'une précaution, pas d'un seuil de fin optimale confirmé.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/",
+              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
             ]
           }
         ]
