@@ -1453,6 +1453,82 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/"
             ]
+          },
+          {
+            "id": "c2-wyman-classics",
+            "title": "Wyman — collection de voitures classiques",
+            "detail": "Vérifie si ton édition du jeu inclut cette activité.",
+            "hint": "Vérifie si ton édition du jeu inclut cette activité.",
+            "solution": "Réservé à l'Ultimate Edition selon PC Gamer et GTA6 Univers. Après Thrillbillies et la récupération du Dominator, attends le SMS de Wyman. Les restaurations suivent les demandes successives ; les cartes des sources indiquent les épaves. Inutile de terminer maintenant.",
+            "kind": "general",
+            "sources": [
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-transgressor-locations/",
+              "https://gta6univers.com/guides/voitures-classiques-wyman-gta-6-emplacements"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c2-kelly-map",
+            "title": "Carte locale à consulter",
+            "detail": "Observe les affichages dans la réception.",
+            "hint": "Observe les affichages dans la réception.",
+            "solution": "La carte en face du bureau de Linda peut être consultée pour découvrir des points d'intérêt de Kelly County. Profite de l'accès au motel.",
+            "kind": "general",
+            "sources": [
+              "https://www.gtavl.com/news/gta-6-chapter-2-missables/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c2-pool",
+            "title": "Partie de billard facultative",
+            "detail": "Si tu en as envie, passe au Delights.",
+            "hint": "Si tu en as envie, passe au Delights.",
+            "solution": "Une rencontre de billard est signalée au Delights. Des guides indiquent que le club rouvre plus tard ; aucune perte définitive n'est confirmée.",
+            "kind": "general",
+            "sources": [
+              "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+              "https://gta.exputer.com/gta-6/guides/pool-opponents/"
+            ],
+            "confidence": "sourced",
+            "availability": "temporary"
+          },
+          {
+            "id": "c2-bowling-extra",
+            "title": "Kingpin Bowling — équipement facultatif",
+            "detail": "Explore les pièces accessibles pendant cette activité.",
+            "hint": "Explore les pièces accessibles pendant cette activité.",
+            "solution": "Un guide situe un équipement près du billard au nord-est et une montre dans une pièce au sud-est. La variante et son caractère exclusif restent à vérifier.",
+            "kind": "unique",
+            "sources": [
+              "https://gtahubmap.com/en/guides/missables/"
+            ],
+            "confidence": "check"
+          },
+          {
+            "id": "c2-checkout-equipment",
+            "title": "Équipement à vérifier avant de quitter la pièce",
+            "detail": "Inspecte le lit avant de poursuivre.",
+            "hint": "Inspecte le lit avant de poursuivre.",
+            "solution": "PowerPyx confirme un équipement sur le lit ; d'autres guides divergent sur son modèle et son unicité. Récupère-le si le jeu le propose.",
+            "kind": "unique",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
+              "https://game-checklists.com/gta6/guides/missables/"
+            ],
+            "confidence": "check"
+          },
+          {
+            "id": "c2-outfitters",
+            "title": "Équipement particulier en boutique",
+            "detail": "Visite la boutique locale si tu souhaites élargir ta collection.",
+            "hint": "Visite la boutique locale si tu souhaites élargir ta collection.",
+            "solution": "Un guide indique Darknite Drifter chez Gellhorn Outfitters pour 2 400 $. Vérifie le prix et la disponibilité ; aucun caractère manquable confirmé.",
+            "kind": "unique",
+            "sources": [
+              "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
+            ],
+            "confidence": "check"
           }
         ]
       }
