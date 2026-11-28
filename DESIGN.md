@@ -51,3 +51,7 @@ Illustration validée : motel patiné, route côtière, commerces populaires, pi
 
 ## v0.30.5 — Ambrosia
 Illustration validée : champs de canne à sucre, raffinerie rurale, route et lumière chaude d'après-midi. Palette ambre, terre cuite et brun tabac. Deux recadrages rééchantillonnés de la source 1672 × 941 : ambrosia-landscape.webp 2360 × 1640 et ambrosia-portrait.webp 1640 × 2360, portrait privilégiant la raffinerie et la route plutôt que l'enseigne. Activation par le sélecteur régional existant, cache hors connexion. Mount Kalaga reste à illustrer. Aucun changement de catalogue, navigation ou sauvegarde. Attendre le transfert des deux images avant fusion.
+
+
+## v0.30.6 — Mount Kalaga
+Illustration validée : montagne boisée, rivière, cerf, brume et lumière chaude. Palette régionale existante vert sapin et bleu ardoise. Deux recadrages rééchantillonnés de la source 1672 × 941 : kalaga-landscape.webp 2360 × 1640 et kalaga-portrait.webp 1640 × 2360, portrait privilégiant la montagne et la rivière. Activation par le sélecteur régional existant, cache hors connexion. Les six régions sont illustrées après transfert des deux images. Aucun changement de catalogue, navigation ou sauvegarde. Attendre le transfert des deux images avant fusion.
