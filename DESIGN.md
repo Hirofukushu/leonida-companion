@@ -48,3 +48,6 @@ Illustration validée : marais subtropicaux, cyprès et mousse espagnole, faune,
 
 ## v0.30.4 — Port Gellhorn
 Illustration validée : motel patiné, route côtière, commerces populaires, pickup et installations portuaires, lumière de fin de journée. Palette bleu ardoise, cuivre et ocre patiné. Deux recadrages rééchantillonnés de la source 1672 × 941 : port-landscape.webp 2360 × 1640 et port-portrait.webp 1640 × 2360, portrait privilégiant le motel et la route. Activation par le sélecteur régional existant, cache hors connexion. Deux régions restent à illustrer. Aucun changement de catalogue, navigation ou sauvegarde. Attendre le transfert des deux images avant fusion.
+
+## v0.30.5 — Ambrosia
+Illustration validée : champs de canne à sucre, raffinerie rurale, route et lumière chaude d'après-midi. Palette ambre, terre cuite et brun tabac. Deux recadrages rééchantillonnés de la source 1672 × 941 : ambrosia-landscape.webp 2360 × 1640 et ambrosia-portrait.webp 1640 × 2360, portrait privilégiant la raffinerie et la route plutôt que l'enseigne. Activation par le sélecteur régional existant, cache hors connexion. Mount Kalaga reste à illustrer. Aucun changement de catalogue, navigation ou sauvegarde. Attendre le transfert des deux images avant fusion.
