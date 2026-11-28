@@ -1,4 +1,4 @@
-/* v0.16 — chapitre 4, audit groupé */
+/* v0.17 — chapitre 5, audit groupé */
 window.LEONIDA_TIMELINE = {
   "chapter": "1",
   "missions": [
@@ -918,6 +918,97 @@ window.LEONIDA_TIMELINE = {
         }
       },
       "notes": "39 étapes de référence couvertes, tâches courtes et options regroupées ; ordre indicatif. Plusieurs sources ne sont accessibles que par extraits. Les titres anglais ne sont pas présentés comme des traductions officielles."
+    },
+    "5": {
+      "chapter": "5",
+      "missions": [
+        "c5-bird",
+        "c5-liberties",
+        "c5-doggie",
+        "c5-baby",
+        "c5-savage",
+        "c5-abe",
+        "c5-custody",
+        "c5-road"
+      ],
+      "links": {
+        "c5-stealth": {
+          "mission": "c5-bird",
+          "timing": "during",
+          "category": "story"
+        },
+        "c5-baby-choice": {
+          "mission": "c5-baby",
+          "timing": "during",
+          "category": "story"
+        },
+        "c5-unfinished": {
+          "mission": "c5-abe",
+          "timing": "after",
+          "category": "general"
+        },
+        "c5-fee": {
+          "mission": "c5-abe",
+          "timing": "after",
+          "category": "urgent",
+          "reminderUntil": "c5-custody"
+        },
+        "final-prof-jason": {
+          "mission": "c5-abe",
+          "timing": "after",
+          "category": "story",
+          "reminderUntil": "c5-custody"
+        },
+        "final-prof-lucia": {
+          "mission": "c5-abe",
+          "timing": "after",
+          "category": "story",
+          "reminderUntil": "c5-custody"
+        },
+        "final-relationship": {
+          "mission": "c5-abe",
+          "timing": "after",
+          "category": "relation",
+          "reminderUntil": "c5-custody"
+        },
+        "final-savings": {
+          "mission": "c5-abe",
+          "timing": "after",
+          "category": "urgent",
+          "reminderUntil": "c5-custody"
+        },
+        "c5-balance": {
+          "mission": "c5-custody",
+          "timing": "before",
+          "category": "urgent"
+        },
+        "c5-income": {
+          "mission": "c5-abe",
+          "timing": "later",
+          "category": "general"
+        },
+        "final-save": {
+          "mission": "c5-custody",
+          "timing": "before",
+          "category": "save"
+        },
+        "c5-choice1": {
+          "mission": "c5-custody",
+          "timing": "during",
+          "category": "story"
+        },
+        "c5-choice2": {
+          "mission": "c5-road",
+          "timing": "during",
+          "category": "story"
+        },
+        "c5-free-roam": {
+          "mission": "c5-road",
+          "timing": "after",
+          "category": "general"
+        }
+      },
+      "notes": "Dix entrées PowerPyx, huit fiches principales dont Honest Abe et deux tâches intermédiaires intégrées. Les choix finaux ne sont révélés qu'au niveau 3. Aucun objet définitivement manquable spécifique identifié par les sources consultées. Critères de fin issus de guides, non garantis officiellement."
     }
   }
 };
