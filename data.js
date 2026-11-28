@@ -1,4 +1,4 @@
-/* v0.9 — audit partiel du chapitre 1 */
+/* v0.10 — audit ciblé et titres protégés */
 window.LEONIDA_DATA = [
   {
     "id": "0",
@@ -211,7 +211,8 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "crosschecked",
+            "hint": "Inspecte les éléments accessibles avant de terminer la mission."
           },
           {
             "id": "route-recalibration",
@@ -230,10 +231,10 @@ window.LEONIDA_DATA = [
             "detail": "POINT DE NON-RETOUR : créer une sauvegarde séparée et terminer les activités facultatives souhaitées AVANT de lancer cette mission.",
             "kind": "urgent",
             "sources": [
-              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
-              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+              "https://www.jeuxvideo.com/news/2116209/derniere-mission-du-chapitre-1-gta-6-la-liste-des-choses-a-faire-avant-le-point-de-non-retour.htm"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Crée une sauvegarde séparée avant de lancer cette mission et vérifie tes activités facultatives."
           },
           {
             "id": "route-home",
@@ -271,7 +272,10 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-arnold-kill-or-spare/"
-            ]
+            ],
+            "safeTitle": "Choix de dialogue à surveiller",
+            "hint": "Une décision facultative se présente. Choisis selon ton interprétation du profil Professionnel.",
+            "solution": "Les informations disponibles ne permettent pas de garantir une conséquence précise de ce choix sur la fin."
           },
           {
             "id": "gone-fishing",
@@ -367,10 +371,12 @@ window.LEONIDA_DATA = [
             "kind": "urgent",
             "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/",
-              "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/"
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+              "https://www.jeuxvideo.com/news/2115477/shirley-gta-6-comment-finir-les-missions-annexes-de-la-voisine.htm"
             ],
-            "availability": "missable"
+            "availability": "missable",
+            "hint": "Après le premier service, retourne voir Shirley quand une nouvelle demande est disponible.",
+            "solution": "La seconde course est décrite dans le guide français. Termine-la avant de poursuivre au-delà de la fin du chapitre."
           },
           {
             "id": "down-meditate",
@@ -416,18 +422,23 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://leonipedia.com/fr/guides/missables/",
               "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
-            ]
+            ],
+            "safeTitle": "Accessoire facultatif à vérifier",
+            "hint": "Explore les pièces accessibles avant de partir."
           },
           {
             "id": "donnie-revolver",
             "title": "Bye Bye Don (Don Gone) — revolver H&L .38",
             "detail": "Pendant Bye Bye Don, récupérer la variante Donnie’s H&L .38 dans le coffre de la voiture avant de terminer l'objectif concernant le véhicule.",
             "kind": "unique",
-            "confidence": "sourced",
+            "confidence": "check",
             "sources": [
               "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
             ],
-            "availability": "missable"
+            "availability": "missable",
+            "safeTitle": "Équipement particulier à récupérer",
+            "hint": "Inspecte les espaces de rangement du véhicule avant de terminer la mission.",
+            "solution": "Vérifie le coffre du véhicule avant l'objectif final. L'unicité de cette variante est signalée par le guide existant ; vérification indépendante encore nécessaire."
           }
         ]
       },
@@ -437,11 +448,10 @@ window.LEONIDA_DATA = [
           {
             "id": "ch1-profile",
             "title": "Suivre le profil Professionnel",
-            "detail": "Viser la réputation Professionnel pour les deux personnages correspond à ton style de jeu. Aucun lien déterministe avec la meilleure fin n'est confirmé par cet audit.",
+            "detail": "Pour favoriser le profil Professionnel, privilégie la discrétion lorsque le jeu le permet, les sorties propres et l'effacement des preuves. Les choix narratifs spécifiques ne sont pas détaillés ici.",
             "kind": "story",
-            "confidence": "check",
+            "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-all-endings-guide/",
               "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
             ]
           },
@@ -479,7 +489,9 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
             ],
-            "confidence": "crosschecked"
+            "confidence": "crosschecked",
+            "safeTitle": "Objets nécessaires à la mission",
+            "hint": "Inspecte les lieux et suis les objectifs affichés."
           },
           {
             "id": "ch1-donnie-choice",
@@ -489,7 +501,9 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
             ],
-            "confidence": "crosschecked"
+            "confidence": "crosschecked",
+            "safeTitle": "Approche facultative",
+            "hint": "Privilégie une approche calme lorsque le jeu te laisse le choix."
           },
           {
             "id": "ch1-lostdrugs",
@@ -570,9 +584,10 @@ window.LEONIDA_DATA = [
             "detail": "Objectif facultatif répertorié avant Coming Home. Suivre le marqueur lorsqu'il apparaît.",
             "kind": "relation",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-buy-flowers-walkthrough/"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "hint": "Surveille les préparatifs facultatifs après Feng Shui."
           },
           {
             "id": "ch1-necklace",
@@ -590,9 +605,9 @@ window.LEONIDA_DATA = [
             "detail": "Activité facultative répertoriée avant Coming Home.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-get-the-chop-walkthrough/"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced"
           },
           {
             "id": "ch1-clothes",
@@ -600,11 +615,10 @@ window.LEONIDA_DATA = [
             "detail": "Récupérer les vêtements de Lucia avant de lancer Coming Home. Cette préparation facultative peut être manquée définitivement.",
             "kind": "relation",
             "sources": [
-              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-get-lucias-clothes-walkthrough/"
             ],
             "confidence": "sourced",
-            "availability": "missable"
+            "hint": "Termine les préparatifs proposés avant de lancer la mission principale suivante."
           },
           {
             "id": "ch1-clockout",
@@ -649,8 +663,12 @@ window.LEONIDA_DATA = [
             "availability": "missable",
             "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough/"
-            ]
+              "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough/",
+              "https://gta6-life.com/en/guides/gone-fishing-walkthrough/"
+            ],
+            "safeTitle": "Découverte facultative en cours de mission",
+            "hint": "Écoute les indications de ton compagnon avant de quitter la zone.",
+            "solution": "Les guides décrivent une somme d'argent à récupérer dans une caravane avant de rejoindre l'hydravion."
           },
           {
             "id": "ch1-mandy-cigar",
