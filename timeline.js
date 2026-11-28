@@ -1,4 +1,4 @@
-/* v0.8 — identifiants historiques préservés */
+/* v0.9 — audit partiel du chapitre 1 */
 window.LEONIDA_TIMELINE = {
   "chapter": "1",
   "missions": [
@@ -34,31 +34,36 @@ window.LEONIDA_TIMELINE = {
     "ashes": {
       "mission": "route-feng",
       "timing": "before",
-      "category": "collect"
+      "category": "collect",
+      "reminderUntil": "route-tourist"
     },
     "lethal": {
       "mission": "route-feng",
       "timing": "before",
-      "category": "collect"
+      "category": "collect",
+      "reminderUntil": "route-tourist"
     },
     "orca": {
       "mission": "route-feng",
       "timing": "before",
-      "category": "collect"
+      "category": "collect",
+      "reminderUntil": "route-tourist"
     },
     "offhook": {
       "mission": "route-feng",
       "timing": "before",
-      "category": "collect"
+      "category": "collect",
+      "reminderUntil": "route-tourist"
     },
     "bodycopy": {
       "mission": "route-feng",
       "timing": "before",
-      "category": "collect"
+      "category": "collect",
+      "reminderUntil": "route-tourist"
     },
     "shirley-rum": {
       "mission": "route-pipework",
-      "timing": "after",
+      "timing": "before",
       "category": "side",
       "reminderUntil": "route-tourist"
     },
@@ -72,7 +77,8 @@ window.LEONIDA_TIMELINE = {
     "down-meditate": {
       "mission": "route-earth",
       "timing": "after",
-      "category": "interaction"
+      "category": "interaction",
+      "reminderUntil": "route-tourist"
     },
     "cal-bar": {
       "mission": "route-swamped",
@@ -183,6 +189,16 @@ window.LEONIDA_TIMELINE = {
       "mission": "route-earth",
       "timing": "after",
       "category": "general"
+    },
+    "ch1-fishing-cash": {
+      "mission": "gone-fishing",
+      "timing": "during",
+      "category": "collect"
+    },
+    "ch1-mandy-cigar": {
+      "mission": "route-pipework",
+      "timing": "during",
+      "category": "collect"
     }
   },
   "notes": "Les liens définissent le moment pratique d'affichage, pas une preuve de fenêtre d'apparition ou de caractère manquable. Les échéances incertaines sont indiquées dans chaque fiche. Les identifiants des objectifs restent stables. v0.8 : ordre indicatif d'après PowerPyx ; plusieurs missions peuvent être réalisées dans un ordre différent. Seules les fenêtres explicitement étayées produisent un rappel persistant."
