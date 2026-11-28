@@ -139,9 +139,9 @@ html[data-view=duo] .duo-tabs .action.primary{background:var(--accent);color:#16
 .character-journal>*{min-width:0}
 .character-card{position:relative;overflow:hidden;min-height:250px;display:flex;align-items:center;padding:22px;border-top:2px solid var(--accent)}
 .character-card.lucia{border-top-color:var(--accent2)}
-.character-art{position:absolute;inset:0 0 0 auto;width:42%;background-image:url('./duo-portraits.webp');background-size:200% 100%;background-repeat:no-repeat;mask-image:linear-gradient(to right,transparent,#000 27%);-webkit-mask-image:linear-gradient(to right,transparent,#000 27%)}
-.character-card.jason .character-art{background-image:url('./jason-portrait.webp');background-position:center 25%}
-.character-card.lucia .character-art{background-image:url('./lucia-portrait.webp');background-position:center 25%}
+.character-art{position:absolute;inset:0 0 0 auto;width:42%;background-size:contain;background-repeat:no-repeat;mask-image:linear-gradient(to right,transparent,#000 12%);-webkit-mask-image:linear-gradient(to right,transparent,#000 12%)}
+.character-card.jason .character-art{background-image:url('./jason-portrait.webp');background-position:center center}
+.character-card.lucia .character-art{background-image:url('./lucia-portrait.webp');background-position:center center}
 .character-copy{position:relative;width:65%;min-width:0;text-shadow:0 1px 5px #0008}
 .character-copy .eyebrow{font-size:clamp(20px,3vw,34px);letter-spacing:1px;text-transform:uppercase;font-weight:700;color:var(--ink)}
 .character-copy .character-label{margin:12px 0 3px}
