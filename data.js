@@ -1,4 +1,4 @@
-/* Objectifs de travail, à valider avec les sources avant d'affirmer leur caractère manquable. */
+/* Catalogue de travail audité chapitre 1 (2026-11-28). Sources liées à chaque fiche ; autres chapitres provisoires. Ne pas supprimer/renommer les IDs existants pour préserver les sauvegardes. */
 window.LEONIDA_DATA = [
   {
     "id": "0",
@@ -25,21 +25,262 @@ window.LEONIDA_DATA = [
     "subtitle": "Just Like Paradise",
     "groups": [
       {
+        "title": "Parcours des missions principales — titres FR attestés",
+        "items": [
+          {
+            "id": "route-gear-up",
+            "title": "Gear Up — Préparer son équipement",
+            "detail": "Mission principale du début du chapitre. Le titre français exact dans les menus PS5 reste à confirmer.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-just-scratch",
+            "title": "Juste une Égratignure (Just a Scratch)",
+            "detail": "Mission principale consacrée au véhicule et à sa réparation.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-lab-fees",
+            "title": "Frais de Labo (Lab Fees)",
+            "detail": "Mission principale liée à une collecte pour Brian.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-unwanted",
+            "title": "Attention Indésirable (Unwanted Attention)",
+            "detail": "Mission principale liée à un véhicule à récupérer.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-pipework",
+            "title": "Plomberie (Pipework)",
+            "detail": "Mission principale chez Mandy ; rechercher les cigares jetés avant de partir.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-arnold",
+            "title": "Hé, Arnold ! (Hey Arnold!)",
+            "detail": "Mission principale comportant un choix moral. Son impact sur le final reste incertain.",
+            "kind": "story",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-island",
+            "title": "Island Dreams",
+            "detail": "Mission principale pour Kenton ; intitulé français en jeu à confirmer.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-feng",
+            "title": "Feng Shui",
+            "detail": "Mission principale qui précède plusieurs préparatifs facultatifs pour Lucia.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-coming",
+            "title": "Coming Home",
+            "detail": "Mission principale. Finir d'abord les préparatifs facultatifs qui t'intéressent.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-buck",
+            "title": "BuckMe",
+            "detail": "Mission principale : introduit les comptes bancaires et l'épargne.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-clean",
+            "title": "Nettoyer Après Donnie (Clean Up After Donnie)",
+            "detail": "Mission principale. Attention à ne pas la confondre avec Don Gone.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-earth",
+            "title": "Terre à Terre (Down to Earth)",
+            "detail": "Mission principale ; surveiller ensuite les propositions d'interactions facultatives.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-clear",
+            "title": "Ciel Dégagé (Clear Skies)",
+            "detail": "Mission principale ; terminer les ventes à Donnie avant cette mission si tu souhaites utiliser son service.",
+            "kind": "urgent",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
+              "https://www.gta6.fr/guide/soluce.html"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-building",
+            "title": "Building a Life",
+            "detail": "Mission principale ; intitulé français en jeu à confirmer.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-release",
+            "title": "Permission de Sortie (Day Release)",
+            "detail": "Mission principale ; explorer les interactions facultatives avant de partir.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-swamped",
+            "title": "Bourbier (Swamped)",
+            "detail": "Mission principale ; vérifier les invitations facultatives avant d'aller au marqueur.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-dongone",
+            "title": "Bye Bye Don (Don Gone)",
+            "detail": "Mission principale après Bourbier : récupérer les objets disponibles dans la caravane et le véhicule.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-recalibration",
+            "title": "Recalibrage (Recalibration)",
+            "detail": "Mission principale précédant la séquence de transition de chapitre.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-tourist",
+            "title": "Piège à Touristes (Tourist Trap)",
+            "detail": "POINT DE NON-RETOUR : créer une sauvegarde séparée et terminer les activités facultatives souhaitées AVANT de lancer cette mission.",
+            "kind": "urgent",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-home",
+            "title": "Home Sweet Home",
+            "detail": "Mission principale ; intitulé français exact dans le jeu à confirmer.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "route-discharge",
+            "title": "Discharge Time",
+            "detail": "Fin du chapitre. Intitulé français exact dans le jeu à confirmer.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "crosschecked"
+          }
+        ]
+      },
+      {
         "title": "Les premières décisions",
         "items": [
           {
             "id": "brian-spare",
-            "title": "Choix concernant l'ancien compagnon de Brian",
-            "detail": "Tu as indiqué l'avoir épargné. La portée de ce choix sur le dénouement reste à vérifier.",
+            "title": "Hé, Arnold ! — choix concernant Arnold",
+            "detail": "Si tu as épargné la personne demandée par Brian, tu peux conserver la case cochée. La soluce française évoque Arnold ; l'impact exact sur la fin n'est pas établi.",
             "kind": "story",
-            "confidence": "check"
+            "confidence": "crosschecked",
+            "sources": [
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ]
           },
           {
             "id": "gone-fishing",
-            "title": "Gone Fishing — mission principale",
-            "detail": "Avant de quitter la zone de départ, inspecter les objets et interactions facultatives.",
+            "title": "Partie de Pêche (Gone Fishing) — mission principale",
+            "detail": "Première mission principale du chapitre 1 après le prologue. Vérifier les interactions disponibles avant de quitter la zone.",
             "kind": "general",
-            "confidence": "check"
+            "confidence": "crosschecked",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+            ]
           }
         ]
       },
@@ -49,37 +290,52 @@ window.LEONIDA_DATA = [
           {
             "id": "ashes",
             "title": "Ashes of Glory",
-            "detail": "Chercher dans la chambre, près du lit.",
+            "detail": "Maison de Jason : sur la table près du lit. Cet exemplaire devient inaccessible, mais d'autres exemplaires existent dans le monde.",
             "kind": "collect",
-            "confidence": "check"
+            "confidence": "crosschecked",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations"
+            ]
           },
           {
             "id": "lethal",
             "title": "Lethal By Design",
-            "detail": "Chercher sur la table de la pièce principale.",
+            "detail": "Maison de Jason : sur une table du salon. Cet exemplaire devient inaccessible, mais la collection n'est pas bloquée.",
             "kind": "collect",
-            "confidence": "check"
+            "confidence": "crosschecked",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations"
+            ]
           },
           {
             "id": "orca",
-            "title": "Orca",
-            "detail": "Chercher dans le salon, près de la radio.",
+            "title": "Orca A Whole Different Animal",
+            "detail": "Maison de Jason : table près de la fenêtre est du salon. Cet exemplaire devient inaccessible ; d'autres emplacements sont signalés.",
             "kind": "collect",
-            "confidence": "check"
+            "confidence": "crosschecked",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations"
+            ]
           },
           {
             "id": "offhook",
             "title": "Off the Hook",
-            "detail": "Inspecter le local à outils sous la maison.",
+            "detail": "Maison de Jason : local à outils directement sous la maison. Cet exemplaire devient inaccessible.",
             "kind": "collect",
-            "confidence": "check"
+            "confidence": "crosschecked",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations"
+            ]
           },
           {
             "id": "bodycopy",
             "title": "Body Copy",
-            "detail": "Inspecter la terrasse arrière.",
+            "detail": "Maison de Jason : terrasse arrière, près des équipements de musculation. Cet exemplaire devient inaccessible.",
             "kind": "collect",
-            "confidence": "check"
+            "confidence": "crosschecked",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations"
+            ]
           }
         ]
       },
@@ -89,23 +345,34 @@ window.LEONIDA_DATA = [
           {
             "id": "shirley-rum",
             "title": "Get Shirley’s Rum — activité",
-            "detail": "Vérifier si Shirley demande du rhum et terminer sa demande si elle est disponible.",
+            "detail": "Vérifier si Shirley demande du rhum et terminer sa demande si elle est disponible. Mission facultative propre au chapitre 1 ; elle n'est pas nécessaire pour les trophées ni le 100 %.",
             "kind": "urgent",
-            "confidence": "check"
+            "confidence": "crosschecked",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+            ]
           },
           {
             "id": "shirley-scoot",
             "title": "Steal the Scooter — activité",
-            "detail": "Si Shirley propose une deuxième mission, l'effectuer avant le changement de chapitre.",
+            "detail": "Si Shirley propose une deuxième mission, l'effectuer avant le changement de chapitre. Mission facultative propre au chapitre 1 ; elle n'est pas nécessaire pour les trophées ni le 100 %.",
             "kind": "urgent",
-            "confidence": "check"
+            "confidence": "crosschecked",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+            ]
           },
           {
             "id": "down-meditate",
-            "title": "Down to Earth — interaction",
-            "detail": "Observer si une séance de méditation avec Lucia est proposée après la mission.",
+            "title": "Méditer avec Lucia — chapitre 1",
+            "detail": "Interaction temporaire à la maison de Jason. Elle ne bloque pas le trophée de méditation ni le 100 % si elle est manquée.",
             "kind": "relation",
-            "confidence": "check"
+            "confidence": "crosschecked",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+            ]
           },
           {
             "id": "cal-bar",
@@ -128,17 +395,23 @@ window.LEONIDA_DATA = [
           },
           {
             "id": "donnie-glasses",
-            "title": "Don Gone — lunettes de Donnie",
-            "detail": "Pendant la mission principale Don Gone, fouiller sa caravane avant de partir.",
+            "title": "Bye Bye Don (Don Gone) — lunettes de Donnie",
+            "detail": "Lunettes aviateur signalées dans la salle de bains de sa caravane. Ce point n'apparaît pas dans la soluce détaillée PowerPyx : à vérifier en jeu.",
             "kind": "unique",
-            "confidence": "check"
+            "confidence": "check",
+            "sources": [
+              "https://www.gta6.fr/guide/soluce.html"
+            ]
           },
           {
             "id": "donnie-revolver",
-            "title": "Don Gone — revolver de Donnie",
-            "detail": "Inspecter le coffre du véhicule rouge avant de le quitter.",
+            "title": "Bye Bye Don (Don Gone) — H&L .38 de Donnie",
+            "detail": "Avant de détruire la voiture de Donnie, ouvrir son coffre et récupérer la variante unique du revolver H&L .38. Objet manquable.",
             "kind": "unique",
-            "confidence": "check"
+            "confidence": "crosschecked",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
+            ]
           }
         ]
       },
@@ -148,16 +421,48 @@ window.LEONIDA_DATA = [
           {
             "id": "ch1-profile",
             "title": "Suivre le profil Professionnel",
-            "detail": "Réduire les dommages inutiles et contrôler les décisions plutôt que multiplier les violences.",
+            "detail": "Garder un profil Professionnel avec les deux personnages si tu vises la variante de fin la plus favorable. Ce profil n'est toutefois pas requis pour les trophées.",
             "kind": "story",
-            "confidence": "general"
+            "confidence": "crosschecked",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-endings-guide/",
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+            ]
           },
           {
             "id": "ch1-save",
-            "title": "Créer une sauvegarde indépendante",
-            "detail": "Ne pas écraser la sauvegarde du début du chapitre.",
+            "title": "Sauvegarde avant Piège à Touristes (Tourist Trap)",
+            "detail": "Créer une sauvegarde manuelle dédiée après Recalibrage et avant Piège à Touristes. C'est la dernière période d'exploration libre du chapitre.",
             "kind": "save",
-            "confidence": "general"
+            "confidence": "crosschecked",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Précautions et repères pour le 100 % (non manquables)",
+        "items": [
+          {
+            "id": "new-scan",
+            "title": "Scanner les nouveaux véhicules (WAiNK)",
+            "detail": "Scanner les véhicules rencontrés dès le début permet d'avancer sur l'objectif final. Il ne faut pas scanner tous les véhicules.",
+            "kind": "collect",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "new-animals",
+            "title": "Observer les animaux aux jumelles",
+            "detail": "Étudier les espèces rencontrées ; la checklist des 100 % ne demande qu'une partie des espèces disponibles.",
+            "kind": "collect",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+            ],
+            "confidence": "crosschecked"
           }
         ]
       }
