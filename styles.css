@@ -229,3 +229,33 @@ html[data-view=journal] .journal-list .notice {line-height:1.55}
 
 /* Settings: scoped visual hierarchy */
 .settings-controls .settings-subhead{font-size:1.15em;color:var(--accent);margin:0 0 16px}.settings-controls .settings-separated{border-top:1px solid var(--surface-edge);padding-top:20px;margin-top:22px}.settings-controls .search{width:100%}.settings-backup{border-top:2px solid var(--accent)}.settings-backup .warning{background:rgba(120,72,48,.25);border-left:3px solid #e6ac8b;padding:12px 15px}.settings-version{display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap}.settings-version p{margin:0}.settings-version #update-status{flex-basis:100%}.settings-about{font-size:.9em}.settings-controls+.theme-preview{min-height:320px}.settings-backup .tools{flex-wrap:wrap}@media(max-width:540px){.settings-controls+.theme-preview{min-height:300px}.settings-version .action{width:100%}}
+
+/* v0.32.9 — final responsive polish */
+html[data-view=accueil] .region-heading .eyebrow,html[data-view=accueil] .now-heading h2,html[data-view=accueil] .chapters-heading h2{color:#fff;text-shadow:0 1px 4px #07171e,0 0 9px #07171e}
+html[data-view=accueil] .dashboard-info summary{min-height:44px}
+.character-copy{width:58%}
+.character-art{width:42%;background-size:cover;background-position:center top}
+.character-card.jason .character-art,.character-card.lucia .character-art{background-position:center top}
+.relation-hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;padding:18px}
+.relation-art{max-width:510px;justify-self:center}
+.finance-balance{padding:18px}
+.finance-icon{width:30px;height:30px;margin-bottom:8px}
+.finance-balance h2,.finance-target h2{font-size:clamp(22px,2.7vw,32px)}
+.finance-target{padding:16px 18px;margin-bottom:14px}
+.finance-entry input{scroll-margin-bottom:130px}
+.vigilance-summary{margin-bottom:18px}
+.vigilance-empty{padding:18px}
+html[data-view=journal] .journal-detail label{display:block;margin-bottom:6px}
+html[data-view=journal] .journal-detail textarea{scroll-margin-bottom:130px}
+.settings-controls .settings-subhead.settings-separated{border-top:1px solid var(--surface-edge);padding-top:18px;margin-top:22px}
+.settings-controls label{scroll-margin-bottom:130px}
+.mission-actions{display:flex;flex-wrap:wrap;gap:10px}
+.mission-actions .action:last-child{margin-left:auto}
+@media(orientation:portrait),(max-width:760px){
+.main{padding-bottom:calc(150px + env(safe-area-inset-bottom,0px))}
+html{scroll-padding-bottom:calc(140px + env(safe-area-inset-bottom,0px))}
+.character-card{padding:16px;min-height:230px}
+.character-copy .action{padding-inline:10px}
+.finance-balance{padding:16px}
+}
+@media(max-width:620px){.relation-hero{grid-template-columns:1fr;gap:12px}.character-copy{width:60%}}
