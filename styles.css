@@ -24,3 +24,20 @@
 .mission-detail>.objective{background:#282039;border:1px solid #453651;border-radius:14px}
 @media(max-width:850px){.mission-layout{grid-template-columns:minmax(175px,35%) minmax(0,1fr);gap:12px}.mission-menu{max-height:66dvh}}
 @media(max-width:620px){.mission-layout{grid-template-columns:1fr}.mission-menu{position:static;max-height:230px}.mission-detail{min-width:0}}
+
+/* v0.7 — single scrolling surface, full-width mission screens */
+.mission-screen{min-width:0}
+.full-mission-picker{display:grid;gap:10px}
+.full-mission-picker .mission-option{width:100%;background:#282036;border:1px solid #453651;padding:17px 18px;min-height:70px;align-items:center;font-size:16px}
+.full-mission-picker .mission-option.active{background:#52354d;border-color:#80536c}
+.mission-option-text{flex:1;min-width:0}
+.mission-option-text strong{display:block;font-weight:650}
+.mission-option-text small{display:block;font-size:12px;color:#c7b5d5;margin-top:5px}
+.mission-chevron{font-size:28px;color:#d9a4cc}
+.mission-topbar{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:20px}
+.mission-topbar .action{min-height:48px}
+.slide-forward{animation:mission-in-right .25s ease-out both}
+.slide-back{animation:mission-in-left .25s ease-out both}
+@keyframes mission-in-right{from{transform:translateX(24px);opacity:0}to{transform:translateX(0);opacity:1}}
+@keyframes mission-in-left{from{transform:translateX(-24px);opacity:0}to{transform:translateX(0);opacity:1}}
+@media(prefers-reduced-motion:reduce){.slide-forward,.slide-back{animation:none}}
