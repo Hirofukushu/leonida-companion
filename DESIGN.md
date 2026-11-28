@@ -32,3 +32,10 @@ Les assets sont facultatifs pour le démarrage du service worker afin qu'un fich
 Clé localStorage historique inchangée : leonida-companion-state-v1. Format JSON v1 conservé ; champ appearance ajouté. Les sauvegardes anciennes restent importables, sans écraser les préférences d'apparence si ce champ est absent. Le catalogue est inchangé ; son exactitude éditoriale n'est pas certifiée par cette refonte.
 
 43 vérifications fonctionnelles et structurelles simulées réussies avant la dernière correction de retour du mode immersif. Le rendu réel, la performance, le contraste et le comportement tactile dans Chrome iPad restent à vérifier après publication. Les cinq autres fonds sont volontairement différés. Ne pas fusionner avant ajout et vérification des trois fichiers graphiques.
+
+## v0.30.1 — finitions validées après les captures réelles Chrome iPad
+- Signature graphique originale (soleil/horizon), nom permanent et région dynamique, accès direct aux réglages d'ambiance.
+- Accueil compact et asymétrique : étape et progression dans une carte, suggestions immédiatement accessibles, informations techniques repliées mais conservées.
+- Modules secondaires cliquables en entier, vigilance sans alerte plus discrète, portraits existants intégrés à Jason & Lucia, journal visible plus haut en paysage.
+- Verre plus fin, bordures et reflets sobres, fond moins assombri, dock portrait recentré avec marges et dégagement de fin de page.
+- Pas de nouveaux fonds ou portraits ; aucun changement de catalogue, de règles, de sauvegardes ni de protection anti-spoiler. Le rendu réel en portrait et paysage reste à valider.
