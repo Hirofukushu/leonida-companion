@@ -1,4 +1,4 @@
-/* v0.15 — chapitre 3, audit groupé */
+/* v0.16 — chapitre 4, audit groupé */
 window.LEONIDA_DATA = [
   {
     "id": "0",
@@ -2458,31 +2458,789 @@ window.LEONIDA_DATA = [
   {
     "id": "4",
     "title": "Chapitre 4",
-    "subtitle": "Avant les dernières étapes",
+    "subtitle": "Vice City, Baby (titre français à confirmer)",
     "groups": [
       {
-        "title": "Ne pas précipiter l'histoire",
+        "title": "Missions principales et repères",
         "items": [
           {
-            "id": "felipe",
-            "title": "Bad Driver! — activité",
-            "detail": "Si une invitation liée à Felipe apparaît, vérifier sa disponibilité avant Power Play.",
-            "kind": "urgent",
-            "confidence": "check"
+            "id": "c4-ocean",
+            "title": "Ocean Beach",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vérifie les découvertes de ton logement précédent avant de déménager.",
+            "hint": "Vérifie les découvertes de ton logement précédent avant de déménager.",
+            "solution": "Le changement de logement intervient à cette étape. Les lectures précédentes sont signalées ailleurs, mais l'accès à la récompense du portable est incertain.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
           },
           {
-            "id": "pete-gun",
-            "title": "Passing the Torch — objet potentiel",
-            "detail": "Fouiller les zones accessibles à Pilot Pete ; présence de l'arme KZ-59 à confirmer.",
+            "id": "c4-life",
+            "title": "Another Life",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suis les interactions proposées dans le nouveau logement.",
+            "hint": "Suis les interactions proposées dans le nouveau logement.",
+            "solution": "Repère les services du nouvel hôtel et les marqueurs du journal.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-pool",
+            "title": "Pool Day",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Après cette étape, surveille les nouveaux contacts.",
+            "hint": "Après cette étape, surveille les nouveaux contacts.",
+            "solution": "Plusieurs demandes facultatives apparaissent après cette étape ; consulte les sous-objectifs.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-cars",
+            "title": "Company Cars",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Parle au concierge et choisis selon tes préférences.",
+            "hint": "Parle au concierge et choisis selon tes préférences.",
+            "solution": "Santino, à l'hôtel, propose un véhicule gratuit. Vérifie les options en jeu avant de confirmer.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-lawyer",
+            "title": "Lawyer Up",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suis le rendez-vous et prévois une réserve financière.",
+            "hint": "Suis le rendez-vous et prévois une réserve financière.",
+            "solution": "Rends-toi au bureau d'Abe à Downtown ; parle aux personnes de l'accueil puis monte au rendez-vous.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-heavy",
+            "title": "Heavy Lifting",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vérifie les propositions facultatives après la mission.",
+            "hint": "Vérifie les propositions facultatives après la mission.",
+            "solution": "Suis le marqueur du journal ; une sortie de couple est ensuite signalée.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-party",
+            "title": "Party Hard",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Surveille les nouvelles demandes après le travail.",
+            "hint": "Surveille les nouvelles demandes après le travail.",
+            "solution": "La demande facultative de Felipe et le paiement sont signalés après cette étape.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-photo",
+            "title": "Photo/Shoot",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suis les objectifs de la séance.",
+            "hint": "Suis les objectifs de la séance.",
+            "solution": "Aucun choix Professionnel précis n'est établi dans les sources consultées.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-gainz",
+            "title": "Making Gainz",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Lucia, réfléchis avant d'accepter un changement durable.",
+            "hint": "Avec Lucia, réfléchis avant d'accepter un changement durable.",
+            "solution": "Le choix de Nate peut modifier durablement l'apparence de Lucia. Voir la fiche dédiée.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-blood",
+            "title": "Blood Sweat and Gear",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Lucia, explore les espaces nouvellement accessibles.",
+            "hint": "Avec Lucia, explore les espaces nouvellement accessibles.",
+            "solution": "L'accès à une partie de la salle Ajax Gym est signalé à cette étape.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-baggage",
+            "title": "Too Much Baggage",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Jason, suis les repères du journal.",
+            "hint": "Avec Jason, suis les repères du journal.",
+            "solution": "Étape de préparation ; aucun objet manquable distinct confirmé.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-watch",
+            "title": "Watch It",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Jason, suis le rendez-vous.",
+            "hint": "Avec Jason, suis le rendez-vous.",
+            "solution": "Aucun objet unique confirmé dans les extraits consultés.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-amateur",
+            "title": "Amateur Hour",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Lucia, poursuis les exercices proposés.",
+            "hint": "Avec Lucia, poursuis les exercices proposés.",
+            "solution": "Surveille les appels après la mission.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-cash",
+            "title": "Cash Injections",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Lucia, attends le contact si aucun marqueur ne s'affiche.",
+            "hint": "Avec Lucia, attends le contact si aucun marqueur ne s'affiche.",
+            "solution": "Fais les étapes disponibles et vérifie le journal.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-dirty",
+            "title": "Dirty Work",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suis les objectifs, puis vérifie les appels.",
+            "hint": "Suis les objectifs, puis vérifie les appels.",
+            "solution": "Des attentes intermédiaires sont répertoriées ensuite.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-babysitting",
+            "title": "Adventures in Babysitting",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Jason, réponds au rendez-vous.",
+            "hint": "Avec Jason, réponds au rendez-vous.",
+            "solution": "Suis les objectifs et consulte les nouveaux messages après la mission.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-evidence",
+            "title": "Fresh Evidence",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Observe les indices avant de répondre.",
+            "hint": "Observe les indices avant de répondre.",
+            "solution": "Une énigme visuelle est documentée ; consulte la source détaillée si nécessaire.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-child",
+            "title": "Child’s Play",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Surveille immédiatement les invitations après la mission.",
+            "hint": "Surveille immédiatement les invitations après la mission.",
+            "solution": "Une activité facultative à durée limitée peut apparaître avec Lucia.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-power",
+            "title": "Power Play",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Termine la demande facultative urgente avant de lancer cette mission.",
+            "hint": "Termine la demande facultative urgente avant de lancer cette mission.",
+            "solution": "Plusieurs guides placent ici l'échéance de la mission de Felipe.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-surveillance",
+            "title": "Close Surveillance",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Jason, suis les instructions affichées.",
+            "hint": "Avec Jason, suis les instructions affichées.",
+            "solution": "Étape de préparation ; pas de récompense unique vérifiée.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-delivery",
+            "title": "Delivery Method",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Jason, suis le rendez-vous.",
+            "hint": "Avec Jason, suis le rendez-vous.",
+            "solution": "Étape de préparation ; consulte les objectifs affichés.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-team",
+            "title": "Team Building",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Lucia, vérifie les options proposées.",
+            "hint": "Avec Lucia, vérifie les options proposées.",
+            "solution": "Le rendez-vous se déroule à Ajax Gym selon le guide français.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-catered",
+            "title": "Fully Catered",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Termine les préparatifs en cours.",
+            "hint": "Termine les préparatifs en cours.",
+            "solution": "Après cette étape, un appel peut être nécessaire pour poursuivre.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-headliners",
+            "title": "Headliners",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Observe les options avant de les confirmer.",
+            "hint": "Observe les options avant de les confirmer.",
+            "solution": "Les choix de cette mission sont documentés dans des guides mais leurs effets durables restent incertains.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-heist",
+            "title": "VCIA Takedown",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Inspecte les récompenses facultatives avant de quitter chaque zone.",
+            "hint": "Inspecte les récompenses facultatives avant de quitter chaque zone.",
+            "solution": "Une variante d'équipement unique est signalée durant cette mission.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-loose",
+            "title": "Tie Up Loose Ends",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vérifie les tâches et messages restants.",
+            "hint": "Vérifie les tâches et messages restants.",
+            "solution": "Une activité facultative supplémentaire devient disponible vers la fin du chapitre.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-sunset",
+            "title": "Sunset",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Sauvegarde avant toute interaction de départ.",
+            "hint": "Sauvegarde avant toute interaction de départ.",
+            "solution": "Plusieurs guides placent le point de non-retour du chapitre à cette mission.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          },
+          {
+            "id": "c4-zero",
+            "title": "Starting From Zero",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suis les objectifs affichés.",
+            "hint": "Suis les objectifs affichés.",
+            "solution": "Dernière étape du chapitre dans le sommaire de référence.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Activités et découvertes",
+        "items": [
+          {
+            "id": "c4-old-home",
+            "title": "Dernière vérification du logement précédent",
+            "detail": "Vérifie les découvertes non cochées du chapitre précédent.",
+            "hint": "Vérifie les découvertes non cochées du chapitre précédent.",
+            "solution": "Les guides signalent la perte d'accès au logement lors du déménagement ; la récompense de l'ordinateur doit être vérifiée avant de partir.",
+            "kind": "urgent",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
+              "https://thegameswiki.com/gta6/wiki/missable-content-and-points-of-no-return"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-freecar",
+            "title": "Choix du véhicule offert",
+            "detail": "Compare les options proposées par le concierge.",
+            "hint": "Compare les options proposées par le concierge.",
+            "solution": "Le guide français confirme un véhicule gratuit. Le modèle et les conditions de remplacement doivent être vérifiés dans ton édition.",
+            "kind": "relation",
+            "sources": [
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/",
+              "https://atlasgta6.com/fr-FR/missions/chapter-4"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-date",
+            "title": "It’s A Date! — sortie de couple",
+            "detail": "Accepte la sortie si elle apparaît.",
+            "hint": "Accepte la sortie si elle apparaît.",
+            "solution": "Le rendez-vous est signalé au Courtyard Bar de Stockyard. Il augmente la relation ; aucune conséquence définitive du refus n'est établie.",
+            "kind": "relation",
+            "sources": [
+              "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/",
+              "https://gtaexplained.com/gta-6-walkthrough-chapter-4/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-fee",
+            "title": "Pay Abe’s Fee",
+            "detail": "Consulte la demande de paiement avant de poursuivre.",
+            "hint": "Consulte la demande de paiement avant de poursuivre.",
+            "solution": "Le guide des étapes courtes indique 75 000 $ à transférer. Vérifie le montant et le compte dans le message du jeu.",
+            "kind": "general",
+            "sources": [
+              "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/",
+              "https://gta6walk.com/walkthrough/errands-chapter-4/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "felipe",
+            "title": "Bad Driver! — rencontre facultative",
+            "detail": "Réponds à la demande rapidement, avant Power Play.",
+            "hint": "Réponds à la demande rapidement, avant Power Play.",
+            "solution": "Andrea indique un bar de Millport, dans le comté de Lummox. Plusieurs guides signalent que la mission disparaît au lancement de Power Play. Le choix de dialogue est traité séparément au niveau 3.",
+            "kind": "urgent",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
+              "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
+              "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+            ],
+            "confidence": "sourced",
+            "availability": "missable"
+          },
+          {
+            "id": "c4-felipe-choice",
+            "title": "Choix facultatif — récompense",
+            "detail": "Privilégie une résolution calme si tu souhaites découvrir la suite.",
+            "hint": "Privilégie une résolution calme si tu souhaites découvrir la suite.",
+            "solution": "Épargner Felipe ouvre Collect Felipe’s Gift ; l'autre choix donne une récompense en argent signalée à 20 000 $. Aucun impact sur la meilleure fin n'est établi.",
+            "kind": "story",
+            "sources": [
+              "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
+              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-felipe-gift",
+            "title": "Collect Felipe’s Gift",
+            "detail": "Surveille le message si tu as choisi l'option correspondante.",
+            "hint": "Surveille le message si tu as choisi l'option correspondante.",
+            "solution": "Après avoir épargné Felipe, attends son message puis suis le marqueur de récupération de son véhicule. L'échéance exacte n'est pas établie.",
             "kind": "unique",
-            "confidence": "check"
+            "sources": [
+              "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
+              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-eddie",
+            "title": "Attend Eddie Acosta’s Party",
+            "detail": "Présente-toi seul si l'invitation apparaît.",
+            "hint": "Présente-toi seul si l'invitation apparaît.",
+            "solution": "La fête est signalée au Y Hotel ; le sommaire indique SOLO ONLY. Les conditions exactes de choix et leurs conséquences ne sont pas confirmées.",
+            "kind": "relation",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://gtaexplained.com/gta-6-walkthrough-chapter-4/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-nate-choice",
+            "title": "Choix de changement d'apparence",
+            "detail": "Tu peux refuser une modification permanente de ton personnage.",
+            "hint": "Tu peux refuser une modification permanente de ton personnage.",
+            "solution": "Des guides indiquent que les produits proposés par Nate peuvent changer durablement le physique de Lucia. Aucun avantage Professionnel ou effet sur la fin n'est établi.",
+            "kind": "story",
+            "sources": [
+              "https://gtahubmap.com/fr/guides/missables/",
+              "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-remote",
+            "title": "Lecture — Remote Strike",
+            "detail": "Explore le niveau nouvellement accessible de la salle.",
+            "hint": "Explore le niveau nouvellement accessible de la salle.",
+            "solution": "Le magazine est signalé sur le billard près des casiers du Trauma Floor d'Ajax Gym à Washington Beach. Son caractère manquable n'est pas établi.",
+            "kind": "collect",
+            "sources": [
+              "https://gta6pocket.com/en/magazines-books-comics/",
+              "https://game-checklists.com/gta6/magazines-books-comics-checklist/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-call-nate",
+            "title": "Call Nate",
+            "detail": "Consulte ton téléphone avec Lucia.",
+            "hint": "Consulte ton téléphone avec Lucia.",
+            "solution": "Étape courte indiquée au sommaire ; suis le journal.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-nate-wait",
+            "title": "Nate Will Be in Touch",
+            "detail": "Avance sur les autres missions en attendant le contact.",
+            "hint": "Avance sur les autres missions en attendant le contact.",
+            "solution": "Le guide des tâches courtes confirme une phase d'attente.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-rafa",
+            "title": "Rafa’s Kidnapping",
+            "detail": "Vérifie les nouveaux messages avec Jason.",
+            "hint": "Vérifie les nouveaux messages avec Jason.",
+            "solution": "Étape intermédiaire du sommaire ; suis les objectifs en jeu.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-shayna",
+            "title": "This is a Free Call From… — invitation à durée limitée",
+            "detail": "Avec Lucia, donne la priorité au sablier dès son apparition.",
+            "hint": "Avec Lucia, donne la priorité au sablier dès son apparition.",
+            "solution": "Le marqueur Pick Up Shayna est signalé près de Hamlet. Réponds dès que l'appel apparaît et suis le journal. Le délai précis n'est pas confirmé.",
+            "kind": "urgent",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
+              "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+            ],
+            "confidence": "sourced",
+            "availability": "missable"
+          },
+          {
+            "id": "c4-shayna-choice",
+            "title": "Choix de dialogue facultatif",
+            "detail": "Privilégie la désescalade.",
+            "hint": "Privilégie la désescalade.",
+            "solution": "Le guide indique une option Not worth it ; l'autre option entraîne une issue violente. L'effet exact sur le profil et la fin n'est pas établi.",
+            "kind": "story",
+            "sources": [
+              "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-plans",
+            "title": "Heist Plans in Place",
+            "detail": "Attends l'appel après les préparatifs.",
+            "hint": "Attends l'appel après les préparatifs.",
+            "solution": "Le journal peut afficher une tâche d'attente. Termine les autres objectifs disponibles.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-heist-item",
+            "title": "Équipement particulier à récupérer",
+            "detail": "Inspecte les objets accessibles avant de rejoindre le véhicule de départ.",
+            "hint": "Inspecte les objets accessibles avant de rejoindre le véhicule de départ.",
+            "solution": "Plusieurs guides signalent une variante unique au sol pendant la dernière séquence avec Jason. Vérifie l'indication de ramassage avant de quitter la zone.",
+            "kind": "unique",
+            "sources": [
+              "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+              "https://gtahubmap.com/fr/guides/missables/"
+            ],
+            "confidence": "sourced",
+            "availability": "missable"
+          },
+          {
+            "id": "c4-money",
+            "title": "That’s Where The Money Is…",
+            "detail": "Consulte le nouveau rendez-vous facultatif.",
+            "hint": "Consulte le nouveau rendez-vous facultatif.",
+            "solution": "Après l'étape principale, Yasmani propose une activité au Café Orquídea, Ocean Beach. Elle débloque d'autres activités qui restent accessibles plus tard.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/",
+              "https://www.gta6walk.com/walkthrough/thats-where-the-money-is/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-valentina",
+            "title": "Call Valentina Back",
+            "detail": "Vérifie ton téléphone.",
+            "hint": "Vérifie ton téléphone.",
+            "solution": "Étape courte répertoriée au sommaire ; suis le journal.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/"
+            ],
+            "confidence": "sourced"
           },
           {
             "id": "ch4-save",
-            "title": "Sauvegarde avant Sunset",
-            "detail": "Sauvegarder avant le changement de chapitre, si la mission s'appelle Sunset.",
+            "title": "Sauvegarde avant la transition",
+            "detail": "Conserve un emplacement manuel séparé avant de poursuivre.",
+            "hint": "Conserve un emplacement manuel séparé avant de poursuivre.",
+            "solution": "Les guides indiquent que Sunset enchaîne les dernières missions et limite l'exploration. Sauvegarde avant d'interagir à la réception.",
             "kind": "save",
-            "confidence": "check"
+            "sources": [
+              "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/",
+              "https://lootmapped.com/fr/gta-6/walkthrough/missables/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-relation",
+            "title": "Vérification de la relation",
+            "detail": "Profite des interactions de couple encore proposées.",
+            "hint": "Profite des interactions de couple encore proposées.",
+            "solution": "Les guides conseillent d'entretenir la relation avant la transition. Aucun seuil garantissant une fin précise n'est confirmé par cet audit.",
+            "kind": "relation",
+            "sources": [
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-pete1",
+            "title": "Pilot Pete — Passing the Torch",
+            "detail": "Avec Jason, surveille l'appel après cette étape.",
+            "hint": "Avec Jason, surveille l'appel après cette étape.",
+            "solution": "Le rendez-vous est situé à Sundown Private Airfield. Explore le hangar avant de poursuivre les objectifs. La série reste généralement disponible après l'histoire selon le sommaire.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/",
+              "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "pete-gun",
+            "title": "Pilot Pete — équipement unique",
+            "detail": "Inspecte l'arrière du hangar au premier rendez-vous.",
+            "hint": "Inspecte l'arrière du hangar au premier rendez-vous.",
+            "solution": "Les guides concordent sur un équipement unique posé sur une table derrière la porte rouge. Récupère-le avant de quitter le hangar.",
+            "kind": "unique",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/",
+              "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
+              "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+            ],
+            "confidence": "sourced",
+            "availability": "missable"
+          },
+          {
+            "id": "c4-pete2",
+            "title": "Pilot Pete — Backseat Pilot",
+            "detail": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
+            "hint": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
+            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.",
+            "kind": "general",
+            "sources": [
+              "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-pete3",
+            "title": "Pilot Pete — Pete’s Deliveries: Southpoint Airfield",
+            "detail": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
+            "hint": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
+            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.",
+            "kind": "general",
+            "sources": [
+              "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-pete4",
+            "title": "Pilot Pete — Pete’s Deliveries: Avery Allen & Co.",
+            "detail": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
+            "hint": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
+            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.",
+            "kind": "general",
+            "sources": [
+              "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-pete5",
+            "title": "Pilot Pete — Deliver Packages",
+            "detail": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
+            "hint": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
+            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.",
+            "kind": "general",
+            "sources": [
+              "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-billy4",
+            "title": "Billy — The Impaler",
+            "detail": "Surveille les invitations après les activités précédentes.",
+            "hint": "Surveille les invitations après les activités précédentes.",
+            "solution": "Le sommaire confirme cette suite de Billy. Le moment exact du déblocage dans le chapitre reste à confirmer.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "sourced"
+          },
+          {
+            "id": "c4-billy5",
+            "title": "Billy — Hometown Heroes",
+            "detail": "Poursuis la série quand le contact revient.",
+            "hint": "Poursuis la série quand le contact revient.",
+            "solution": "Dernière étape répertoriée de la série de Billy, sans échéance certaine.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "sourced"
           }
         ]
       }
