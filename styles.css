@@ -209,3 +209,20 @@ html[data-view=finances] .duo-tabs .action.primary{background:var(--accent);colo
 .vigilance-personal-row:first-child{padding-top:0}.vigilance-personal-row:last-child{padding-bottom:0}
 .vigilance-personal-row .grow{min-width:0;flex:1}.vigilance-personal-row p{margin:5px 0 0}
 @media(max-width:620px){.vigilance-summary{gap:10px}.vigilance-metric{padding:14px}.vigilance-personal-row{flex-wrap:wrap}.vigilance-personal-row .grow{flex-basis:65%}}
+
+/* Journal — visual refinement */
+html[data-view=journal] .journal-layout {gap:24px}
+html[data-view=journal] .journal-list>button[data-journal-new] {margin-bottom:14px;min-height:48px}
+html[data-view=journal] .journal-list>.panel {padding:20px;border-radius:20px}
+html[data-view=journal] .journal-day {margin:24px 0 12px;padding-left:14px;letter-spacing:1.6px}
+html[data-view=journal] .journal-list #journal-results>.journal-entry {margin:0 0 12px 10px;padding:20px;border-radius:16px;border-left-width:3px}
+html[data-view=journal] .journal-entry h3 {font-size:1.2em;overflow-wrap:anywhere}
+html[data-view=journal] .journal-entry .tools {display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+html[data-view=journal] .journal-entry [data-journal-open] {background:var(--accent);color:#17313b;border-color:transparent;font-weight:700}
+html[data-view=journal] .journal-detail>.panel {padding:clamp(18px,3vw,30px);border-radius:20px;border-top:2px solid var(--accent)}
+html[data-view=journal] .journal-detail .search {margin-bottom:10px}
+html[data-view=journal] #journal-body {min-height:240px;padding:16px;line-height:1.65;border-radius:12px}
+html[data-view=journal] .journal-paper {line-height:1.65;overflow-wrap:anywhere}
+html[data-view=journal] .journal-paper h2 {color:#263c3c}
+html[data-view=journal] .journal-detail .tools {flex-wrap:wrap;gap:10px}
+html[data-view=journal] .journal-list .notice {line-height:1.55}
