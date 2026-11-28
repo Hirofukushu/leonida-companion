@@ -1,4 +1,4 @@
-/* v0.8 — identifiants historiques préservés */
+/* v0.9 — audit partiel du chapitre 1 */
 window.LEONIDA_DATA = [
   {
     "id": "0",
@@ -22,7 +22,7 @@ window.LEONIDA_DATA = [
   {
     "id": "1",
     "title": "Chapitre 1",
-    "subtitle": "Just Like Paradise",
+    "subtitle": "Un goût de paradis",
     "groups": [
       {
         "title": "Parcours des missions principales — titres FR attestés",
@@ -264,11 +264,13 @@ window.LEONIDA_DATA = [
           {
             "id": "brian-spare",
             "title": "Hé, Arnold ! — choix concernant Arnold",
-            "detail": "Si tu as épargné la personne demandée par Brian, tu peux conserver la case cochée. La soluce française évoque Arnold ; l'impact exact sur la fin n'est pas établi.",
+            "detail": "Tu peux conserver ton choix d'épargner Arnold. Les guides ne démontrent pas que ce choix empêche la meilleure fin. Aucune conséquence narrative n'est dévoilée ici.",
             "kind": "story",
             "confidence": "crosschecked",
             "sources": [
-              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+              "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-arnold-kill-or-spare/"
             ]
           },
           {
@@ -290,52 +292,57 @@ window.LEONIDA_DATA = [
           {
             "id": "ashes",
             "title": "Ashes of Glory",
-            "detail": "Maison de Jason : sur la table près du lit. Cet exemplaire devient inaccessible, mais d'autres exemplaires existent dans le monde.",
+            "detail": "Maison de Jason : sur la table près du lit. Cet emplacement disparaît après le chapitre 1, mais le guide indique que les lectures sont disponibles ailleurs.",
             "kind": "collect",
-            "confidence": "crosschecked",
+            "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations"
-            ]
+            ],
+            "availability": "recoverable"
           },
           {
             "id": "lethal",
             "title": "Lethal By Design",
-            "detail": "Maison de Jason : sur une table du salon. Cet exemplaire devient inaccessible, mais la collection n'est pas bloquée.",
+            "detail": "Maison de Jason : sur une table du salon. Cet emplacement disparaît après le chapitre 1, mais le guide indique que les lectures sont disponibles ailleurs.",
             "kind": "collect",
-            "confidence": "crosschecked",
+            "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations"
-            ]
+            ],
+            "availability": "recoverable"
           },
           {
             "id": "orca",
             "title": "Orca A Whole Different Animal",
-            "detail": "Maison de Jason : table près de la fenêtre est du salon. Cet exemplaire devient inaccessible ; d'autres emplacements sont signalés.",
+            "detail": "Maison de Jason : table près de la fenêtre est du salon. Cet emplacement disparaît après le chapitre 1, mais le guide indique que les lectures sont disponibles ailleurs.",
             "kind": "collect",
-            "confidence": "crosschecked",
+            "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations"
-            ]
+            ],
+            "availability": "recoverable"
           },
           {
             "id": "offhook",
             "title": "Off the Hook",
-            "detail": "Maison de Jason : local à outils directement sous la maison. Cet exemplaire devient inaccessible.",
+            "detail": "Maison de Jason : local à outils directement sous la maison. Cet emplacement disparaît après le chapitre 1, mais le guide indique que les lectures sont disponibles ailleurs.",
             "kind": "collect",
-            "confidence": "crosschecked",
+            "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations"
-            ]
+            ],
+            "availability": "recoverable"
           },
           {
             "id": "bodycopy",
             "title": "Body Copy",
-            "detail": "Maison de Jason : terrasse arrière, près des équipements de musculation. Cet exemplaire devient inaccessible.",
+            "detail": "Maison de Jason : terrasse arrière, près des équipements de musculation. Cet emplacement disparaît après le chapitre 1, mais le guide indique que les lectures sont disponibles ailleurs.",
             "kind": "collect",
-            "confidence": "crosschecked",
+            "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations"
-            ]
+            ],
+            "availability": "recoverable"
           }
         ]
       },
@@ -345,34 +352,37 @@ window.LEONIDA_DATA = [
           {
             "id": "shirley-rum",
             "title": "Shirley — Get Shirley’s Rum (rhum)",
-            "detail": "Parler à Shirley près de la maison de Jason lorsqu'elle propose son service. Acheter une bouteille de rhum Salty Squid à Three Sheets Liquor, puis la lui rapporter. À terminer AVANT de lancer Tourist Trap : cette activité disparaît ensuite.",
+            "detail": "Avec Jason, après les quatre travaux initiaux, Shirley t'interpelle près de chez elle sur le trajet vers Plomberie. Va à Three Sheets Liquor au sud, demande le rhum au vendeur et rapporte-le. Gain de concentration et de réputation Professionnel. Termine avant de lancer Tourist Trap.",
             "kind": "urgent",
-            "confidence": "crosschecked",
+            "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
-              "https://www.gta6walk.com/fr/personnages/shirley-baker-missions/"
-            ]
+              "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/"
+            ],
+            "availability": "missable"
           },
           {
             "id": "shirley-scoot",
             "title": "Shirley — Steal the Scooter (scooter)",
-            "detail": "Après la première course pour Shirley, attendre qu'elle propose un second service (des guides évoquent environ un jour en jeu). Récupérer le scooter de Peggy et le rapporter à Shirley. À terminer AVANT Tourist Trap.",
+            "detail": "Termine d'abord le service du rhum, puis retourne voir Shirley quand le second service apparaît. À accomplir avant Tourist Trap. Délai exact non confirmé.",
             "kind": "urgent",
-            "confidence": "crosschecked",
+            "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
-              "https://www.gta6walk.com/fr/personnages/shirley-baker-missions/"
-            ]
+              "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/",
+              "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/"
+            ],
+            "availability": "missable"
           },
           {
             "id": "down-meditate",
             "title": "Méditer avec Lucia — chapitre 1",
-            "detail": "Interaction temporaire à la maison de Jason. Elle ne bloque pas le trophée de méditation ni le 100 % si elle est manquée.",
+            "detail": "Après Terre à Terre, surveille Lucia dans la cuisine de la maison de Jason le matin. Accepte sa proposition et rejoins-la sur la terrasse. L'interaction de ce chapitre est unique, mais une initiation de remplacement existe plus tard. Le moment précis peut varier.",
             "kind": "relation",
-            "confidence": "crosschecked",
+            "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
-            ]
+              "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+              "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/"
+            ],
+            "availability": "missable"
           },
           {
             "id": "cal-bar",
@@ -411,12 +421,13 @@ window.LEONIDA_DATA = [
           {
             "id": "donnie-revolver",
             "title": "Bye Bye Don (Don Gone) — revolver H&L .38",
-            "detail": "La mission commence immédiatement après Bourbier (Swamped). Récupérer la variante unique du revolver dans le COFFRE de la voiture de Donnie AVANT de détruire le véhicule. Cette arme est signalée comme définitivement manquable.",
+            "detail": "Pendant Bye Bye Don, récupérer la variante Donnie’s H&L .38 dans le coffre de la voiture avant de terminer l'objectif concernant le véhicule.",
             "kind": "unique",
-            "confidence": "crosschecked",
+            "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
-            ]
+            ],
+            "availability": "missable"
           }
         ]
       },
@@ -426,9 +437,9 @@ window.LEONIDA_DATA = [
           {
             "id": "ch1-profile",
             "title": "Suivre le profil Professionnel",
-            "detail": "Garder un profil Professionnel avec les deux personnages si tu vises la variante de fin la plus favorable. Ce profil n'est toutefois pas requis pour les trophées.",
+            "detail": "Viser la réputation Professionnel pour les deux personnages correspond à ton style de jeu. Aucun lien déterministe avec la meilleure fin n'est confirmé par cet audit.",
             "kind": "story",
-            "confidence": "crosschecked",
+            "confidence": "check",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-endings-guide/",
               "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
@@ -494,13 +505,13 @@ window.LEONIDA_DATA = [
           {
             "id": "ch1-kenton",
             "title": "Kenton — plongée et épaves",
-            "detail": "Activités d'exploration indiquées comme poursuivables après le chapitre 1. Pas besoin de les finir avant Tourist Trap.",
+            "detail": "Les recherches sous-marines de Kenton peuvent être reprises quand il recontacte Jason plus tard. Inutile de tout terminer avant la transition.",
             "kind": "general",
             "sources": [
-              "https://www.gta6walk.com/fr/soluce/chapitre-1/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "availability": "temporary"
           },
           {
             "id": "ch1-cal-fishing",
@@ -586,22 +597,24 @@ window.LEONIDA_DATA = [
           {
             "id": "ch1-clothes",
             "title": "Récupérer les vêtements de Lucia (Get Lucia’s Clothes)",
-            "detail": "Objectif facultatif avant Coming Home. Suivre les indications du jeu.",
+            "detail": "Récupérer les vêtements de Lucia avant de lancer Coming Home. Cette préparation facultative peut être manquée définitivement.",
             "kind": "relation",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced",
+            "availability": "missable"
           },
           {
             "id": "ch1-clockout",
             "title": "Clock Out — activité facultative",
-            "detail": "PowerPyx la situe après Day Release. Vérifier si le marqueur apparaît ; aucune limite horaire exacte n'est confirmée ici.",
+            "detail": "Après Permission de Sortie, Lucia peut appeler Jason dans la journée pour lui demander de venir la chercher. Réponds à l'invitation si tu souhaites vivre cette interaction ; délai de disparition non confirmé.",
             "kind": "relation",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-clock-out-walkthrough/"
             ],
-            "confidence": "crosschecked"
+            "confidence": "sourced"
           },
           {
             "id": "ch1-deposit",
@@ -622,6 +635,32 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
             ],
             "confidence": "crosschecked"
+          }
+        ]
+      },
+      {
+        "title": "Audit v0.9 — découvertes facultatives",
+        "items": [
+          {
+            "id": "ch1-fishing-cash",
+            "title": "Récupération facultative pendant Partie de pêche",
+            "detail": "Avant de rejoindre l'hydravion, écoute Donnie : il signale de l'argent dans la caravane blanche et rouge à gauche. Récupère-le avant de quitter le camp. Ce détour est manquable et augmente la réputation Professionnel.",
+            "kind": "urgent",
+            "availability": "missable",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough/"
+            ]
+          },
+          {
+            "id": "ch1-mandy-cigar",
+            "title": "Objet facultatif chez Mandy",
+            "detail": "Pendant Plomberie, ramasse au sol le cigare Macizo que Mandy jette. Il s'agit d'une récompense facultative ; l'unicité de cet objet n'est pas établie.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/"
+            ]
           }
         ]
       }
