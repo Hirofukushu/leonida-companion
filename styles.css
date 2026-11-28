@@ -99,10 +99,10 @@ html[data-view=accueil] .sidebar .wordmark{visibility:hidden}
 /* v0.30.5 — Ambrosia artwork. */
 @media(orientation:portrait),(max-width:760px){:root[data-region=ambrosia]{--image:url('./ambrosia-portrait.webp')}}
 
-/* v0.31.0 — Mount Kalaga artwork. */
+/* v0.31.1 — Mount Kalaga artwork. */
 @media(orientation:portrait),(max-width:760px){:root[data-region=kalaga]{--image:url('./kalaga-portrait.webp')}}
 
-/* v0.31.0 — carnet de route */
+/* v0.31.1 — carnet de route */
 .adventure-tools{display:flex;flex-wrap:wrap;gap:4px;padding:5px;background:rgba(var(--rgb),.75);border:1px solid #ffffff20;border-radius:15px;width:fit-content;margin-bottom:18px}
 .adventure-tools .action{border-color:transparent;min-height:44px;background:transparent}
 .adventure-tools .action.primary{background:var(--accent);color:var(--base)}
@@ -119,3 +119,14 @@ html[data-view=accueil] .sidebar .wordmark{visibility:hidden}
 .mission-detail input[type=checkbox]:checked{background:var(--accent);border-color:var(--accent)}.mission-detail input[type=checkbox]:checked:after{content:"✓";color:var(--base);font-weight:800}
 .route-empty{padding:14px;color:var(--secondary)}.mission-actions{justify-content:space-between}
 @media(max-width:540px){.route-chapters{gap:4px}.route-chapter strong{font-size:16px}.route-chapter small{font-size:9px}.adventure-tools{width:100%}.adventure-tools .action{flex:1 1 40%}}
+
+/* v0.31.1 — finitions du carnet de route */
+.route-lock-icon{width:16px;height:16px;display:inline-block;vertical-align:middle}
+.route-chapter small{min-height:16px;display:flex;align-items:center;justify-content:center}
+.mission-chevron .route-lock-icon{width:19px;height:19px}
+.mission-detail .section-head{margin-top:16px;margin-bottom:8px}
+.mission-detail .section-head h2{margin:0}
+.mission-detail .route-mission-header{margin-bottom:12px}
+.mission-detail .objective{margin-top:8px;margin-bottom:8px}
+.mission-detail .tools{margin-top:8px;margin-bottom:10px}
+@media(orientation:landscape) and (min-width:761px){.mission-detail .section-head{margin-top:12px;margin-bottom:6px}.mission-detail .route-mission-header{padding:12px 16px}.mission-detail .objective{padding-block:12px}}
