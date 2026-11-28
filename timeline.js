@@ -1,4 +1,4 @@
-/* v0.13 — contrôle de couverture, audit non exhaustif */
+/* v0.14 — chapitre 2, audit groupé */
 window.LEONIDA_TIMELINE = {
   "chapter": "1",
   "missions": [
@@ -230,5 +230,234 @@ window.LEONIDA_TIMELINE = {
       "requires": "ch1-kirk-start"
     }
   },
-  "notes": "Les liens définissent le moment pratique d'affichage, pas une preuve de fenêtre d'apparition ou de caractère manquable. Les échéances incertaines sont indiquées dans chaque fiche. Les identifiants des objectifs restent stables. v0.8 : ordre indicatif d'après PowerPyx ; plusieurs missions peuvent être réalisées dans un ordre différent. Seules les fenêtres explicitement étayées produisent un rappel persistant. v0.11 : rappels des cinq préparatifs avant Coming Home ; fenêtre établie par des extraits de guides, non testée en jeu. v0.12 : la sauvegarde préventive est avancée avant Recalibration par prudence ; l'échéance exacte est contradictoire entre deux guides. v0.13 : 22 fiches de missions principales et tâches bancaires intégrées en sous-objectifs. Le décompte varie selon les guides. Les deux activités de récupération sont distinctes. Les enquêtes de Kirk sont rattachées à un repère pratique, sans preuve de déblocage par cette mission."
+  "notes": "Les liens définissent le moment pratique d'affichage, pas une preuve de fenêtre d'apparition ou de caractère manquable. Les échéances incertaines sont indiquées dans chaque fiche. Les identifiants des objectifs restent stables. v0.8 : ordre indicatif d'après PowerPyx ; plusieurs missions peuvent être réalisées dans un ordre différent. Seules les fenêtres explicitement étayées produisent un rappel persistant. v0.11 : rappels des cinq préparatifs avant Coming Home ; fenêtre établie par des extraits de guides, non testée en jeu. v0.12 : la sauvegarde préventive est avancée avant Recalibration par prudence ; l'échéance exacte est contradictoire entre deux guides. v0.13 : 22 fiches de missions principales et tâches bancaires intégrées en sous-objectifs. Le décompte varie selon les guides. Les deux activités de récupération sont distinctes. Les enquêtes de Kirk sont rattachées à un repère pratique, sans preuve de déblocage par cette mission.",
+  "chapters": {
+    "2": {
+      "chapter": "2",
+      "missions": [
+        "c2-bag",
+        "c2-care",
+        "c2-moved",
+        "c2-girls",
+        "c2-moses",
+        "c2-supplier",
+        "c2-ambulance",
+        "c2-slam",
+        "c2-driver",
+        "c2-breakfast",
+        "c2-coffee",
+        "c2-afternoon",
+        "c2-checkout"
+      ],
+      "links": {
+        "c2-rent-intro": {
+          "mission": "c2-care",
+          "timing": "during",
+          "category": "general"
+        },
+        "c2-rent": {
+          "mission": "c2-care",
+          "timing": "after",
+          "category": "relation",
+          "reminderUntil": "c2-checkout"
+        },
+        "motel-mags": {
+          "mission": "c2-bag",
+          "timing": "after",
+          "category": "collect",
+          "reminderUntil": "c2-checkout"
+        },
+        "c2-wizard": {
+          "mission": "c2-bag",
+          "timing": "after",
+          "category": "collect",
+          "reminderUntil": "c2-checkout"
+        },
+        "motel-cards": {
+          "mission": "c2-bag",
+          "timing": "after",
+          "category": "collect",
+          "reminderUntil": "c2-checkout"
+        },
+        "c2-vicki": {
+          "mission": "c2-bag",
+          "timing": "after",
+          "category": "collect",
+          "reminderUntil": "c2-checkout"
+        },
+        "c2-bryson": {
+          "mission": "c2-bag",
+          "timing": "after",
+          "category": "collect",
+          "reminderUntil": "c2-checkout"
+        },
+        "c2-wyman": {
+          "mission": "c2-bag",
+          "timing": "after",
+          "category": "relation",
+          "reminderUntil": "c2-checkout"
+        },
+        "c2-defuse": {
+          "mission": "c2-girls",
+          "timing": "during",
+          "category": "story"
+        },
+        "c2-gun": {
+          "mission": "c2-girls",
+          "timing": "after",
+          "category": "general"
+        },
+        "c2-look": {
+          "mission": "c2-moses",
+          "timing": "after",
+          "category": "general"
+        },
+        "c2-howlook": {
+          "mission": "c2-moses",
+          "timing": "after",
+          "category": "relation"
+        },
+        "c2-moses-sales": {
+          "mission": "c2-moses",
+          "timing": "after",
+          "category": "general"
+        },
+        "c2-photos": {
+          "mission": "c2-moses",
+          "timing": "after",
+          "category": "general",
+          "reminderUntil": "c2-checkout"
+        },
+        "c2-kyle1": {
+          "mission": "c2-ambulance",
+          "timing": "after",
+          "category": "general"
+        },
+        "c2-kyle2": {
+          "mission": "c2-slam",
+          "timing": "after",
+          "category": "general",
+          "requires": "c2-kyle1"
+        },
+        "c2-dunk": {
+          "mission": "c2-slam",
+          "timing": "after",
+          "category": "general"
+        },
+        "c2-garage": {
+          "mission": "c2-driver",
+          "timing": "after",
+          "category": "general"
+        },
+        "c2-moses-jobs": {
+          "mission": "c2-driver",
+          "timing": "later",
+          "category": "general"
+        },
+        "c2-moses-gift": {
+          "mission": "c2-driver",
+          "timing": "later",
+          "category": "unique",
+          "requires": "c2-moses-jobs"
+        },
+        "c2-billy1": {
+          "mission": "c2-coffee",
+          "timing": "after",
+          "category": "general"
+        },
+        "c2-billy2": {
+          "mission": "c2-coffee",
+          "timing": "later",
+          "category": "general",
+          "requires": "c2-billy1"
+        },
+        "c2-avery": {
+          "mission": "c2-coffee",
+          "timing": "after",
+          "category": "general"
+        },
+        "c2-bowling": {
+          "mission": "c2-coffee",
+          "timing": "after",
+          "category": "general"
+        },
+        "c2-impound": {
+          "mission": "c2-coffee",
+          "timing": "after",
+          "category": "general"
+        },
+        "c2-budget": {
+          "mission": "c2-coffee",
+          "timing": "after",
+          "category": "urgent",
+          "reminderUntil": "c2-checkout"
+        },
+        "c2-bret": {
+          "mission": "c2-coffee",
+          "timing": "later",
+          "category": "general"
+        },
+        "c2-hunt": {
+          "mission": "c2-coffee",
+          "timing": "later",
+          "category": "collect",
+          "requires": "c2-bret"
+        },
+        "c2-kirk": {
+          "mission": "c2-coffee",
+          "timing": "later",
+          "category": "general",
+          "requires": "ch1-kirk-effigies"
+        },
+        "c2-choice": {
+          "mission": "c2-afternoon",
+          "timing": "during",
+          "category": "story"
+        },
+        "ch2-side": {
+          "mission": "c2-checkout",
+          "timing": "before",
+          "category": "urgent"
+        },
+        "ch2-save": {
+          "mission": "c2-checkout",
+          "timing": "before",
+          "category": "save"
+        },
+        "c2-wyman-classics": {
+          "mission": "c2-coffee",
+          "timing": "later",
+          "category": "general",
+          "requires": "c2-billy1"
+        },
+        "c2-kelly-map": {
+          "mission": "c2-bag",
+          "timing": "after",
+          "category": "general",
+          "reminderUntil": "c2-checkout"
+        },
+        "c2-pool": {
+          "mission": "c2-coffee",
+          "timing": "later",
+          "category": "general"
+        },
+        "c2-bowling-extra": {
+          "mission": "c2-coffee",
+          "timing": "after",
+          "category": "unique"
+        },
+        "c2-checkout-equipment": {
+          "mission": "c2-checkout",
+          "timing": "during",
+          "category": "unique"
+        },
+        "c2-outfitters": {
+          "mission": "c2-coffee",
+          "timing": "later",
+          "category": "unique"
+        }
+      },
+      "notes": "Ordre indicatif, tâches intermédiaires regroupées ; certaines étapes se chevauchent. Sources indexées et guides complets, disponibilité incertaine signalée."
+    }
+  }
 };
