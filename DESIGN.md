@@ -58,3 +58,6 @@ Illustration validée : montagne boisée, rivière, cerf, brume et lumière chau
 
 ## v0.31.0 — Carnet de route
 Sélecteur compact des chapitres, navigation secondaire active, missions futures regroupées sous un volet natif, reprise de l’étape déclarée si déjà visible, en-tête compact, case de mission et état vide des objectifs secondaires. Confirmations anti-spoiler et identifiants historiques conservés. Correction du texte obsolète Mount Kalaga. Validation tactile et régression à effectuer avant validation finale.
+
+## v0.31.1 — Finitions du carnet de route
+Libellés singulier/pluriel, état de la case de mission explicite, message vide adapté au filtre, cadenas vectoriels monochromes et espacements ciblés de la fiche. Aucun changement de données, sauvegarde ou protection anti-spoiler. Tests sur iPad à effectuer.
