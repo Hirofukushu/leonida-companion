@@ -423,6 +423,38 @@ window.LEONIDA_TIMELINE = {
           "mission": "c2-checkout",
           "timing": "before",
           "category": "save"
+        },
+        "c2-wyman-classics": {
+          "mission": "c2-coffee",
+          "timing": "later",
+          "category": "general",
+          "requires": "c2-billy1"
+        },
+        "c2-kelly-map": {
+          "mission": "c2-bag",
+          "timing": "after",
+          "category": "general",
+          "reminderUntil": "c2-checkout"
+        },
+        "c2-pool": {
+          "mission": "c2-coffee",
+          "timing": "later",
+          "category": "general"
+        },
+        "c2-bowling-extra": {
+          "mission": "c2-coffee",
+          "timing": "after",
+          "category": "unique"
+        },
+        "c2-checkout-equipment": {
+          "mission": "c2-checkout",
+          "timing": "during",
+          "category": "unique"
+        },
+        "c2-outfitters": {
+          "mission": "c2-coffee",
+          "timing": "later",
+          "category": "unique"
         }
       },
       "notes": "Ordre indicatif, tâches intermédiaires regroupées ; certaines étapes se chevauchent. Sources indexées et guides complets, disponibilité incertaine signalée."
