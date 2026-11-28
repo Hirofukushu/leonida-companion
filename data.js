@@ -1,4 +1,4 @@
-/* v0.17 — chapitre 5, audit groupé */
+/* v0.18 — exploration libre */
 window.LEONIDA_DATA = [
   {
     "id": "0",
@@ -3567,32 +3567,473 @@ window.LEONIDA_DATA = [
   },
   {
     "id": "6",
-    "title": "Épilogue",
-    "subtitle": "Après les crédits",
+    "title": "Post-aventure",
+    "subtitle": "Exploration libre et découvertes",
     "groups": [
       {
-        "title": "Exploration et complétion",
+        "title": "Reprendre l’exploration",
         "items": [
           {
             "id": "epilogue-check",
-            "title": "Vérifier les activités accessibles",
-            "detail": "Consulter la progression et les contenus encore ouverts après l'histoire.",
+            "title": "Retrouver le monde libre",
+            "detail": "Vérifie le journal et les marqueurs après les crédits.",
+            "hint": "Vérifie le journal et les marqueurs après les crédits.",
+            "solution": "Les guides français et anglophones décrivent un retour à l'exploration avant la dernière mission. Le marqueur final peut être relancé ; ce n'est pas un mode de replay de toutes les missions.",
             "kind": "general",
-            "confidence": "general"
+            "confidence": "sourced",
+            "sources": [
+              "https://dotesports.com/gta/guides/gta-6-free-roam-after-story",
+              "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/"
+            ]
           },
           {
-            "id": "epilogue-collections",
-            "title": "Compléter les collections",
-            "detail": "Rechercher les objets restants sans modifier les sauvegardes antérieures.",
+            "id": "epilogue-save",
+            "title": "Conserver les sauvegardes",
+            "detail": "Garde tes sauvegardes antérieures séparées.",
+            "hint": "Garde tes sauvegardes antérieures séparées.",
+            "solution": "Les occasions liées à un ancien chapitre ne sont pas automatiquement restaurées. Une sauvegarde antérieure permet de les revisiter sans écraser ton avancement actuel.",
+            "kind": "save",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/",
+              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/"
+            ]
+          },
+          {
+            "id": "epilogue-missables",
+            "title": "Vérifier les occasions manquées",
+            "detail": "Consulte les anciennes fiches marquées définitivement manquables.",
+            "hint": "Consulte les anciennes fiches marquées définitivement manquables.",
+            "solution": "Une invitation temporaire, un objet unique dans un lieu fermé ou une interaction de chapitre ne revient pas nécessairement. Ne considère pas la liste du 100 % comme une preuve de disponibilité de chaque récompense.",
+            "kind": "urgent",
+            "confidence": "sourced",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
+              "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/"
+            ]
+          },
+          {
+            "id": "epilogue-final",
+            "title": "Revoir ses préparatifs (facultatif)",
+            "detail": "Consulte le chapitre 5 seulement si tu souhaites revoir tes choix.",
+            "hint": "Consulte le chapitre 5 seulement si tu souhaites revoir tes choix.",
+            "solution": "Le marqueur final peut être rejoué après la reprise du monde libre. Les critères et décisions restent dans le chapitre 5, derrière les niveaux de révélation existants.",
+            "kind": "story",
+            "confidence": "sourced",
+            "sources": [
+              "https://dotesports.com/gta/guides/gta-6-free-roam-after-story",
+              "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Quêtes et rencontres à poursuivre",
+        "items": [
+          {
+            "id": "post-strangers",
+            "title": "Reprendre les contacts en attente",
+            "detail": "Surveille les appels des personnages rencontrés auparavant.",
+            "hint": "Surveille les appels des personnages rencontrés auparavant.",
+            "solution": "Les séries peuvent demander plusieurs jours, voire semaines en jeu. Compare les marqueurs avec les fiches des anciens chapitres ; les séries reprises ne signifient pas que chaque invitation temporaire revient.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://www.gtabase.com/fr/gta-6/missions-dinconnus/"
+            ]
+          },
+          {
+            "id": "post-merle",
+            "title": "Dr Merle — enquête insolite",
+            "detail": "Recherche les marqueurs de Merle.",
+            "hint": "Recherche les marqueurs de Merle.",
+            "solution": "Le parcours No Flushers comporte des repérages près des sanitaires et se conclut par un rendez-vous à Frank’s Waffles. Le guide The Final Flush détaille cette étape ; l'ordre de tous les déclencheurs reste à vérifier.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/"
+            ]
+          },
+          {
+            "id": "post-papa",
+            "title": "Papa Audacity — cascadeur",
+            "detail": "Recherche le contact Unknown Stuntman.",
+            "hint": "Recherche le contact Unknown Stuntman.",
+            "solution": "PowerPyx répertorie cette série de rencontres de cascadeur. Consulte la carte des inconnus pour le lieu de départ ; le déclencheur précis n'est pas établi ici.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://www.gtabase.com/gta-6/map/?feature=strangers"
+            ]
+          },
+          {
+            "id": "post-missing",
+            "title": "Enquête sur des disparitions",
+            "detail": "Explore les marqueurs de cette enquête à Gellhorn.",
+            "hint": "Explore les marqueurs de cette enquête à Gellhorn.",
+            "solution": "Le guide Gellhorn’s Missing Tourists indique trois découvertes à signaler puis un retour à la salle des trophées pour la suite Missing Person. Consulte le guide pour les positions ; le déclencheur initial reste à vérifier.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/",
+              "https://www.gtabase.com/fr/gta-6/missions-dinconnus/"
+            ]
+          },
+          {
+            "id": "post-events",
+            "title": "Rencontres spontanées",
+            "detail": "Prends le temps de t'arrêter devant les événements du monde ouvert.",
+            "hint": "Prends le temps de t'arrêter devant les événements du monde ouvert.",
+            "solution": "La carte GTABase recense les événements aléatoires. Certains dépendent de l'heure ou de missions antérieures ; l'absence lors d'un passage n'établit pas une perte définitive.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.gtabase.com/fr/gta-6/carte/?feature=random-event"
+            ]
+          },
+          {
+            "id": "post-vaults",
+            "title": "Nouveaux braquages de coffres",
+            "detail": "Vérifie que la série de Yasmani est suffisamment avancée.",
+            "hint": "Vérifie que la série de Yasmani est suffisamment avancée.",
+            "solution": "Les coffres bancaires sont débloqués après That’s Where The Money Is… au chapitre 4. Consulte les emplacements du guide de progression ; ces activités ne sont pas nécessaires pour profiter du monde libre.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Exploration et mystères",
+        "items": [
+          {
+            "id": "post-ufo",
+            "title": "Mystère nocturne de Kelly County",
+            "detail": "Explore les routes secondaires de Kelly County la nuit.",
+            "hint": "Explore les routes secondaires de Kelly County la nuit.",
+            "solution": "Plusieurs guides décrivent une chaîne de découverte commençant sur une route de Kelly County et se poursuivant dans un bunker. L'heure et les conditions exactes sont à vérifier dans le guide dédié avant le déplacement.",
+            "kind": "unique",
+            "confidence": "sourced",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-creatures-mysterieuses-liste-ou-les-trouver/",
+              "https://gameta.gg/gta6/guides/easter-eggs/"
+            ]
+          },
+          {
+            "id": "post-skunk",
+            "title": "Rencontre insolite dans les marais",
+            "detail": "Explore les environs de Cottonmouth Lake.",
+            "hint": "Explore les environs de Cottonmouth Lake.",
+            "solution": "Une observation du Skunk Ape est signalée au sud de Cottonmouth Lake. Les guides divergent sur certains déclencheurs ; la rencontre libre et la série de Kirk sont distinctes.",
+            "kind": "unique",
+            "confidence": "sourced",
+            "sources": [
+              "https://cutscenewire.com/games/gta-6/secrets/gta-6-easter-eggs-and-secrets-list/",
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/"
+            ]
+          },
+          {
+            "id": "post-bunker",
+            "title": "Lieu caché près de Hamlet",
+            "detail": "Explore les environs de Hamlet.",
+            "hint": "Explore les environs de Hamlet.",
+            "solution": "Les guides signalent une installation secrète au sud de Hamlet, associée à une chaîne de découvertes. Les conditions d'accès sont détaillées dans les sources, à vérifier selon l'avancement.",
+            "kind": "unique",
+            "confidence": "sourced",
+            "sources": [
+              "https://cutscenewire.com/games/gta-6/secrets/gta-6-easter-eggs-and-secrets-list/",
+              "https://gtaguide.fr/articles/gta-6-creatures-mysterieuses-liste-ou-les-trouver/"
+            ]
+          },
+          {
+            "id": "post-tower",
+            "title": "Curiosité au sommet d'une tour",
+            "detail": "Explore les points de vue élevés de Vice City.",
+            "hint": "Explore les points de vue élevés de Vice City.",
+            "solution": "Un œuf caché sur une tour de Vice City est signalé par plusieurs guides. Le point d'accès exact n'est pas confirmé dans les extraits consultés.",
             "kind": "collect",
-            "confidence": "general"
+            "confidence": "sourced",
+            "sources": [
+              "https://gta6bunker.com/easter-eggs/",
+              "https://maxwanted.com/gta-6-easter-eggs/"
+            ]
+          },
+          {
+            "id": "post-easter",
+            "title": "Références cachées à découvrir",
+            "detail": "Explore les lieux inhabituels sans obligation de tous les visiter.",
+            "hint": "Explore les lieux inhabituels sans obligation de tous les visiter.",
+            "solution": "Les guides recensent des références à Dexter, Silent Hill et aux anciens GTA. Les listes communautaires évoluent ; ne traite pas les rumeurs comme des découvertes confirmées.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://cutscenewire.com/games/gta-6/secrets/gta-6-easter-eggs-and-secrets-list/",
+              "https://team-mate.net/en/gta6/guides/secret-places/"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Véhicules et découvertes particulières",
+        "items": [
+          {
+            "id": "post-wyman",
+            "title": "Restaurer les véhicules classiques",
+            "detail": "Poursuis la collection de Wyman si elle est disponible.",
+            "hint": "Poursuis la collection de Wyman si elle est disponible.",
+            "solution": "Les guides distinguent les véhicules à restaurer des véhicules cachés déjà utilisables. Le Transgressor est cité comme première restauration ; utilise les fiches précédentes et la carte pour la suite.",
+            "kind": "unique",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.gta6walk.com/fr/guides/voitures-secretes-emplacements/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "post-penumbra",
+            "title": "Véhicule caché — Penumbra ’97",
+            "detail": "Inspecte les garages accessibles à l'est de Vice City.",
+            "hint": "Inspecte les garages accessibles à l'est de Vice City.",
+            "solution": "Des guides signalent une Maibatsu Penumbra FF ’97 dans un garage de villa de Vespucci Island. La disponibilité après toutes les transitions et la conservation permanente restent à vérifier.",
+            "kind": "unique",
+            "confidence": "check",
+            "sources": [
+              "https://www.gta6walk.com/fr/guides/voitures-secretes-emplacements/",
+              "https://cutscenewire.com/games/gta-6/secrets/gta-6-easter-eggs-and-secrets-list/"
+            ]
+          },
+          {
+            "id": "post-thrax",
+            "title": "Véhicule remarquable — Thrax",
+            "detail": "Consulte les demandes de véhicules et les résidences de Starfish Island.",
+            "hint": "Consulte les demandes de véhicules et les résidences de Starfish Island.",
+            "solution": "Un guide situe des variantes du Thrax dans la demande de Randy sur Dalton Island et à une résidence de Starfish Island. Ne suppose pas que les deux variantes ou occasions sont interchangeables.",
+            "kind": "unique",
+            "confidence": "check",
+            "sources": [
+              "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+            ]
+          },
+          {
+            "id": "post-ridgway",
+            "title": "Véhicule insolite — Hauners Ridgway",
+            "detail": "Explore les abords du bunker de Grassrivers.",
+            "hint": "Explore les abords du bunker de Grassrivers.",
+            "solution": "Le guide français situe ce véhicule ancien près de l'entrée du bunker dans le nord-ouest du marais. La disponibilité exacte et la conservation dans ton garage sont à vérifier.",
+            "kind": "unique",
+            "confidence": "sourced",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-vehicules-insolites-fun-ou-trouver-hydroglisseur-helico/"
+            ]
+          },
+          {
+            "id": "post-standouts",
+            "title": "Repérer les véhicules remarquables",
+            "detail": "Choisis ceux qui t'intéressent plutôt que de compléter toute la collection.",
+            "hint": "Choisis ceux qui t'intéressent plutôt que de compléter toute la collection.",
+            "solution": "La carte GTABase permet de filtrer les véhicules emblématiques ; certains sont liés à une mission. Vérifie les conditions spécifiques avant d'entreprendre une recherche.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.gtabase.com/fr/gta-6/carte/?feature=standout-vehicle",
+              "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Collections à la carte",
+        "items": [
+          {
+            "id": "epilogue-collections",
+            "title": "Choisir ses collections",
+            "detail": "Consulte la base de progression et sélectionne tes catégories favorites.",
+            "hint": "Consulte la base de progression et sélectionne tes catégories favorites.",
+            "solution": "La base du jeu comprend environ 3 000 entrées selon PowerPyx, dont véhicules, faune, objets et activités. Ce carnet propose des catégories, pas une obligation de tout compléter.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
+              "https://www.gtabase.com/gta-6/map/"
+            ]
+          },
+          {
+            "id": "post-books",
+            "title": "Lectures et magazines",
+            "detail": "Explore les échanges de livres et commerces accessibles.",
+            "hint": "Explore les échanges de livres et commerces accessibles.",
+            "solution": "La carte GTABase distingue échanges de livres, bandes dessinées, magazines et magazines de style. Vérifie les fiches antérieures pour les exemplaires liés à un logement.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/",
+              "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+            ]
+          },
+          {
+            "id": "post-cards",
+            "title": "Cartes à collectionner",
+            "detail": "Choisis un ensemble à rechercher.",
+            "hint": "Choisis un ensemble à rechercher.",
+            "solution": "PowerPyx recense 18 ensembles, totalisant 480 cartes distinctes. Les emplacements sont regroupés par ensemble dans le guide ; aucun besoin de tout obtenir pour ce carnet.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+            ]
+          },
+          {
+            "id": "post-waink",
+            "title": "Repères WAiNK",
+            "detail": "Explore les curiosités, sculptures et monuments.",
+            "hint": "Explore les curiosités, sculptures et monuments.",
+            "solution": "Les points WAiNK se trouvent notamment en extérieur. Le guide dédié les classe par catégorie et fournit des emplacements ; utilise le scanner et la carte selon les indications du jeu.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-waink-scan-locations/",
+              "https://www.gtabase.com/gta-6/map/"
+            ]
+          },
+          {
+            "id": "post-playlists",
+            "title": "Playlists cachées",
+            "detail": "Observe les affiches susceptibles d'être scannées.",
+            "hint": "Observe les affiches susceptibles d'être scannées.",
+            "solution": "PowerPyx décrit deux playlists uniques obtenues via cinq éléments. Le guide précise que le suivi individuel des affiches nécessite parfois de retourner sur place.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations"
+            ]
+          },
+          {
+            "id": "post-diving",
+            "title": "Épaves et trésors sous-marins",
+            "detail": "Poursuis les sites de plongée de Kenton et explore librement.",
+            "hint": "Poursuis les sites de plongée de Kenton et explore librement.",
+            "solution": "La carte GTABase distingue trésors, épaves et découvertes sous-marines. La fiche Search the Dive Sites donne accès aux positions des sites de Kenton.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
+              "https://www.gtabase.com/gta-6/map/"
+            ]
+          },
+          {
+            "id": "post-bottles",
+            "title": "Messages en bouteille et météorites",
+            "detail": "Explore les littoraux et les lieux isolés.",
+            "hint": "Explore les littoraux et les lieux isolés.",
+            "solution": "Ces deux catégories sont identifiées dans la carte GTABase ; utilise ses filtres pour cibler les emplacements. Les quantités peuvent évoluer avec les découvertes de la communauté.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/",
+              "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+            ]
+          },
+          {
+            "id": "post-watches",
+            "title": "Montres et objets rares",
+            "detail": "Repère les catégories qui t'intéressent.",
+            "hint": "Repère les catégories qui t'intéressent.",
+            "solution": "La carte répertorie notamment montres de luxe et colis cachés. Certains objets de mission ne doivent pas être supposés récupérables à partir d'une catégorie générique.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/",
+              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Loisirs et vie quotidienne",
+        "items": [
+          {
+            "id": "post-couple",
+            "title": "Sorties en couple",
+            "detail": "Reprends les interactions communes proposées en exploration libre.",
+            "hint": "Reprends les interactions communes proposées en exploration libre.",
+            "solution": "Consulte les activités et invitations encore proposées aux deux personnages. Ne suppose pas que les rendez-vous narratifs uniques sont rejouables.",
+            "kind": "relation",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/",
+              "https://www.gtabase.com/fr/gta-6/missions-secondaires/"
+            ]
+          },
+          {
+            "id": "post-water",
+            "title": "Pêche, kayak et plongée",
+            "detail": "Explore les loisirs nautiques selon tes envies.",
+            "hint": "Explore les loisirs nautiques selon tes envies.",
+            "solution": "GTABase répertorie pêche, kayak et plongée parmi les activités. Les lieux et conditions sont indiqués dans ses fiches et sa carte.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.gtabase.com/fr/gta-6/missions-secondaires/",
+              "https://www.gtabase.com/gta-6/map/"
+            ]
+          },
+          {
+            "id": "post-sports",
+            "title": "Golf, billard et mini-golf",
+            "detail": "Choisis une activité de détente.",
+            "hint": "Choisis une activité de détente.",
+            "solution": "Le golf et le billard peuvent également contribuer à l'entraînement du Focus selon GTABase. Le mini-golf est répertorié dans le guide des activités.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.gtabase.com/fr/gta-6/missions-secondaires/",
+              "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6"
+            ]
+          },
+          {
+            "id": "post-fitness",
+            "title": "Entretenir les capacités des personnages",
+            "detail": "Vérifie les statistiques et les possibilités d'entraînement.",
+            "hint": "Vérifie les statistiques et les possibilités d'entraînement.",
+            "solution": "GTABase détaille les activités associées à la santé, l'endurance et au Focus. Les effets et installations disponibles varient selon le personnage et le lieu.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+              "https://www.gtabase.com/fr/gta-6/missions-secondaires/"
+            ]
+          },
+          {
+            "id": "post-arcade",
+            "title": "Jeux d'arcade et défis",
+            "detail": "Découvre les mini-jeux sans objectif de performance imposé.",
+            "hint": "Découvre les mini-jeux sans objectif de performance imposé.",
+            "solution": "Les guides répertorient quatre jeux d'arcade et des défis variés. Le guide des défis peut servir à sélectionner ceux qui t'intéressent.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+            ]
           },
           {
             "id": "epilogue-trophies",
-            "title": "Suivre les trophées PS5",
-            "detail": "Comparer les objectifs restants avec l'interface officielle de la console.",
+            "title": "Progression officielle (facultatif)",
+            "detail": "Consulte les objectifs du jeu seulement si tu en as envie.",
+            "hint": "Consulte les objectifs du jeu seulement si tu en as envie.",
+            "solution": "Le guide conserve cette ancienne case pour compatibilité. La liste officielle du 100 % ne représente pas toutes les découvertes possibles et n'est pas un objectif imposé.",
             "kind": "general",
-            "confidence": "general"
+            "confidence": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+            ]
           }
         ]
       }
