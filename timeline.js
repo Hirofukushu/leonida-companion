@@ -1,23 +1,23 @@
-/* Navigation chronologique v0.6 — rattache les objectifs déjà existants sans les dupliquer. */
+/* v0.8 — identifiants historiques préservés */
 window.LEONIDA_TIMELINE = {
   "chapter": "1",
   "missions": [
     "gone-fishing",
     "route-gear-up",
-    "route-just-scratch",
     "route-lab-fees",
+    "route-just-scratch",
     "route-unwanted",
     "route-pipework",
     "route-arnold",
     "route-island",
     "route-feng",
     "route-coming",
-    "route-buck",
     "route-clean",
+    "route-buck",
     "route-earth",
+    "route-release",
     "route-clear",
     "route-building",
-    "route-release",
     "route-swamped",
     "route-dongone",
     "route-recalibration",
@@ -59,12 +59,15 @@ window.LEONIDA_TIMELINE = {
     "shirley-rum": {
       "mission": "route-pipework",
       "timing": "after",
-      "category": "side"
+      "category": "side",
+      "reminderUntil": "route-tourist"
     },
     "shirley-scoot": {
       "mission": "route-pipework",
       "timing": "after",
-      "category": "side"
+      "category": "side",
+      "reminderUntil": "route-tourist",
+      "requires": "shirley-rum"
     },
     "down-meditate": {
       "mission": "route-earth",
@@ -140,7 +143,47 @@ window.LEONIDA_TIMELINE = {
       "mission": "gone-fishing",
       "timing": "after",
       "category": "later"
+    },
+    "ch1-groceries": {
+      "mission": "route-feng",
+      "timing": "after",
+      "category": "relation"
+    },
+    "ch1-flowers": {
+      "mission": "route-feng",
+      "timing": "after",
+      "category": "relation"
+    },
+    "ch1-necklace": {
+      "mission": "route-feng",
+      "timing": "after",
+      "category": "relation"
+    },
+    "ch1-haircut": {
+      "mission": "route-feng",
+      "timing": "after",
+      "category": "general"
+    },
+    "ch1-clothes": {
+      "mission": "route-feng",
+      "timing": "after",
+      "category": "relation"
+    },
+    "ch1-clockout": {
+      "mission": "route-release",
+      "timing": "after",
+      "category": "relation"
+    },
+    "ch1-deposit": {
+      "mission": "route-earth",
+      "timing": "after",
+      "category": "general"
+    },
+    "ch1-savefuture": {
+      "mission": "route-earth",
+      "timing": "after",
+      "category": "general"
     }
   },
-  "notes": "Les liens définissent le moment pratique d'affichage, pas une preuve de fenêtre d'apparition ou de caractère manquable. Les échéances incertaines sont indiquées dans chaque fiche. Les identifiants des objectifs restent stables."
+  "notes": "Les liens définissent le moment pratique d'affichage, pas une preuve de fenêtre d'apparition ou de caractère manquable. Les échéances incertaines sont indiquées dans chaque fiche. Les identifiants des objectifs restent stables. v0.8 : ordre indicatif d'après PowerPyx ; plusieurs missions peuvent être réalisées dans un ordre différent. Seules les fenêtres explicitement étayées produisent un rappel persistant."
 };

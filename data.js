@@ -1,4 +1,4 @@
-/* Audit v0.4 : priorité aux activités facultatives, choix et objets — les trophées ne sont pas un objectif. IDs existants maintenus. */
+/* v0.8 — identifiants historiques préservés */
 window.LEONIDA_DATA = [
   {
     "id": "0",
@@ -349,8 +349,8 @@ window.LEONIDA_DATA = [
             "kind": "urgent",
             "confidence": "crosschecked",
             "sources": [
-              "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
-              "https://gta6versity.com/fr/guides/gta-6-shirley-side-missions-get-shirleys-rum-steal-the-scooter"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gta6walk.com/fr/personnages/shirley-baker-missions/"
             ]
           },
           {
@@ -360,8 +360,8 @@ window.LEONIDA_DATA = [
             "kind": "urgent",
             "confidence": "crosschecked",
             "sources": [
-              "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/",
-              "https://gta6versity.com/fr/guides/gta-6-shirley-side-missions-get-shirleys-rum-steal-the-scooter"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.gta6walk.com/fr/personnages/shirley-baker-missions/"
             ]
           },
           {
@@ -535,6 +535,91 @@ window.LEONIDA_DATA = [
             "kind": "collect",
             "sources": [
               "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+            ],
+            "confidence": "crosschecked"
+          }
+        ]
+      },
+      {
+        "title": "Préparatifs et objectifs facultatifs — v0.8",
+        "items": [
+          {
+            "id": "ch1-groceries",
+            "title": "Faire les courses (Pick up Groceries)",
+            "detail": "Objectif facultatif répertorié après Feng Shui. Récupérer puis déposer les courses en suivant les indications du jeu.",
+            "kind": "relation",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "ch1-flowers",
+            "title": "Acheter des fleurs (Buy Flowers)",
+            "detail": "Objectif facultatif répertorié avant Coming Home. Suivre le marqueur lorsqu'il apparaît.",
+            "kind": "relation",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "ch1-necklace",
+            "title": "Acheter un collier pour Lucia (Buy Lucia a Necklace)",
+            "detail": "Préparation facultative répertoriée avant Coming Home. Le prix et les conséquences narratives ne sont pas établis par la source consultée.",
+            "kind": "relation",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "ch1-haircut",
+            "title": "Passer chez le coiffeur (Get The Chop)",
+            "detail": "Activité facultative répertoriée avant Coming Home.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "ch1-clothes",
+            "title": "Récupérer les vêtements de Lucia (Get Lucia’s Clothes)",
+            "detail": "Objectif facultatif avant Coming Home. Suivre les indications du jeu.",
+            "kind": "relation",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "ch1-clockout",
+            "title": "Clock Out — activité facultative",
+            "detail": "PowerPyx la situe après Day Release. Vérifier si le marqueur apparaît ; aucune limite horaire exacte n'est confirmée ici.",
+            "kind": "relation",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "ch1-deposit",
+            "title": "Déposer de l'argent (Deposit Cash Into BuckMe)",
+            "detail": "Étape du parcours après Down to Earth. Suivre le montant demandé par le jeu.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+            ],
+            "confidence": "crosschecked"
+          },
+          {
+            "id": "ch1-savefuture",
+            "title": "Save for the Future — épargne",
+            "detail": "Étape recensée après le dépôt d'argent. Aucun seuil pour une fin particulière n'est affirmé.",
+            "kind": "general",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
             ],
             "confidence": "crosschecked"
           }
