@@ -157,7 +157,7 @@ html[data-view=duo] .duo-tabs .action.primary{background:var(--accent);color:#16
 @media(max-width:760px){.character-card{min-height:220px;padding:16px}.character-copy{width:68%}.character-relation{gap:10px}html[data-view=duo] .duo-tabs .action{padding-inline:10px}}
 @media(max-width:540px){.character-journal{grid-template-columns:1fr}.character-art{width:40%}.character-card{min-height:220px}}
 
-/* v0.32.4 — alignment journal */
+/* v0.32.5 — alignment journal */
 html[data-view=profils] .duo-tabs{display:inline-flex;max-width:100%;gap:3px;padding:5px;border:1px solid #ffffff25;border-radius:15px;background:rgba(var(--rgb),.82)}
 html[data-view=profils] .duo-tabs .action{flex:0 1 auto;border-color:transparent;background:transparent;padding-inline:16px}
 html[data-view=profils] .duo-tabs .action.primary{background:var(--accent);color:var(--base)}
@@ -177,3 +177,12 @@ html[data-view=profils] .duo-tabs .action.primary{background:var(--accent);color
 /* Legacy avatar fallback during update */
 .duo-avatar.jason{background-image:url('./jason-portrait.webp');background-size:contain;background-position:center;background-repeat:no-repeat}
 .duo-avatar.lucia{background-image:url('./lucia-portrait.webp');background-size:contain;background-position:center;background-repeat:no-repeat}
+
+/* v0.32.5 — relation journal */
+html[data-view=couple] .duo-tabs{display:inline-flex;max-width:100%;gap:3px;padding:5px;border:1px solid #ffffff25;border-radius:15px;background:rgba(var(--rgb),.82)}
+html[data-view=couple] .duo-tabs .action{flex:0 1 auto;border-color:transparent;background:transparent;padding-inline:16px}
+html[data-view=couple] .duo-tabs .action.primary{background:var(--accent);color:var(--base)}
+.relation-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:24px;border-top:2px solid var(--accent);margin-bottom:14px}
+.relation-art{width:100%;aspect-ratio:16/9;background:url('./duo-relation.webp') center/contain no-repeat;border-radius:12px}
+.relation-copy{min-width:0;overflow-wrap:anywhere}.relation-copy h3{font-size:clamp(23px,3vw,34px);margin:5px 0 10px}.relation-copy p{margin:8px 0}.relation-entry label{display:block;margin-bottom:8px}.relation-note{margin:14px 0;color:var(--secondary)}.relation-note summary{cursor:pointer;padding:8px 0}
+@media(max-width:620px){.relation-hero{grid-template-columns:1fr;gap:12px}html[data-view=couple] .duo-tabs .action{padding-inline:10px}}
