@@ -1,4 +1,4 @@
-/* v0.16 — chapitre 4, audit groupé */
+/* v0.17 — chapitre 5, audit groupé */
 window.LEONIDA_DATA = [
   {
     "id": "0",
@@ -3249,45 +3249,317 @@ window.LEONIDA_DATA = [
   {
     "id": "5",
     "title": "Chapitre 5",
-    "subtitle": "Préparer le dénouement",
+    "subtitle": "Chapitre 5",
     "groups": [
       {
-        "title": "Checklist de précaution",
+        "title": "Missions principales et repères",
         "items": [
+          {
+            "id": "c5-bird",
+            "title": "Bird in the Hand",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suis les objectifs et privilégie la discrétion.",
+            "hint": "Suis les objectifs et privilégie la discrétion.",
+            "solution": "Le guide décrit un bonus Professionnel si tu atteins la trappe du toit sans être repéré.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/",
+              "https://www.gtabase.com/gta-6/missions/bird-in-the-hand"
+            ]
+          },
+          {
+            "id": "c5-liberties",
+            "title": "Taking Liberties",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suis la mission ; les prochaines demandes peuvent être disponibles simultanément.",
+            "hint": "Suis la mission ; les prochaines demandes peuvent être disponibles simultanément.",
+            "solution": "Cette étape démarre automatiquement après la précédente, selon PowerPyx.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-taking-liberties-walkthrough/"
+            ]
+          },
+          {
+            "id": "c5-doggie",
+            "title": "Doggie Bag",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suis le rendez-vous et les objectifs en jeu.",
+            "hint": "Suis le rendez-vous et les objectifs en jeu.",
+            "solution": "Les deux demandes Doggie Bag et VC Baby sont nécessaires pour débloquer la prochaine étape et peuvent être réalisées dans un ordre différent.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://gtatown.com/walkthrough/chapter-5",
+              "https://radoygaming.com/gta-6/missions/doggie-bag"
+            ]
+          },
+          {
+            "id": "c5-baby",
+            "title": "VC Baby",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Une décision permet de vivre une séquence supplémentaire.",
+            "hint": "Une décision permet de vivre une séquence supplémentaire.",
+            "solution": "Consulte la fiche complémentaire pour le choix et la récompense de profil ; garde une sauvegarde antérieure à cette étape si possible.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://atlasgta6.com/fr-FR/missions/vc-baby",
+              "https://www.gta6.fr/guide/soluce-vc-baby.html"
+            ]
+          },
+          {
+            "id": "c5-savage",
+            "title": "Operation Savage Glory",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Termine les demandes en cours avant de poursuivre.",
+            "hint": "Termine les demandes en cours avant de poursuivre.",
+            "solution": "Le guide situe le déblocage après les deux missions précédentes. L'accès au monde libre revient ensuite.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://vifieldguide.com/walkthrough/operation-savage-glory/",
+              "https://atlasgta6.com/missions/operation-savage-glory"
+            ]
+          },
+          {
+            "id": "c5-abe",
+            "title": "Honest Abe",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Prépare tes finances et consulte les demandes du journal.",
+            "hint": "Prépare tes finances et consulte les demandes du journal.",
+            "solution": "Le rendez-vous débloque deux tâches intermédiaires. Ne confonds pas le compte courant et l'épargne familiale.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-honest-abe-negotiate-a-deal-with-abe-walkthrough"
+            ]
+          },
+          {
+            "id": "c5-custody",
+            "title": "Protective Custody",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Ne commence pas tant que tes préparatifs ne sont pas terminés.",
+            "hint": "Ne commence pas tant que tes préparatifs ne sont pas terminés.",
+            "solution": "Au rendez-vous Meet Abe, sélectionne Postpone si tu n'es pas prêt. Proceed enclenche la séquence finale. Consulte les fiches de choix seulement lorsque le jeu les présente.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/",
+              "https://www.gtabase.com/fr/gta-6/missions/chapitre-5-fin"
+            ]
+          },
+          {
+            "id": "c5-road",
+            "title": "The End of the Road",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suis les objectifs. Ouvre les conseils de choix uniquement lorsque nécessaire.",
+            "hint": "Suis les objectifs. Ouvre les conseils de choix uniquement lorsque nécessaire.",
+            "solution": "Cette mission contient la dernière décision. La variante dépend également de tes préparatifs. Voir la fiche dédiée au moment du choix.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/",
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Activités et préparatifs",
+        "items": [
+          {
+            "id": "c5-stealth",
+            "title": "Bonus de profil Professionnel",
+            "kind": "story",
+            "confidence": "sourced",
+            "detail": "Reste discret durant la phase d'infiltration.",
+            "hint": "Reste discret durant la phase d'infiltration.",
+            "solution": "Atteindre la trappe du toit du hangar sans être repéré rapporte un bonus Professionnel selon les guides.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/",
+              "https://gta6walk.com/walkthrough/bird-in-the-hand/"
+            ]
+          },
+          {
+            "id": "c5-baby-choice",
+            "title": "Choix facultatif et bonus de profil",
+            "kind": "story",
+            "confidence": "sourced",
+            "detail": "Accepte d'aider si tu souhaites vivre la séquence complète.",
+            "hint": "Accepte d'aider si tu souhaites vivre la séquence complète.",
+            "solution": "Accepte d'aider Mattia et conduis-le à l'hôpital dans le délai affiché. Les guides signalent un bonus de profil supérieur au niveau Professionnel en cas d'arrivée à temps. Refuser écourte la mission. Aucun délai chiffré vérifié.",
+            "sources": [
+              "https://atlasgta6.com/fr-FR/missions/vc-baby",
+              "https://www.gta6.fr/guide/soluce-vc-baby.html"
+            ],
+            "availability": "missable"
+          },
+          {
+            "id": "c5-unfinished",
+            "title": "Unfinished Business — préparation libre",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Profite de la liberté retrouvée pour terminer ce qui t'intéresse.",
+            "hint": "Profite de la liberté retrouvée pour terminer ce qui t'intéresse.",
+            "solution": "Ce repère n'impose pas de finir toutes les activités. Les séries facultatives et collections accessibles restent généralement faisables après le final.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough",
+              "https://www.gta6.fr/guide/soluce-unfinished-business.html"
+            ]
+          },
+          {
+            "id": "c5-fee",
+            "title": "Honoraires à prévoir",
+            "kind": "urgent",
+            "confidence": "sourced",
+            "detail": "Garde la somme demandée sur ton compte courant, séparément de ton épargne.",
+            "hint": "Garde la somme demandée sur ton compte courant, séparément de ton épargne.",
+            "solution": "Prévois 150 000 $ sur le compte courant BuckMe pour Pay Abe’s Fee. Ne verse pas cette somme dans Family Savings : les dépôts sont irréversibles. Le paiement est nécessaire à la progression.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5",
+              "https://www.gta6.fr/guide/soluce-pay-abes-fee-chapitre-5.html"
+            ]
+          },
           {
             "id": "final-prof-jason",
             "title": "Jason — profil Professionnel",
-            "detail": "Vérifier le profil dans les menus du jeu. L'exigence pour une fin précise n'est pas confirmée.",
             "kind": "story",
-            "confidence": "check"
+            "confidence": "sourced",
+            "detail": "Vérifie son profil dans les menus avant la transition.",
+            "hint": "Vérifie son profil dans les menus avant la transition.",
+            "solution": "Vise Professional. GTABase et plusieurs guides l'associent à la meilleure variante, tandis que d'autres acceptent des profils moins stricts. Privilégie les actions non létales et les gestes bienveillants ; évite d'aggraver le profil. Irredeemable est signalé comme irréversible.",
+            "sources": [
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+              "https://gta6gang.com/guides/gta6-endings.html",
+              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/"
+            ]
           },
           {
             "id": "final-prof-lucia",
             "title": "Lucia — profil Professionnel",
-            "detail": "Vérifier le profil dans les menus du jeu. L'exigence pour une fin précise n'est pas confirmée.",
             "kind": "story",
-            "confidence": "check"
+            "confidence": "sourced",
+            "detail": "Vérifie son profil séparément de celui de Jason.",
+            "hint": "Vérifie son profil séparément de celui de Jason.",
+            "solution": "Même recommandation : Professional pour réduire le risque d'une variante non souhaitée. Les profils des deux personnages sont évalués séparément ; aucun seuil officiel détaillé publié par Rockstar n'est établi.",
+            "sources": [
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+              "https://gta6gang.com/guides/gta6-endings.html"
+            ]
           },
           {
             "id": "final-relationship",
-            "title": "Relation entre Jason et Lucia",
-            "detail": "Effectuer les activités de couple disponibles. Le seuil exact de relation requis reste non confirmé.",
+            "title": "Relation du couple",
             "kind": "relation",
-            "confidence": "check"
+            "confidence": "sourced",
+            "detail": "Vise le niveau maximal avant la transition.",
+            "hint": "Vise le niveau maximal avant la transition.",
+            "solution": "Hot Together est le niveau recommandé par les guides. Privilégie les activités communes et interactions positives proposées, puis vérifie le niveau affiché. Aucun nombre fixe d'interactions garanti.",
+            "sources": [
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+              "https://gta6gang.com/guides/gta6-endings.html",
+              "https://gta6.house/library/items/family-savings"
+            ]
           },
           {
             "id": "final-savings",
             "title": "Épargne familiale",
-            "detail": "Si le compte Family Savings est accessible, examiner son rôle ; le montant de deux millions n'est pas confirmé comme condition.",
-            "kind": "story",
-            "confidence": "check"
+            "kind": "urgent",
+            "confidence": "sourced",
+            "detail": "Vérifie l'objectif d'épargne avant de lancer le final.",
+            "hint": "Vérifie l'objectif d'épargne avant de lancer le final.",
+            "solution": "Les guides PC Gamer et GTABase retiennent 2 000 000 $ de Family Savings pour la variante la plus favorable au couple. Ce montant seul ne suffit pas ; d'autres seuils sont rapportés. Garde en plus les 150 000 $ d'honoraires au compte courant tant qu'ils restent dus.",
+            "sources": [
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+              "https://gta6gang.com/guides/gta6-endings.html",
+              "https://gta6.evergamer.com/what-happens-to-your-money-in-each-ending",
+              "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5"
+            ]
+          },
+          {
+            "id": "c5-balance",
+            "title": "Dernière vérification financière",
+            "kind": "urgent",
+            "confidence": "sourced",
+            "detail": "Une fois les honoraires réglés, vérifie le solde de ton compte courant.",
+            "hint": "Une fois les honoraires réglés, vérifie le solde de ton compte courant.",
+            "solution": "Avant Proceed, transfère le surplus disponible vers Family Savings si cela correspond à ton objectif. Les guides signalent une perte des fonds courants lors du final ; les conditions exactes de récupération après le générique divergent. Garde une sauvegarde séparée avant les transferts.",
+            "sources": [
+              "https://www.gta6.fr/guide/soluce-pay-abes-fee-chapitre-5.html",
+              "https://gta6central.fr/guides/gta-6-conseils-chapitre-5",
+              "https://gta6.evergamer.com/what-happens-to-your-money-in-each-ending"
+            ]
+          },
+          {
+            "id": "c5-income",
+            "title": "Compléter l'épargne si nécessaire",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Privilégie les activités disponibles qui t'intéressent, sans obligation de tout terminer.",
+            "hint": "Privilégie les activités disponibles qui t'intéressent, sans obligation de tout terminer.",
+            "solution": "Les grandes banques débloquées par la série de Yasmani au chapitre précédent constituent une piste de revenus. Les gains varient ; consulte les offres et le journal. Ne confonds pas cette recommandation avec une obligation de progression.",
+            "sources": [
+              "https://geekslands.fr/gta-6-chapitre-5-choses-a-faire/",
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-5-liste/"
+            ]
           },
           {
             "id": "final-save",
             "title": "Sauvegarde avant le final",
-            "detail": "Conserver une sauvegarde distincte avant tout choix irréversible.",
             "kind": "save",
-            "confidence": "general"
+            "confidence": "sourced",
+            "detail": "Crée un emplacement manuel séparé avant d'accepter de poursuivre.",
+            "hint": "Crée un emplacement manuel séparé avant d'accepter de poursuivre.",
+            "solution": "Conserve la sauvegarde réalisée avant Meet Abe, idéalement avant les transferts irréversibles. Choisis Postpone si tu souhaites encore améliorer les critères. Le retour après générique permet de reprendre l'exploration, mais ne remplace pas une sauvegarde de précaution.",
+            "sources": [
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/",
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-5-liste/",
+              "https://www.theverge.com/entertainment/1043362/grand-theft-auto-6-ending"
+            ]
+          },
+          {
+            "id": "c5-choice1",
+            "title": "Décision importante — conseil sur demande",
+            "kind": "story",
+            "confidence": "sourced",
+            "detail": "N'ouvre la solution que lorsque le choix apparaît à l'écran.",
+            "hint": "N'ouvre la solution que lorsque le choix apparaît à l'écran.",
+            "solution": "Pour la variante recherchée avec le couple, conserve leur relation et choisis Shoot plutôt que Take the Deal lorsque cette invite précise apparaît. Plusieurs guides convergent ; les traductions PS5 exactes ne sont pas vérifiées. Ne choisis pas par anticipation.",
+            "sources": [
+              "https://gta6gang.com/guides/gta6-endings.html",
+              "https://www.gtabase.com/fr/gta-6/missions/chapitre-5-fin",
+              "https://atlasgta6.com/fr-FR/missions/protective-custody"
+            ]
+          },
+          {
+            "id": "c5-choice2",
+            "title": "Dernière décision — conseil sur demande",
+            "kind": "story",
+            "confidence": "sourced",
+            "detail": "N'ouvre la solution que lorsque le jeu affiche la décision correspondante.",
+            "hint": "N'ouvre la solution que lorsque le jeu affiche la décision correspondante.",
+            "solution": "Avec les critères préparés, les guides recommandent Swim for It puis Exit si cette seconde invite apparaît. Les libellés français exacts ne sont pas vérifiés. Ne confonds pas les invites ; aucun dénouement n'est décrit ici.",
+            "sources": [
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings-end-of-the-road-swim-for-it-no-surrender/",
+              "https://gta6gang.com/guides/gta6-endings.html"
+            ]
+          },
+          {
+            "id": "c5-free-roam",
+            "title": "Reprise de l'exploration",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Après le générique, vérifie ton journal et ta sauvegarde.",
+            "hint": "Après le générique, vérifie ton journal et ta sauvegarde.",
+            "solution": "Les guides et l'entretien de Rockstar publié par The Verge décrivent un retour à une période de libre exploration avant le final. Les activités accessibles non terminées peuvent être reprises ; les occasions définitivement perdues dans les chapitres précédents ne sont pas restaurées automatiquement.",
+            "sources": [
+              "https://www.theverge.com/entertainment/1043362/grand-theft-auto-6-ending",
+              "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough",
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-5-liste/"
+            ]
           }
         ]
       }
