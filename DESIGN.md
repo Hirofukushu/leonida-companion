@@ -45,3 +45,6 @@ Deux cadrages de l'illustration validée (source 1672 × 941, recadrée et réé
 
 ## v0.30.3 — Grassrivers
 Illustration validée : marais subtropicaux, cyprès et mousse espagnole, faune, cabane de pêche et hydroglisseur dans la brume matinale. Palette olive, sauge et or pâle. Deux cadrages rééchantillonnés de la source 1672 × 941 : grass-landscape.webp 2360 × 1640 et grass-portrait.webp 1640 × 2360, cadrage portrait privilégiant le cyprès et l'eau. Activation par le sélecteur régional existant, cache hors connexion. Trois fonds restent à créer. Aucun changement de catalogue, navigation ou sauvegarde. Attendre le transfert des deux images avant fusion.
+
+## v0.30.4 — Port Gellhorn
+Illustration validée : motel patiné, route côtière, commerces populaires, pickup et installations portuaires, lumière de fin de journée. Palette bleu ardoise, cuivre et ocre patiné. Deux recadrages rééchantillonnés de la source 1672 × 941 : port-landscape.webp 2360 × 1640 et port-portrait.webp 1640 × 2360, portrait privilégiant le motel et la route. Activation par le sélecteur régional existant, cache hors connexion. Deux régions restent à illustrer. Aucun changement de catalogue, navigation ou sauvegarde. Attendre le transfert des deux images avant fusion.
