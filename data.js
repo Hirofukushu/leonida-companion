@@ -1,4 +1,4 @@
-/* v0.14 — chapitre 2, audit groupé */
+/* v0.15 — chapitre 3, audit groupé */
 window.LEONIDA_DATA = [
   {
     "id": "0",
@@ -1537,38 +1537,919 @@ window.LEONIDA_DATA = [
   {
     "id": "3",
     "title": "Chapitre 3",
-    "subtitle": "Exploration et missions",
+    "subtitle": "Chapitre 3",
     "groups": [
       {
-        "title": "Activités à surveiller",
+        "title": "Missions principales et repères",
         "items": [
           {
-            "id": "yago-race",
-            "title": "Race Against Yago — activité",
-            "detail": "Si un défi de course temporaire apparaît, le terminer avant d'avancer.",
-            "kind": "urgent",
-            "confidence": "check"
+            "id": "c3-welcome",
+            "title": "Welcome to Vice City",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Explore ton nouveau logement avant de partir.",
+            "hint": "Explore ton nouveau logement avant de partir.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
           },
           {
+            "id": "c3-dealer",
+            "title": "Dealer’s Choice",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Jason ; privilégie un échange sans violence.",
+            "hint": "Avec Jason ; privilégie un échange sans violence.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-antique",
+            "title": "Dubious Provenance",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Une décision ouvre une suite facultative.",
+            "hint": "Une décision ouvre une suite facultative.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-mia",
+            "title": "Mami Knows Best",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Mission réservée à Lucia.",
+            "hint": "Mission réservée à Lucia.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-tyrone",
+            "title": "Here, Kitty Kitty",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Mission réservée à Jason.",
+            "hint": "Mission réservée à Jason.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-boobie",
+            "title": "Boobie Time",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Mission réservée à Jason.",
+            "hint": "Mission réservée à Jason.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-heders",
+            "title": "Meet the Heders",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vérifie les nouvelles possibilités d’équipement.",
+            "hint": "Vérifie les nouvelles possibilités d’équipement.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-jewelry",
+            "title": "Yasmani’s Jewelry Jobs",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Les demandes forment une série ; vérifie les marqueurs.",
+            "hint": "Les demandes forment une série ; vérifie les marqueurs.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-car",
+            "title": "Car Service",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Mission réservée à Lucia.",
+            "hint": "Mission réservée à Lucia.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-billing",
+            "title": "Top Billing",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suis les objectifs du journal.",
+            "hint": "Suis les objectifs du journal.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-impressions",
+            "title": "First Impressions",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vérifie les interactions facultatives.",
+            "hint": "Vérifie les interactions facultatives.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-traffic",
+            "title": "Crosstown Traffic",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Commence avec Lucia ; une autre rencontre est disponible avec Jason.",
+            "hint": "Commence avec Lucia ; une autre rencontre est disponible avec Jason.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-credit",
+            "title": "Credit Check",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vérifie les équipements débloqués.",
+            "hint": "Vérifie les équipements débloqués.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-keys",
+            "title": "Clonin’ Keys, Makin’ GS",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suis les demandes de Randy.",
+            "hint": "Suis les demandes de Randy.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-ride",
+            "title": "Ride Or Die",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Mission réservée à Jason.",
+            "hint": "Mission réservée à Jason.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-bank",
+            "title": "Sinfrontera National Bank",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Consulte les objectifs de préparation.",
+            "hint": "Consulte les objectifs de préparation.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-security",
+            "title": "Security Expert",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suis les instructions du journal.",
+            "hint": "Suis les instructions du journal.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-slipping",
+            "title": "Caught Slipping",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suis les objectifs affichés.",
+            "hint": "Suis les objectifs affichés.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-property",
+            "title": "Company Property",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Préserve autant que possible l'intégralité du chargement.",
+            "hint": "Préserve autant que possible l'intégralité du chargement.",
+            "solution": "Le chargement intact est associé à un bonus Professionnel et à davantage de ressources pour une préparation ultérieure.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-safe",
+            "title": "Safe Word",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Une interaction facultative peut affecter la relation.",
+            "hint": "Une interaction facultative peut affecter la relation.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-missing",
+            "title": "The Missing Link",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Mission réservée à Lucia ; inspecte les lieux avant de partir.",
+            "hint": "Mission réservée à Lucia ; inspecte les lieux avant de partir.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-cooties",
+            "title": "Cooties",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suis les objectifs du journal.",
+            "hint": "Suis les objectifs du journal.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-charges",
+            "title": "Hidden Charges",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Effectue la préparation avec les deux personnages si possible.",
+            "hint": "Effectue la préparation avec les deux personnages si possible.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-bricked",
+            "title": "Bricked Up",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Inspecte le logement avant de quitter la zone.",
+            "hint": "Inspecte le logement avant de quitter la zone.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-estate",
+            "title": "South Leonida Real Estate",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Mission réservée à Lucia.",
+            "hint": "Mission réservée à Lucia.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          },
+          {
+            "id": "c3-heist",
+            "title": "The Cartel Heist",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Conserve une sauvegarde et termine les activités locales avant de commencer.",
+            "hint": "Conserve une sauvegarde et termine les activités locales avant de commencer.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/chapter-3"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Activités et découvertes",
+        "items": [
+          {
             "id": "apartment-books",
-            "title": "Livres de Bayside Apartments",
-            "detail": "Rechercher Passion B.C. et Two Pricks in the Bush si l'appartement devient accessible.",
+            "title": "Lecture du logement — Passion B.C.",
             "kind": "collect",
-            "confidence": "check"
+            "confidence": "sourced",
+            "detail": "Inspecte la salle de bains.",
+            "hint": "Inspecte la salle de bains.",
+            "solution": "Le guide français situe cette lecture dans la salle de bains. L'accès au logement peut disparaître ; pas de preuve que le titre soit exclusif.",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
+              "https://gtahubmap.com/fr/guides/missables/"
+            ]
+          },
+          {
+            "id": "c3-book2",
+            "title": "Lecture du logement — Two Pricks in the Bush",
+            "kind": "collect",
+            "confidence": "sourced",
+            "detail": "Inspecte la table du salon.",
+            "hint": "Inspecte la table du salon.",
+            "solution": "Le guide français situe cette lecture sur la table du salon. La possibilité d'en trouver un autre exemplaire reste à confirmer.",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
+              "https://gtahubmap.com/fr/guides/missables/"
+            ]
           },
           {
             "id": "vanessa-car",
-            "title": "Garage de La Perle — voiture",
-            "detail": "Un véhicule spécial est rapporté par certains guides ; confirmer la procédure avant de tenter l'opération.",
+            "title": "Découverte facultative du logement",
             "kind": "unique",
-            "confidence": "check"
+            "confidence": "sourced",
+            "detail": "Inspecte les objets et l’ordinateur dans la chambre.",
+            "hint": "Inspecte les objets et l’ordinateur dans la chambre.",
+            "solution": "Le portable de Vanessa fournit le code 92665 pour le garage de Del Rio Boulevard à La Perle. Les guides PC Gamer et GamesRadar documentent cette piste et la Pfister Growler rose. À faire avant le changement de logement ; le blocage exact du clavier après le chapitre reste discuté.",
+            "sources": [
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-laptop-password-aunties-place-la-perle/",
+              "https://www.gamesradar.com/games/grand-theft-auto/gta-6-growler-pink-porsche/",
+              "https://game-checklists.com/gta6/guides/missables/"
+            ]
+          },
+          {
+            "id": "c3-dealer-choice",
+            "title": "Approche Professionnel",
+            "kind": "story",
+            "confidence": "sourced",
+            "detail": "Privilégie une résolution calme.",
+            "hint": "Privilégie une résolution calme.",
+            "solution": "Selon Vice Soluce, résoudre l'échange pacifiquement donne un bonus Professionnel. Le choix Pure est recommandé par un guide de choix ; incidence sur la fin non établie.",
+            "sources": [
+              "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
+              "https://gta6fg.com/guides/choices/"
+            ]
+          },
+          {
+            "id": "c3-halifax-choice",
+            "title": "Choix et accessoire facultatif",
+            "kind": "story",
+            "confidence": "sourced",
+            "detail": "Accepter la proposition permet de poursuivre cette rencontre.",
+            "hint": "Accepter la proposition permet de poursuivre cette rencontre.",
+            "solution": "Donner la statuette à Halifax permet d'obtenir sa montre Crowex Octane. Si tu refuses, rappelle-le avant la transition pour rouvrir cette possibilité.",
+            "sources": [
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-give-statue-to-benedict-halifax-or-not/",
+              "https://gta6fg.com/guides/choices/",
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/"
+            ]
+          },
+          {
+            "id": "c3-halifax-follow",
+            "title": "Halifax — suite facultative",
+            "kind": "urgent",
+            "confidence": "sourced",
+            "detail": "Surveille les appels ; si tu as refusé, reprends contact avant de quitter le chapitre.",
+            "hint": "Surveille les appels ; si tu as refusé, reprends contact avant de quitter le chapitre.",
+            "solution": "Les parties 2 et 3 peuvent disparaître si tu n'as pas repris contact. Les guides signalent des récompenses dont un véhicule '32 Hustler dans un conteneur. Consulte les sources au moment de la quête ; ordre de déblocage exact non établi.",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
+              "https://game-checklists.com/gta6/guides/missables/",
+              "https://gta6fg.com/guides/choices/"
+            ]
+          },
+          {
+            "id": "c3-wheels",
+            "title": "Get Your Wheels",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vérifie le marqueur facultatif.",
+            "hint": "Vérifie le marqueur facultatif.",
+            "solution": "Tâche indiquée dans le parcours PowerPyx ; détail exact à confirmer.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-yago-start",
+            "title": "Yago — Join a Street Race",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Participe à la première course proposée.",
+            "hint": "Participe à la première course proposée.",
+            "solution": "Première étape de la série de Yago. Le guide indique que sa troisième activité est limitée dans le temps.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-lorena1",
+            "title": "Send Money to Lorena",
+            "kind": "relation",
+            "confidence": "sourced",
+            "detail": "Vérifie les demandes de transfert.",
+            "hint": "Vérifie les demandes de transfert.",
+            "solution": "Le guide de tâches intermédiaires situe un premier envoi à cette étape. Suis le montant demandé en jeu.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://gta6walk.com/walkthrough/errands-chapter-3/"
+            ]
+          },
+          {
+            "id": "c3-drive",
+            "title": "Encrypted Hard Drive",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Surveille les interactions au logement.",
+            "hint": "Surveille les interactions au logement.",
+            "solution": "Retourne à Bayside lorsque le journal le propose. Il s’agit d’une tâche intermédiaire de l'histoire.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://gta6walk.com/walkthrough/errands-chapter-3/",
+              "https://mostwantedhq.com/gta-6-missions/encrypted-hard-drive"
+            ]
+          },
+          {
+            "id": "c3-kyle",
+            "title": "Kyle — Buddy?",
+            "kind": "story",
+            "confidence": "sourced",
+            "detail": "Attends le message après ses deux activités précédentes.",
+            "hint": "Attends le message après ses deux activités précédentes.",
+            "solution": "Dernière étape de Kyle. Les guides de choix évoquent une récompense de 5 000 $ si tu aides la police ; vérifie le choix affiché, aucun effet sur la fin n'est confirmé.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://gtavihub.pl/en/guides/chapter-3-choices/"
+            ]
+          },
+          {
+            "id": "c3-tool",
+            "title": "Outil d’exploration",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Termine l’apprentissage proposé.",
+            "hint": "Termine l’apprentissage proposé.",
+            "solution": "Le guide français signale le déblocage d’un outil de découpe utile à l’exploration. Une restauration de véhicule peut ensuite devenir possible.",
+            "sources": [
+              "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+              "https://atlasgta6.com/missions/meet-the-heders"
+            ]
+          },
+          {
+            "id": "c3-richardson",
+            "title": "Hit Richardson Jewelry",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vérifie la demande correspondante dans le journal.",
+            "hint": "Vérifie la demande correspondante dans le journal.",
+            "solution": "Cette étape est répertoriée par PowerPyx dans la série de Yasmani.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-donovan",
+            "title": "Hit Donovan Banks & Co",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vérifie la demande correspondante dans le journal.",
+            "hint": "Vérifie la demande correspondante dans le journal.",
+            "solution": "Cette étape est répertoriée par PowerPyx dans la série de Yasmani.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-casa",
+            "title": "Hit Casa de Empeno",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vérifie la demande correspondante dans le journal.",
+            "hint": "Vérifie la demande correspondante dans le journal.",
+            "solution": "Cette étape est répertoriée par PowerPyx dans la série de Yasmani.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-sell",
+            "title": "Sell Jewelry to Yasmani",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vérifie la demande correspondante dans le journal.",
+            "hint": "Vérifie la demande correspondante dans le journal.",
+            "solution": "Cette étape est répertoriée par PowerPyx dans la série de Yasmani.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-yago2",
+            "title": "Yago — Bumper to Bumper",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Jason, réponds à l'invitation après la première course.",
+            "hint": "Avec Jason, réponds à l'invitation après la première course.",
+            "solution": "Deuxième activité de Yago. Surveille les appels suivants : la troisième course est temporaire.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-lorena2",
+            "title": "Send More Money to Lorena",
+            "kind": "relation",
+            "confidence": "sourced",
+            "detail": "Surveille la seconde demande.",
+            "hint": "Surveille la seconde demande.",
+            "solution": "Elle apparaît quelques jours en jeu après la première selon le guide. Suis le montant indiqué.",
+            "sources": [
+              "https://gta6walk.com/walkthrough/errands-chapter-3/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-karim",
+            "title": "Rencontre complémentaire",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vérifie le marqueur de l'autre personnage.",
+            "hint": "Vérifie le marqueur de l'autre personnage.",
+            "solution": "PowerPyx distingue Meet Karim, réservé à Jason, de Crosstown Traffic, réservé à Lucia.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-randy",
+            "title": "Randy — liste de véhicules",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Consulte les demandes de Randy.",
+            "hint": "Consulte les demandes de Randy.",
+            "solution": "La série de véhicules est répertoriée au chapitre 3 et peut se poursuivre après l'histoire.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-nextjob",
+            "title": "Raul’s Next Job",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Surveille le prochain appel.",
+            "hint": "Surveille le prochain appel.",
+            "solution": "Tâche intermédiaire de l'histoire indiquée dans le sommaire de PowerPyx.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://gta6walk.com/walkthrough/errands-chapter-3/"
+            ]
+          },
+          {
+            "id": "yago-race",
+            "title": "Yago — course à durée limitée",
+            "kind": "urgent",
+            "confidence": "sourced",
+            "detail": "Dès que l'icône de sablier apparaît, donne la priorité à cette course.",
+            "hint": "Dès que l'icône de sablier apparaît, donne la priorité à cette course.",
+            "solution": "Après Bumper to Bumper, Yago propose une course temporaire. Fais-la dès l'appel ; ne te fie pas à une durée précise non confirmée. PowerPyx la classe explicitement comme manquable.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
+              "https://game-checklists.com/gta6/guides/missables/"
+            ],
+            "availability": "missable"
+          },
+          {
+            "id": "c3-planning",
+            "title": "Heist Planning",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Consulte le nouveau marqueur de préparation.",
+            "hint": "Consulte le nouveau marqueur de préparation.",
+            "solution": "Étape intermédiaire listée par les guides ; suis le journal.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://gta6walk.com/walkthrough/errands-chapter-3/"
+            ]
+          },
+          {
+            "id": "c3-cargo",
+            "title": "Préserver le chargement — Professionnel",
+            "kind": "story",
+            "confidence": "sourced",
+            "detail": "Conserve toutes les caisses pendant la mission.",
+            "hint": "Conserve toutes les caisses pendant la mission.",
+            "solution": "Les guides concordent sur le lien entre le nombre de caisses conservées et les ressources disponibles pour Hidden Charges. L'intégralité du chargement rapporte un bonus Professionnel.",
+            "sources": [
+              "https://atlasgta6.com/missions/company-property",
+              "https://www.allthingsgta.com/missions/company-property/",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce"
+            ]
+          },
+          {
+            "id": "c3-safe-practice",
+            "title": "Entraînement facultatif",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Termine l’exercice proposé avant de partir.",
+            "hint": "Termine l’exercice proposé avant de partir.",
+            "solution": "La pratique et l'ouverture du coffre sont signalées parmi les activités à terminer pour éviter de perdre cette occasion.",
+            "sources": [
+              "https://www.leonidapayouts.com/missables/chapter-3/",
+              "https://www.gtabase.com/gta-6/missions/safe-word"
+            ]
+          },
+          {
+            "id": "c3-safe-choice",
+            "title": "Choix de relation",
+            "kind": "story",
+            "confidence": "sourced",
+            "detail": "Décliner la proposition est compatible avec ton objectif de couple.",
+            "hint": "Décliner la proposition est compatible avec ton objectif de couple.",
+            "solution": "Les guides recommandent de refuser l'interaction facultative pour éviter de contrarier Lucia. Aucune conséquence finale garantie.",
+            "sources": [
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-word-participate-or-not/",
+              "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce"
+            ]
+          },
+          {
+            "id": "c3-gil",
+            "title": "Équipement particulier à récupérer",
+            "kind": "unique",
+            "confidence": "check",
+            "detail": "Inspecte les objets accessibles avant de terminer.",
+            "hint": "Inspecte les objets accessibles avant de terminer.",
+            "solution": "Les guides de ratables signalent le Kalinga .50 de Gil pendant cette mission ; emplacement exact non confirmé dans les extraits consultés.",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
+              "https://game-checklists.com/gta6/guides/missables/"
+            ]
+          },
+          {
+            "id": "c3-monty",
+            "title": "Équipement unique à récupérer",
+            "kind": "unique",
+            "confidence": "sourced",
+            "detail": "Inspecte le sol dans la pièce des photos avant de partir.",
+            "hint": "Inspecte le sol dans la pièce des photos avant de partir.",
+            "solution": "Le guide français situe le pistolet de Monty au sol dans cette pièce. Les sources divergent sur le numéro exact du modèle ; récupère l'objet identifié par le jeu avant de terminer la mission.",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-soluce-mission-the-missing-link/",
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/"
+            ],
+            "availability": "missable"
+          },
+          {
+            "id": "c3-billy",
+            "title": "Billy — Mall Rats",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Rejoins Billy en solo si son invitation apparaît.",
+            "hint": "Rejoins Billy en solo si son invitation apparaît.",
+            "solution": "Troisième étape de Billy ; la série est poursuivable après ce chapitre selon PowerPyx.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.gta6walk.com/fr/soluce/chapitre-3/"
+            ]
+          },
+          {
+            "id": "c3-yago-end",
+            "title": "Yago — Brother to Brother",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Jason, surveille le prochain appel.",
+            "hint": "Avec Jason, surveille le prochain appel.",
+            "solution": "Dernière activité de Yago répertoriée au chapitre 3. La course temporaire précédente est une occasion distincte.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-charges-choice",
+            "title": "Préparation en couple",
+            "kind": "relation",
+            "confidence": "sourced",
+            "detail": "Choisis de travailler ensemble si le jeu le propose.",
+            "hint": "Choisis de travailler ensemble si le jeu le propose.",
+            "solution": "Les guides indiquent que les deux personnages ensemble accélèrent cette préparation et améliorent la relation. Utilise toutes les ressources disponibles.",
+            "sources": [
+              "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
+              "https://gta6fg.com/guides/choices/"
+            ]
+          },
+          {
+            "id": "c3-redbag",
+            "title": "Récompense facultative dans le logement",
+            "kind": "unique",
+            "confidence": "sourced",
+            "detail": "Inspecte la table de la première pièce avant de partir.",
+            "hint": "Inspecte la table de la première pièce avant de partir.",
+            "solution": "Le sac rouge posé sur la table est signalé comme une récompense de 3 500 $. Les guides recommandent de le récupérer avant de quitter l'appartement.",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
+              "https://game-checklists.com/gta6/guides/missables/",
+              "https://gtavihub.pl/en/guides/chapter-3-choices/"
+            ]
           },
           {
             "id": "ch3-save",
-            "title": "Sauvegarde de fin de chapitre",
-            "detail": "Conserver un emplacement séparé.",
+            "title": "Sauvegarde préventive avant la transition",
             "kind": "save",
-            "confidence": "general"
+            "confidence": "sourced",
+            "detail": "Conserve un emplacement manuel séparé avant la dernière mission.",
+            "hint": "Conserve un emplacement manuel séparé avant la dernière mission.",
+            "solution": "Les guides recommandent de terminer les activités du logement, les invitations limitées et les suites facultatives avant The Cartel Heist. L'instant exact du verrouillage varie selon les guides.",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
+              "https://game-checklists.com/gta6/guides/missables/"
+            ]
+          },
+          {
+            "id": "c3-andy1",
+            "title": "Andy — Climbing the Cellerichain (parties 1 à 3)",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Lucia, surveille les invitations de cette série.",
+            "hint": "Avec Lucia, surveille les invitations de cette série.",
+            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-andy2",
+            "title": "Andy — Pay the Cellerica Fee",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Lucia, surveille les invitations de cette série.",
+            "hint": "Avec Lucia, surveille les invitations de cette série.",
+            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-andy3",
+            "title": "Andy — Peach!",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Lucia, surveille les invitations de cette série.",
+            "hint": "Avec Lucia, surveille les invitations de cette série.",
+            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-andy4",
+            "title": "Andy — Read the Label",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Lucia, surveille les invitations de cette série.",
+            "hint": "Avec Lucia, surveille les invitations de cette série.",
+            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-andy5",
+            "title": "Andy — Puff Puff Pass",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Avec Lucia, surveille les invitations de cette série.",
+            "hint": "Avec Lucia, surveille les invitations de cette série.",
+            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          },
+          {
+            "id": "c3-atm",
+            "title": "Yasmani — ATM Jobs",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Surveille les nouvelles demandes après la série initiale.",
+            "hint": "Surveille les nouvelles demandes après la série initiale.",
+            "solution": "Activité récurrente répertoriée par PowerPyx. Certaines offres individuelles ont une échéance ; le guide PC Gamer mentionne 24 heures pour les trois premières offres ATM.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/"
+            ]
+          },
+          {
+            "id": "c3-payday",
+            "title": "Yasmani — Payday Loans Jobs",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Surveille les nouvelles demandes après la série initiale.",
+            "hint": "Surveille les nouvelles demandes après la série initiale.",
+            "solution": "Activité récurrente répertoriée par PowerPyx. Certaines offres individuelles ont une échéance ; le guide PC Gamer mentionne 24 heures pour les trois premières offres ATM.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/"
+            ]
+          },
+          {
+            "id": "c3-van",
+            "title": "Yasmani — Tail the Security Van",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Surveille les nouvelles demandes après la série initiale.",
+            "hint": "Surveille les nouvelles demandes après la série initiale.",
+            "solution": "Activité récurrente répertoriée par PowerPyx. Certaines offres individuelles ont une échéance ; le guide PC Gamer mentionne 24 heures pour les trois premières offres ATM.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/"
+            ]
+          },
+          {
+            "id": "c3-tyrone1",
+            "title": "Tyrone — Take Out Kitty Litter",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Consulte les repères de cette série facultative.",
+            "hint": "Consulte les repères de cette série facultative.",
+            "solution": "Les emplacements sont documentés dans le guide PC Gamer. Cette série reste accessible après l'histoire.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kitty-litter-lab-locations/"
+            ]
+          },
+          {
+            "id": "c3-tyrone2",
+            "title": "Tyrone — Spin On This",
+            "kind": "unique",
+            "confidence": "sourced",
+            "detail": "Poursuis la série quand le contact revient.",
+            "hint": "Poursuis la série quand le contact revient.",
+            "solution": "Une récompense unique est signalée à la fin de la série. Aucune nécessité de terminer pendant le chapitre 3.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-kitty-litter-lab-locations/"
+            ]
+          },
+          {
+            "id": "c3-dunk",
+            "title": "Dunk — conseils d’activités",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Consulte les offres si tu souhaites explorer.",
+            "hint": "Consulte les offres si tu souhaites explorer.",
+            "solution": "Série facultative listée par PowerPyx.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
           }
         ]
       }
