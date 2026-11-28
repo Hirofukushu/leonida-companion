@@ -1,4 +1,4 @@
-/* v0.14 — chapitre 2, audit groupé */
+/* v0.15 — chapitre 3, audit groupé */
 window.LEONIDA_TIMELINE = {
   "chapter": "1",
   "missions": [
@@ -458,6 +458,274 @@ window.LEONIDA_TIMELINE = {
         }
       },
       "notes": "Ordre indicatif, tâches intermédiaires regroupées ; certaines étapes se chevauchent. Sources indexées et guides complets, disponibilité incertaine signalée."
+    },
+    "3": {
+      "chapter": "3",
+      "missions": [
+        "c3-welcome",
+        "c3-dealer",
+        "c3-antique",
+        "c3-mia",
+        "c3-tyrone",
+        "c3-boobie",
+        "c3-heders",
+        "c3-jewelry",
+        "c3-car",
+        "c3-billing",
+        "c3-impressions",
+        "c3-traffic",
+        "c3-credit",
+        "c3-keys",
+        "c3-ride",
+        "c3-bank",
+        "c3-security",
+        "c3-slipping",
+        "c3-property",
+        "c3-safe",
+        "c3-missing",
+        "c3-cooties",
+        "c3-charges",
+        "c3-bricked",
+        "c3-estate",
+        "c3-heist"
+      ],
+      "links": {
+        "apartment-books": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "collect",
+          "reminderUntil": "c3-heist"
+        },
+        "c3-book2": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "collect",
+          "reminderUntil": "c3-heist"
+        },
+        "vanessa-car": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "unique",
+          "reminderUntil": "c3-heist"
+        },
+        "c3-dealer-choice": {
+          "mission": "c3-dealer",
+          "timing": "during",
+          "category": "story"
+        },
+        "c3-halifax-choice": {
+          "mission": "c3-antique",
+          "timing": "during",
+          "category": "story"
+        },
+        "c3-halifax-follow": {
+          "mission": "c3-antique",
+          "timing": "after",
+          "category": "urgent",
+          "reminderUntil": "c3-heist"
+        },
+        "c3-wheels": {
+          "mission": "c3-mia",
+          "timing": "after",
+          "category": "general"
+        },
+        "c3-yago-start": {
+          "mission": "c3-mia",
+          "timing": "after",
+          "category": "general"
+        },
+        "c3-lorena1": {
+          "mission": "c3-tyrone",
+          "timing": "after",
+          "category": "relation"
+        },
+        "c3-drive": {
+          "mission": "c3-tyrone",
+          "timing": "after",
+          "category": "general"
+        },
+        "c3-kyle": {
+          "mission": "c3-boobie",
+          "timing": "after",
+          "category": "story",
+          "requires": "c2-kyle2"
+        },
+        "c3-tool": {
+          "mission": "c3-heders",
+          "timing": "during",
+          "category": "general"
+        },
+        "c3-richardson": {
+          "mission": "c3-jewelry",
+          "timing": "during",
+          "category": "general"
+        },
+        "c3-donovan": {
+          "mission": "c3-jewelry",
+          "timing": "during",
+          "category": "general"
+        },
+        "c3-casa": {
+          "mission": "c3-jewelry",
+          "timing": "during",
+          "category": "general"
+        },
+        "c3-sell": {
+          "mission": "c3-jewelry",
+          "timing": "during",
+          "category": "general"
+        },
+        "c3-yago2": {
+          "mission": "c3-jewelry",
+          "timing": "after",
+          "category": "general",
+          "requires": "c3-yago-start"
+        },
+        "c3-lorena2": {
+          "mission": "c3-car",
+          "timing": "after",
+          "category": "relation"
+        },
+        "c3-karim": {
+          "mission": "c3-traffic",
+          "timing": "during",
+          "category": "general"
+        },
+        "c3-randy": {
+          "mission": "c3-keys",
+          "timing": "after",
+          "category": "general"
+        },
+        "c3-nextjob": {
+          "mission": "c3-ride",
+          "timing": "after",
+          "category": "general"
+        },
+        "yago-race": {
+          "mission": "c3-ride",
+          "timing": "after",
+          "category": "urgent",
+          "reminderUntil": "c3-heist",
+          "requires": "c3-yago2"
+        },
+        "c3-planning": {
+          "mission": "c3-slipping",
+          "timing": "after",
+          "category": "general"
+        },
+        "c3-cargo": {
+          "mission": "c3-property",
+          "timing": "during",
+          "category": "story"
+        },
+        "c3-safe-practice": {
+          "mission": "c3-safe",
+          "timing": "during",
+          "category": "general"
+        },
+        "c3-safe-choice": {
+          "mission": "c3-safe",
+          "timing": "during",
+          "category": "story"
+        },
+        "c3-gil": {
+          "mission": "c3-safe",
+          "timing": "during",
+          "category": "unique"
+        },
+        "c3-monty": {
+          "mission": "c3-missing",
+          "timing": "during",
+          "category": "unique"
+        },
+        "c3-billy": {
+          "mission": "c3-missing",
+          "timing": "after",
+          "category": "general",
+          "requires": "c2-billy2"
+        },
+        "c3-yago-end": {
+          "mission": "c3-missing",
+          "timing": "after",
+          "category": "general"
+        },
+        "c3-charges-choice": {
+          "mission": "c3-charges",
+          "timing": "during",
+          "category": "relation"
+        },
+        "c3-redbag": {
+          "mission": "c3-bricked",
+          "timing": "during",
+          "category": "unique"
+        },
+        "ch3-save": {
+          "mission": "c3-heist",
+          "timing": "before",
+          "category": "save"
+        },
+        "c3-andy1": {
+          "mission": "c3-mia",
+          "timing": "later",
+          "category": "general"
+        },
+        "c3-andy2": {
+          "mission": "c3-mia",
+          "timing": "later",
+          "category": "general",
+          "requires": "c3-andy1"
+        },
+        "c3-andy3": {
+          "mission": "c3-mia",
+          "timing": "later",
+          "category": "general",
+          "requires": "c3-andy2"
+        },
+        "c3-andy4": {
+          "mission": "c3-mia",
+          "timing": "later",
+          "category": "general",
+          "requires": "c3-andy3"
+        },
+        "c3-andy5": {
+          "mission": "c3-mia",
+          "timing": "later",
+          "category": "general",
+          "requires": "c3-andy4"
+        },
+        "c3-atm": {
+          "mission": "c3-jewelry",
+          "timing": "later",
+          "category": "general"
+        },
+        "c3-payday": {
+          "mission": "c3-jewelry",
+          "timing": "later",
+          "category": "general"
+        },
+        "c3-van": {
+          "mission": "c3-jewelry",
+          "timing": "later",
+          "category": "general"
+        },
+        "c3-tyrone1": {
+          "mission": "c3-tyrone",
+          "timing": "later",
+          "category": "general"
+        },
+        "c3-tyrone2": {
+          "mission": "c3-tyrone",
+          "timing": "later",
+          "category": "unique",
+          "requires": "c3-tyrone1"
+        },
+        "c3-dunk": {
+          "mission": "c3-tyrone",
+          "timing": "later",
+          "category": "general"
+        }
+      },
+      "notes": "Ordre indicatif selon PowerPyx ; certaines missions simultanées. Les 38 entrées du sommaire sont représentées par des missions ou des sous-objectifs. Les activités ouvertes sans déclencheur précis sont rattachées à titre de repère."
     }
   }
 };
