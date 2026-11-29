@@ -41,7 +41,8 @@ test.describe('offline cache',()=>{
 test('objective completion and undo survive reload',async({page})=>{
  await page.goto('./');
  const chapters=page.locator('.sidebar > nav > button[data-view="chapitres"]');
- await chapters.click();
+ const openMission=async()=>{await chapters.click();await page.locator('#main button[data-mission]:not(.route-locked)').first().click();};
+ await openMission();
  const first=page.locator('#main input[data-task]:visible').first();
  await expect(first).toBeVisible();
  const id=await first.getAttribute('data-task');
@@ -50,10 +51,10 @@ test('objective completion and undo survive reload',async({page})=>{
  await expect(task).not.toBeChecked();
  await task.check();
  await expect.poll(()=>page.evaluate(({key,id})=>JSON.parse(localStorage.getItem(key)).checked[id],{key,id})).toBe(true);
- await page.reload();await chapters.click();
+ await page.reload();await openMission();
  await expect(task).toBeChecked();
  await task.uncheck();
  await expect.poll(()=>page.evaluate(({key,id})=>JSON.parse(localStorage.getItem(key)).checked[id],{key,id})).toBe(false);
- await page.reload();await chapters.click();
+ await page.reload();await openMission();
  await expect(task).not.toBeChecked();
 });
