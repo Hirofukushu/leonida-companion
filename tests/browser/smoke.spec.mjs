@@ -135,3 +135,16 @@ test('stage recommendations respect after-mission gating and retain expiring opp
  await expect(page.locator('.passive-panel')).toContainText('Vérifier la réserve du domicile');
  await expect(page.locator('.passive-panel [data-task]')).toHaveCount(0);
 });
+
+test('direct companion launch and reversible mission completion',async({page})=>{
+ await page.addInitScript(()=>Object.defineProperty(navigator,'wakeLock',{configurable:true,value:undefined}));
+ await page.goto('./');
+ await page.evaluate(()=>{const k='leonida-companion-state-v1';const s=JSON.parse(localStorage.getItem(k)||'{}');s.chapter='1';s.progressChapter='1';s.currentMission={'1':'route-gear-up'};s.checked={};localStorage.setItem(k,JSON.stringify(s));});
+ await page.reload();
+ await page.locator('[data-passive-start]').click();
+ await expect(page.locator('[data-lock-status]')).toContainText('non disponible');
+ await page.locator('[data-passive-finish]').click();
+ await page.locator('[data-passive-undo]').click();
+ await expect(page.locator('[data-passive-finish]')).toHaveText('Mission terminée');
+ expect(await page.evaluate(()=>!!JSON.parse(localStorage.getItem('leonida-companion-state-v1')).checked['route-gear-up'])).toBe(false);
+});
