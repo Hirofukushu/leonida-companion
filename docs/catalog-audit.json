@@ -347,32 +347,39 @@
         "https://www.gtabase.com/gta-6/missions/ring-the-bell",
         "https://heistbook.com/missions/ring-the-bell/",
         "https://game-checklists.com/gta6/guides/missables/",
-        "https://allgtaworld.com/guides/gta-6-missables"
+        "https://allgtaworld.com/guides/gta-6-missables",
+        "https://gta6pocket.com/en/missables/"
       ],
-      "scope": "2026-11-29: ALLGTA World reports early Swamped window; exact cutoff not independently verified.",
-      "finding": "Accepte de raccompagner Cal et termine le trajet. Refuser les boissons est possible. Aucun effet précis sur le profil criminel n’est établi. Les guides divergent sur le 100 % et la dernière occasion."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Réponds au message de Cal dès son apparition et termine la sortie. Les guides divergent sur le dernier moment possible ; privilégie le début de Swamped. Une tenue du Rusty Anchor est rapportée."
     },
     {
       "id": "lucia-glasses",
       "status": "targeted-review",
       "sources": [
-        "https://gta.guide/gta-6/guides/walkthrough",
-        "https://vicecitymedialab.com/en/guides/gta-6-chapter-1-missions-and-missables",
-        "https://www.reddit.com/r/Trophies/comments/1y3kzz6/grand_theft_auto_vi_spoilerfree_chapter_1/"
+        "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-1-liste/",
+        "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide",
+        "https://allgtaworld.com/guides/gta-6-missables",
+        "https://gta6pocket.com/en/missables/",
+        "https://gta-top.com/en/gta-6/missables"
       ],
-      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
-      "finding": "Middle deck couple near stairs corroborated by guide and player report."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Pendant Day Release, parle au couple près des marches du pont intermédiaire du yacht. Récupère les lunettes avant de quitter la scène."
     },
     {
       "id": "donnie-glasses",
       "status": "targeted-review",
       "sources": [
-        "https://allthings.how/gta-6-don-gone-walkthrough/",
-        "https://grandtheft.gg/missions/don-gone/",
-        "https://gta.guide/gta-6/missions/don-gone"
+        "https://leonipedia.com/fr/guides/missables/",
+        "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/",
+        "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-1-liste/",
+        "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide",
+        "https://allgtaworld.com/guides/gta-6-missables",
+        "https://gta6pocket.com/en/missables/",
+        "https://game-checklists.com/gta6/guides/missables/"
       ],
-      "scope": "Targeted walkthrough review; not full certification.",
-      "finding": "Screenshot-backed pickup in trailer bathroom; omission in another walkthrough is not contradiction."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Pendant Don Gone, examine le lavabo et l’étagère de la salle de bains avant de quitter la caravane."
     },
     {
       "id": "donnie-revolver",
@@ -475,9 +482,14 @@
       "id": "ch1-cal-fishing",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.gtabase.com/gta-6/missions/catch-a-bigger-fish",
+        "https://gtadb.gg/missions/missable/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gtafieldguide.com/guides/missables/",
+        "https://visitleonida.app/guides/gta-6-chapter-1-missables-before-tourist-trap/"
       ],
-      "scope": "Quest index membership only; exact trigger and consequences pending."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Le défi de pêche peut disparaître temporairement puis revenir dans un chapitre ultérieur. Ne retarde pas la transition uniquement pour cette activité."
     },
     {
       "id": "new-scan",
@@ -828,11 +840,14 @@
       "id": "c2-bryson",
       "status": "targeted-review",
       "sources": [
-        "https://gtanswers.com/guides/missables/",
-        "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+        "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
+        "https://oggo.gg/guides/gta-6-chapter-2-walkthrough-missions-missables-point-of-no-return",
+        "https://gta6ops.com/collectibles/missable-collectibles/",
+        "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return",
+        "https://gta-top.com/en/gta-6/missables"
       ],
-      "scope": "Current index or targeted missable review only; no full certification.",
-      "finding": "Laundry location corroborated; later alternative reported."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Inspecte la machine à laver du motel avant le départ. GTA Top classe encore cette carte parmi les informations à source unique ; perte définitive non établie."
     },
     {
       "id": "c2-wyman",
@@ -2485,10 +2500,21 @@
       "id": "c4-shayna",
       "status": "targeted-review",
       "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+        "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
+        "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+        "https://gta6vcity.com/en/guides/gta6-missable-missions/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
+        "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
+        "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
         "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
-        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/",
+        "https://gtafieldguide.com/guides/missables/",
+        "https://glorydays.gg/guides/missable-one-off-strangers"
       ],
-      "scope": "Availability or loss risk only; other claims pending."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Avec Lucia, surveille le sablier près de Hamlet après Lawyer Up. Accepte rapidement si proposé ; les guides divergent sur la première apparition."
     },
     {
       "id": "c4-shayna-choice",
@@ -3951,8 +3977,8 @@
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://openleonida.com/guides/gta-vi-random-events/"
       ],
-      "scope": "Provisional details; additional references listed, not all independently rechecked in this batch.",
-      "finding": "Aide Alan à retrouver Janet en suivant les indications des bars de Key Lento. Privilégie une résolution sans tirer. Un paiement ultérieur de 300 $ est rapporté ; le déclenchement exact reste incertain."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Aide Alan à retrouver Janet à Key Lento ; un paiement de 300 $ est rapporté, sans horaire garanti."
     },
     {
       "id": "enc-whale",
@@ -3983,8 +4009,8 @@
         "https://meowdb.com/gta6/activities",
         "https://leonidex.app/routes/random-events/"
       ],
-      "scope": "Provisional details; additional references listed, not all independently rechecked in this batch.",
-      "finding": "Des personnes demandent de l’aide pour dégager un véhicule. L’ouverture de l’arrière peut déclencher une confrontation avec un tigre. Ne confonds pas cette scène avec celle du motel."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Aide à dégager le véhicule enlisé. Le guide distingue cette aide de l’ouverture des portes arrière, qui peut libérer le tigre."
     },
     {
       "id": "enc-merman",
@@ -4013,20 +4039,22 @@
       "id": "enc-dumpster",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/guides/random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://openleonida.com/guides/gta-vi-random-events/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Dialogue et demande de médicament rapportés ; suite possible."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Parle à l’homme en costume près d’une benne verte ; une demande de Zombix puis un dialogue ultérieur sont rapportés."
     },
     {
       "id": "enc-fox",
       "status": "targeted-review",
       "sources": [
         "https://gta6ops.com/guides/random-encounters/",
-        "https://gta6pocket.com/en/random-events/"
+        "https://gta6pocket.com/en/random-events/",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Une aide à la fuite est rapportée ; choix de récompense ensuite."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Aide Chase si tu acceptes sa demande, puis suis le rendez-vous au garage. Un choix de récompense est rapporté."
     },
     {
       "id": "enc-neighbors",
@@ -4046,8 +4074,8 @@
         "https://gta-6wiki.com/easter-eggs/",
         "https://openleonida.com/guides/gta-vi-random-events/"
       ],
-      "scope": "Provisional details; additional references listed, not all independently rechecked in this batch.",
-      "finding": "Plusieurs guides rapportent une rencontre après environ cinq minutes seul dans l’eau. Accompagne le chien jusqu’à son îlot si tu veux découvrir la scène complète. Une cache d’environ 1 200 $ est rapportée ; ni le délai ni le déclenchement ne sont garantis."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "En nageant seul dans Gambit Bay, écoute les aboiements et le moteur. Monte à l’arrière du scooter des mers si la rencontre apparaît ; une cache d’environ 1 200 $ est rapportée."
     },
     {
       "id": "enc-jimmy",
@@ -4058,8 +4086,8 @@
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://leonidex.app/routes/random-events/"
       ],
-      "scope": "Provisional details; additional references listed, not all independently rechecked in this batch.",
-      "finding": "Un marin propose une interaction nocturne pouvant donner accès à un harpon Arras Bullhead. Suis les choix affichés. Les guides divergent sur le bar et la localisation exacte."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Un marin ivre près d’un bar de Key Lento propose un harpon pour 5 $ selon OpenLeonida. Créneau nocturne rapporté, non garanti."
     },
     {
       "id": "enc-parrot",
@@ -4078,10 +4106,11 @@
       "sources": [
         "https://gta6ops.com/guides/random-encounters/",
         "https://powerupgaming.co.uk/2026/11/23/gta-6-the-weirdest-things-you-can-discover-in-leonida/",
-        "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters"
+        "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters",
+        "https://openleonida.com/guides/gta-vi-random-events/"
       ],
-      "scope": "Provisional details; additional references listed, not all independently rechecked in this batch.",
-      "finding": "Suis la fumée vers l’épave et examine les objets récupérables. Des personnages peuvent arriver ensuite. Ne suppose pas une récompense fixe ou une fenêtre exclusive."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Repère la fumée au-dessus des marais vers Hamlet et examine les débris. Le contenu exact peut varier."
     },
     {
       "id": "enc-boar",
@@ -4106,37 +4135,42 @@
       "id": "enc-passenger",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/guides/random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://openleonida.com/guides/gta-vi-random-events/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Suis les indications si tu acceptes le trajet."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Un inconnu monte dans la voiture à Vice City. Suis les indications si tu acceptes ; une cache à destination est rapportée."
     },
     {
       "id": "enc-burned",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/guides/random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://openleonida.com/guides/gta-vi-random-events/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Aide le conducteur ; parle-lui de nouveau si possible."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Aide le conducteur près du véhicule en feu et reparle-lui avant le départ des secours. Ne présume pas un gain financier garanti."
     },
     {
       "id": "enc-couch",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/guides/random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://openleonida.com/guides/gta-vi-random-events/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Accepter peut lancer une aventure sur une île ; un accès alternatif est rapporté."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Une demande de déménagement à Vice City peut lancer une aventure sur Hyde Island. Une autre voie d’accès est rapportée."
     },
     {
       "id": "enc-tempesta",
       "status": "targeted-review",
       "sources": [
-        "https://gta6pocket.com/en/random-events/"
+        "https://gta6pocket.com/en/random-events/",
+        "https://openleonida.com/guides/gta-vi-random-events/",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Rencontre liée à Randy ; horaire observé non garanti."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Une altercation près d’une dépanneuse à Vice City peut permettre de récupérer un véhicule destiné à Randy. Horaire non garanti."
     },
     {
       "id": "enc-bridge",
@@ -4174,26 +4208,28 @@
         "https://gta6ops.com/guides/random-encounters/",
         "https://gtascoop.com/guides/gta-6-random-encounters/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Deux étapes rapportées ; issue du personnage divergente. Aucun chapitre confirmé."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Aide Sal près de Complete Tools, puis surveille un rendez-vous près du Red Raccoon Diner. Une voiture rayée est rapportée comme récompense."
     },
     {
       "id": "enc-beefslap",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/guides/random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Propose un trajet puis participe aux activités proposées au club."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Propose un trajet à l’homme près de la route du Mud Club, puis participe au défi de lancer de ballons. Un bon tout-terrain est rapporté."
     },
     {
       "id": "enc-iguana",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/guides/random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Suis les consignes du concours ; mise facultative."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Un concours est signalé dans les bois au sud-est du Gellhorn Roadhouse. Suis les indications du jeu et vérifie la mise."
     },
     {
       "id": "enc-bear-protest",
@@ -4201,8 +4237,8 @@
       "sources": [
         "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Dialogue avec le conducteur ; lis les choix avant d’intervenir."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Des manifestants entourent un véhicule de protection animale. Écoute les dialogues et lis les choix proposés."
     },
     {
       "id": "enc-cat-raid",
@@ -4210,8 +4246,8 @@
       "sources": [
         "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Intervention près d’un garage rural ; attends le départ des policiers."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Observe la scène près d’un garage rural de Lummox County, puis parle au propriétaire après le départ des agents."
     },
     {
       "id": "enc-paleo",
@@ -4238,10 +4274,11 @@
       "status": "targeted-review",
       "sources": [
         "https://gta6ops.com/guides/random-encounters/",
-        "https://gtascoop.com/guides/gta-6-random-encounters/"
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://openleonida.com/guides/gta-vi-random-events/"
       ],
-      "scope": "2026-11-29: GTA Scoop updated Nov 29, section Sahara driver, explicitly reports chapter 3 and attributes observation to Game Rant; GTA6Ops updated Nov 28 confirms separate three-delivery event. Independence and exact unlock unconfirmed.",
-      "finding": "Propose ton aide et suis les trois livraisons. Quitte les propriétés après la remise."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Aide le livreur et photographie les trois dépôts indiqués. Cette rencontre est distincte de l’accident impliquant un véhicule Sahara."
     },
     {
       "id": "enc-rusty-drunk",
@@ -4376,8 +4413,8 @@
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "2026-11-29: GTA6Ops explicitly reports trigger.",
-      "finding": "Si Jackson t’aborde, écoute sa proposition de trajet. Le seuil exact et le chapitre restent à confirmer."
+      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
+      "finding": "Surveille le contact au Griffin Shooting Range après trois médailles d’or dans une même épreuve. Le seuil reste à vérifier en jeu."
     },
     {
       "id": "enc-kitty-tail",
