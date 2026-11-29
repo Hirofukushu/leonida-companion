@@ -34,7 +34,7 @@ test.describe('offline cache',()=>{
  await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller),{timeout:20000}).toBe(true);
  const chromium=browserName==='chromium';
  if(chromium) await context.setOffline(true);else expect((await request.post('/__test/outage/on')).status()).toBe(204);
- try{if(!chromium) expect((await request.get('/?origin-probe=1')).status()).toBe(503);await page.reload();await expect(page.locator('#main')).not.toBeEmpty();await settings(page).click();await expect(page.locator('#text-size')).toHaveValue('large');await expect(page.locator('#app-version')).toHaveText('v0.5.6');}finally{if(chromium) await context.setOffline(false);else expect((await request.post('/__test/outage/off')).status()).toBe(204);}
+ try{if(!chromium) expect((await request.get('/?origin-probe=1')).status()).toBe(503);await page.reload();await expect(page.locator('#main')).not.toBeEmpty();await settings(page).click();await expect(page.locator('#text-size')).toHaveValue('large');await expect(page.locator('#app-version')).toHaveText('v0.5.7');}finally{if(chromium) await context.setOffline(false);else expect((await request.post('/__test/outage/off')).status()).toBe(204);}
  });
 });
 
@@ -63,4 +63,33 @@ test('objective completion and undo survive reload',async({page})=>{
  await expect.poll(()=>page.evaluate(({key,id})=>JSON.parse(localStorage.getItem(key)).checked[id],{key,id})).toBe(false);
  await page.reload();await openMission();
  await expect(task).not.toBeChecked();
+});
+
+test('declared stage resumes and advances only after explicit confirmation',async({page})=>{
+ await page.goto('./');
+ page.on('dialog',d=>d.accept());
+ await page.locator('.sidebar > nav > button[data-view="chapitres"]').click();
+ await page.locator('#main details.route-protected summary').click();
+ const mission=page.locator('#main .mission-picker button[data-mission]').first();
+ const id=await mission.getAttribute('data-mission');
+ await mission.click();
+ await page.locator('[data-current-mission]').click();
+ const current=()=>page.evaluate(k=>JSON.parse(localStorage.getItem(k)).currentMission['1'],key);
+ await expect.poll(current).toBe(id);
+ await page.reload();
+ await page.locator('#main [data-dashboard-resume]').first().click();
+ await expect(page.locator('#main .mission-detail')).toBeVisible();
+ const task=page.locator('#main input[data-task='+JSON.stringify(id)+']').first();
+ await expect(task).not.toBeChecked();
+ await expect(page.locator('[data-progress-next]')).toHaveCount(0);
+ await task.check();
+ await expect.poll(current).toBe(id);
+ await expect(page.locator('[data-progress-next]')).toBeVisible();
+ await page.locator('[data-progress-next]').click();
+ await expect.poll(current).not.toBe(id);
+ const next=await current();
+ expect(next).toBeTruthy();
+ await page.reload();
+ await page.locator('#main [data-dashboard-resume]').first().click();
+ await expect(page.locator('#main input[data-task='+JSON.stringify(next)+']').first()).toBeVisible();
 });
