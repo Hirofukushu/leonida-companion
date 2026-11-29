@@ -562,10 +562,14 @@ window.LEONIDA_DATA = [
             "title": "Suivre le profil Professionnel",
             "detail": "Pour favoriser le profil Professionnel, privilégie la discrétion lorsque le jeu le permet, les sorties propres et l'effacement des preuves. Les choix narratifs spécifiques ne sont pas détaillés ici.",
             "kind": "story",
-            "confidence": "sourced",
+            "confidence": "crosschecked",
             "sources": [
-              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
-            ]
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap",
+              "https://www.gamesradar.com/games/grand-theft-auto/gta-6-criminal-profiles/",
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-criminal-profile-honor-system-explained/",
+              "https://allthings.how/gta-6-criminal-profile-explained/"
+            ],
+            "solution": "Consulte séparément le profil de Jason et de Lucia. Privilégie la discrétion et les options non létales proposées par le jeu. Les quatre premiers paliers sont réversibles ; le dernier est permanent."
           },
           {
             "id": "ch1-save",
@@ -2286,10 +2290,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Décliner la proposition est compatible avec ton objectif de couple.",
             "hint": "Décliner la proposition est compatible avec ton objectif de couple.",
-            "solution": "Les guides recommandent de refuser l'interaction facultative pour éviter de contrarier Lucia. Aucune conséquence finale garantie.",
+            "solution": "Pour préserver la relation, refuse l’interaction facultative. VGC indique que la progression et les récompenses restent identiques. Aucun effet chiffré sur le profil criminel n’est établi.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-word-participate-or-not/",
-              "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce"
+              "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
+              "https://www.videogameschronicle.com/guide/should-you-participate-in-the-safe-word-mission-in-gta-6/"
             ]
           },
           {
@@ -2353,10 +2358,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Choisis de travailler ensemble si le jeu le propose.",
             "hint": "Choisis de travailler ensemble si le jeu le propose.",
-            "solution": "Les guides indiquent que les deux personnages ensemble accélèrent cette préparation et améliorent la relation. Utilise toutes les ressources disponibles.",
+            "solution": "Demander de l’aide améliore la relation sans bloquer la mission. Les ressources disponibles dépendent des préparatifs précédents, pas de ce choix.",
             "sources": [
               "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
-              "https://gta6fg.com/guides/choices/"
+              "https://gta6fg.com/guides/choices/",
+              "https://www.videogameschronicle.com//guide/gta-6-hidden-charges-ask-for-help-or-go-solo/"
             ]
           },
           {
@@ -3795,12 +3801,14 @@ window.LEONIDA_DATA = [
             "title": "Mystère nocturne de Kelly County",
             "detail": "Explore les routes secondaires de Kelly County la nuit.",
             "hint": "Explore les routes secondaires de Kelly County la nuit.",
-            "solution": "Plusieurs guides décrivent une chaîne de découverte commençant sur une route de Kelly County et se poursuivant dans un bunker. L'heure et les conditions exactes sont à vérifier dans le guide dédié avant le déplacement.",
+            "solution": "Une voiture abandonnée de nuit dans Kelly County lance la découverte. Les étapes suivantes nécessitent du repos puis une visite du bunker au sud de Hamlet. Le guide PC Gamer décrit les énigmes ; la récompense permanente concerne les trois statistiques.",
             "kind": "unique",
-            "confidence": "sourced",
+            "confidence": "crosschecked",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-creatures-mysterieuses-liste-ou-les-trouver/",
-              "https://gameta.gg/gta6/guides/easter-eggs/"
+              "https://gameta.gg/gta6/guides/easter-eggs/",
+              "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+              "https://gtaguide.fr/articles/gta-6-ameliorations-permanentes-sante-focus-endurance-quetes/"
             ]
           },
           {
@@ -4081,12 +4089,15 @@ window.LEONIDA_DATA = [
             "title": "Golf, billard et mini-golf",
             "detail": "Choisis une activité de détente.",
             "hint": "Choisis une activité de détente.",
-            "solution": "Le golf et le billard peuvent également contribuer à l'entraînement du Focus selon GTABase. Le mini-golf est répertorié dans le guide des activités.",
+            "solution": "Le menu Aide recense trois mini-golfs et deux parcours de golf. Le billard est notamment proposé au Rusty Anchor. Les putts et le billard entraînent le Focus.",
             "kind": "general",
-            "confidence": "sourced",
+            "confidence": "crosschecked",
             "sources": [
               "https://www.gtabase.com/fr/gta-6/missions-secondaires/",
-              "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6"
+              "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+              "https://allthings.how/gta-6-activities-list/",
+              "https://allthings.how/gta-6-how-to-level-up-focus/",
+              "https://gtaguide.fr/articles/gta-6-ameliorations-permanentes-sante-focus-endurance-quetes/"
             ]
           },
           {
@@ -4094,12 +4105,14 @@ window.LEONIDA_DATA = [
             "title": "Entretenir les capacités des personnages",
             "detail": "Vérifie les statistiques et les possibilités d'entraînement.",
             "hint": "Vérifie les statistiques et les possibilités d'entraînement.",
-            "solution": "GTABase détaille les activités associées à la santé, l'endurance et au Focus. Les effets et installations disponibles varient selon le personnage et le lieu.",
+            "solution": "Le Focus progresse avec le billard, la pêche, les putts et les stands de tir ; le téléphone mentionne aussi le basketball et la méditation. Distingue les gains permanents des bonus temporaires.",
             "kind": "general",
-            "confidence": "sourced",
+            "confidence": "crosschecked",
             "sources": [
               "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
-              "https://www.gtabase.com/fr/gta-6/missions-secondaires/"
+              "https://www.gtabase.com/fr/gta-6/missions-secondaires/",
+              "https://allthings.how/gta-6-how-to-level-up-focus/",
+              "https://gtaguide.fr/articles/gta-6-ameliorations-permanentes-sante-focus-endurance-quetes/"
             ]
           },
           {
@@ -4277,6 +4290,55 @@ window.LEONIDA_DATA = [
               "https://www.gta6walk.com/collectibles/"
             ],
             "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+          }
+        ]
+      },
+      {
+        "title": "Activités libres complémentaires",
+        "items": [
+          {
+            "id": "post-activity-basejump",
+            "title": "Sauts en parachute",
+            "detail": "Le menu Aide recense les sauts depuis les points élevés.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://allthings.how/gta-6-activities-list/"
+            ],
+            "solution": "Consulte Pause > Aide > Exploration > Activités pour les règles et les lieux disponibles."
+          },
+          {
+            "id": "post-activity-flight",
+            "title": "Figures aériennes",
+            "detail": "Le menu Aide distingue les passages sous les ponts et les figures aériennes à Vice City.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://allthings.how/gta-6-activities-list/"
+            ],
+            "solution": "Consulte Pause > Aide > Exploration > Activités pour les règles et les lieux disponibles."
+          },
+          {
+            "id": "post-activity-nightlife",
+            "title": "Sorties nocturnes",
+            "detail": "Explore les bars et clubs accessibles selon les marqueurs du jeu.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://allthings.how/gta-6-activities-list/"
+            ],
+            "solution": "Consulte Pause > Aide > Exploration > Activités pour les règles et les lieux disponibles."
+          },
+          {
+            "id": "post-activity-race-rating",
+            "title": "Catégories de courses",
+            "detail": "Les indices route et tout-terrain conditionnent l’accès à certaines courses. Consulte les ateliers de modification.",
+            "kind": "general",
+            "confidence": "sourced",
+            "sources": [
+              "https://allthings.how/gta-6-activities-list/"
+            ],
+            "solution": "Consulte Pause > Aide > Exploration > Activités pour les règles et les lieux disponibles."
           }
         ]
       }
