@@ -1107,6 +1107,90 @@ window.LEONIDA_DATA = [
             ]
           }
         ]
+      },
+      {
+        "title": "Rencontres spontanées — exploration libre",
+        "items": [
+          {
+            "id": "enc-alan",
+            "title": "Un automobiliste en difficulté",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
+            "hint": "Écoute les appels près de la boutique Billie’s.",
+            "solution": "Accepte de conduire Alan à La Medusa, puis suis les indices vers Dolphin Dr. Termine la conversation avec Alan.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/?feature=random-event",
+              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-alans-request-comment-trouver-janet-la-femme-dalan/",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
+            ]
+          },
+          {
+            "id": "enc-whale",
+            "title": "Une demande de photo",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
+            "hint": "Observe le toit de la boutique Wonder Whale.",
+            "solution": "Si les trois personnes t’interpellent, prends leur photo.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/?feature=random-event",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
+            ]
+          },
+          {
+            "id": "enc-scooter",
+            "title": "Une altercation sur le quai",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
+            "hint": "Observe les passants près des commerces.",
+            "solution": "Si une personne se fait dérober son portefeuille, aide-la si possible. Le lieu précis varie selon les guides.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/?feature=random-event",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
+            ]
+          },
+          {
+            "id": "enc-tiger",
+            "title": "Un véhicule immobilisé",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
+            "hint": "Observe les appels à l’aide sur les routes secondaires.",
+            "solution": "Tu peux aider à dégager le véhicule. Évite d’ouvrir les portes arrière si tu souhaites éviter une confrontation.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/?feature=random-event",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
+            ]
+          },
+          {
+            "id": "enc-merman",
+            "title": "Un créateur de contenu sur la plage",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
+            "hint": "Explore les plages et îlots proches.",
+            "solution": "Interagis avec le personnage si tu le rencontres. L’emplacement précis et la récompense divergent.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/?feature=random-event",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
+            ]
+          },
+          {
+            "id": "enc-dog",
+            "title": "Une rencontre en pleine mer",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Gambit Bay — rencontre facultative, déclenchement non garanti.",
+            "hint": "Explore les eaux ouvertes.",
+            "solution": "Plusieurs guides rapportent une rencontre après quelques minutes de nage loin des bateaux. Durée et disponibilité non garanties.",
+            "sources": [
+              "https://gta-top.com/en/gta-6/random-events",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -2956,6 +3040,62 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
               "https://alcasthq.com/gta-6-strangers-and-freaks/"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Rencontres spontanées — exploration libre",
+        "items": [
+          {
+            "id": "enc-hunters",
+            "title": "Des chasseurs en difficulté",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Hamlet / Grassrivers — rencontre facultative, déclenchement non garanti.",
+            "hint": "Écoute les appels sur les routes rurales.",
+            "solution": "Aide à transporter le blessé jusqu’à l’hôpital. Les guides divergent sur le point de départ exact.",
+            "sources": [
+              "https://gta-top.com/en/gta-6/random-events",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
+            ]
+          },
+          {
+            "id": "enc-dumpster",
+            "title": "Une voix inhabituelle",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vice City — rencontre facultative, déclenchement non garanti.",
+            "hint": "Écoute près des conteneurs.",
+            "solution": "Si le personnage demande des médicaments, tu peux lui en donner et poursuivre le dialogue. Une suite est possible.",
+            "sources": [
+              "https://gta-top.com/en/gta-6/random-events",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
+            ]
+          },
+          {
+            "id": "enc-fox",
+            "title": "Une intervention policière inhabituelle",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Vice City — rencontre facultative, déclenchement non garanti.",
+            "hint": "Observe les événements nocturnes.",
+            "solution": "Si la rencontre apparaît, tu peux choisir d’intervenir ou non. Les conditions exactes et la récompense restent incertaines.",
+            "sources": [
+              "https://gta-top.com/en/gta-6/random-events",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
+            ]
+          },
+          {
+            "id": "enc-neighbors",
+            "title": "Les voisins de l’appartement",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Vice City — rencontre facultative, déclenchement non garanti.",
+            "hint": "Salue les voisins à différentes étapes de l’histoire.",
+            "solution": "Marv et Jaylah commentent les événements récents. Dialogue récurrent, pas une mission à terminer.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
             ]
           }
         ]
