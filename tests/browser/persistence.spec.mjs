@@ -27,13 +27,12 @@ test('valid import and restoration preserve the previous snapshot',async({page})
 });
 test.describe('offline cache',()=>{
  test.use({serviceWorkers:'allow'});
- test('installed app reloads offline with saved appearance',async({page,context,browserName})=>{
- test.skip(browserName!=='chromium','Dedicated service-worker offline test on Chromium');
+ test('installed app reloads offline with saved appearance',async({page,context})=>{
  await page.goto('./');await settings(page).click();
  await page.locator('#text-size').selectOption('large');
- await page.evaluate(async()=>{await navigator.serviceWorker.ready;});
- await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller)).toBe(true);
+ await expect.poll(()=>page.evaluate(async()=>!!(await navigator.serviceWorker.getRegistration())?.active),{timeout:20000}).toBe(true);
+ await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller),{timeout:20000}).toBe(true);
  await context.setOffline(true);
- try{await page.reload();await expect(page.locator('#main')).not.toBeEmpty();await settings(page).click();await expect(page.locator('#text-size')).toHaveValue('large');await expect(page.locator('#app-version')).toHaveText('v0.5.3');}finally{await context.setOffline(false);}
+ try{await page.reload();await expect(page.locator('#main')).not.toBeEmpty();await settings(page).click();await expect(page.locator('#text-size')).toHaveValue('large');await expect(page.locator('#app-version')).toHaveText('v0.5.4');}finally{await context.setOffline(false);}
  });
 });
