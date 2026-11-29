@@ -3576,7 +3576,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Bouches d'égout",
-            "solution": "Une conversation peut se poursuivre à un autre endroit.",
+            "solution": "Deux inventaires communautaires signalent une conversation près d’une bouche d’égout, puis une seconde rencontre. Aucun emplacement exact ni récompense établis.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
@@ -3637,7 +3637,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "La Perle, près des passants.",
-            "solution": "Un passant peut proposer un tour avec une cigarette, notamment à Key Lento. La piste de planque à Vice City pourrait être une rencontre distincte ; ne pas les confondre.",
+            "solution": "Distingue le passant de La Perle, qui indique une planque, de celui qui évoque un studio après les activités de Tyrone. Les déclencheurs restent incertains.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
@@ -5612,7 +5612,7 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Mount Kalaga / Ambrosia / Port Gellhorn",
             "detail": "Mount Kalaga / Ambrosia / Port Gellhorn — chapitre de disponibilité non établi ; repère conservateur.",
             "hint": "Observe les routes boisées ; les cartes divergent sur la région.",
-            "solution": "Écoute le personnage et accepte la course si elle est proposée.",
+            "solution": "Une course à pied sur Mount Kalaga est rapportée par un guide communautaire. Aucun gain ni horaire obligatoire établi.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://www.gtabase.com/gta-6/map/?feature=random-event"
@@ -5627,7 +5627,7 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Ambrosia / Mount Kalaga",
             "detail": "Ambrosia / Mount Kalaga — chapitre de disponibilité non établi ; repère conservateur.",
             "hint": "Écoute les appels à l'aide près des mines et collines.",
-            "solution": "Aide le touriste si la scène apparaît ; plusieurs emplacements sont rapportés.",
+            "solution": "Une rencontre avec un touriste près de la mine MacAlister est rapportée ; d’autres observations existent sur des routes rurales. Récompense et emplacement non garantis.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://www.gtabase.com/gta-6/map/?feature=random-event"
@@ -5645,7 +5645,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Ambrosia — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Zone rurale",
-            "solution": "Un occupant propose des défis facultatifs.",
+            "solution": "Piste communautaire non confirmée : une visite du bunker pourrait être suivie d’une invitation différée. Un effet négatif sur le couple est rapporté si tu entres seul ; ne le considère pas comme établi.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
@@ -5660,7 +5660,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Ambrosia — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Zone rurale",
-            "solution": "Une personne retenue demande de l'aide.",
+            "solution": "Signalement communautaire non confirmé : une personne appelle à l’aide dans une grange. Une récompense est évoquée, sans localisation exacte.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
@@ -5675,7 +5675,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Lummox County — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Sassafras Road et routes du nord, de nuit.",
-            "solution": "Une apparition nocturne est rapportée sur cette route. Les heures et conditions exactes ne sont pas garanties.",
+            "solution": "Une apparition sur Sassafrass Road est décrite par GTA Scoop, qui cite Game Rant. Le guide indique une conduite lente en solo entre 1 h et 4 h ; aucun gain matériel.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
@@ -5692,7 +5692,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Mount Kalaga — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Plusieurs régions possibles",
-            "solution": "Le système antivol peut prendre le contrôle du véhicule.",
+            "solution": "Un véhicule électrique peut se verrouiller et se diriger vers la police. Signalé dès le chapitre 3 avec Lucia après obtention du cloneur de clés ; pas limité à Mount Kalaga.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
