@@ -1262,10 +1262,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Privilégie deux réponses d'apaisement.",
             "hint": "Privilégie deux réponses d'apaisement.",
-            "solution": "Choisis Defuse deux fois (libellé français exact non vérifié). Plusieurs guides signalent un gain de réputation Professionnel et l'absence de confrontation. Aucun effet précis sur la fin n'est démontré.",
+            "solution": "Choisis deux fois l’option d’apaisement : elle évite le conflit et favorise le profil Professionnel.",
             "sources": [
               "https://gtavifrance.com/en/mission/2-girl-s-trip.html",
-              "https://gtafieldguide.com/missions/chapter-2/girls-trip/"
+              "https://gtafieldguide.com/missions/chapter-2/girls-trip/",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ]
           },
           {
@@ -2048,10 +2049,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Privilégie une résolution calme.",
             "hint": "Privilégie une résolution calme.",
-            "solution": "Selon Vice Soluce, résoudre l'échange pacifiquement donne un bonus Professionnel. Le choix Pure est recommandé par un guide de choix ; incidence sur la fin non établie.",
+            "solution": "Privilégie une transaction sans violence. Le produit pur évite le conflit ; une concession sur le prix peut aussi permettre une issue pacifique. Les montants exacts divergent selon les guides.",
             "sources": [
               "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
-              "https://gta6fg.com/guides/choices/"
+              "https://gta6fg.com/guides/choices/",
+              "https://leonidata.com/blog/story-missions/gta-6-dealers-choice-walkthrough/",
+              "https://gtaculture.com/missions/gta-6-dealers-choice-mission"
             ]
           },
           {
@@ -2338,11 +2341,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Décliner la proposition est compatible avec ton objectif de couple.",
             "hint": "Décliner la proposition est compatible avec ton objectif de couple.",
-            "solution": "Pour préserver la relation, refuse l’interaction facultative. VGC indique que la progression et les récompenses restent identiques. Aucun effet chiffré sur le profil criminel n’est établi.",
+            "solution": "Refuse de prolonger la séance lorsque le choix apparaît pour préserver la relation. Aucun bonus Professionnel spécifique n’est établi.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-word-participate-or-not/",
               "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
-              "https://www.videogameschronicle.com/guide/should-you-participate-in-the-safe-word-mission-in-gta-6/"
+              "https://www.videogameschronicle.com/guide/should-you-participate-in-the-safe-word-mission-in-gta-6/",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ]
           },
           {
@@ -2368,13 +2372,14 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte le sol dans la pièce des photos avant de partir.",
             "hint": "Inspecte le sol dans la pièce des photos avant de partir.",
-            "solution": "Reviens dans la salle photo après le premier affrontement et récupère la variante au sol avant de poursuivre. Les guides divergent sur l’orthographe de son nom.",
+            "solution": "Les deux options permettent de terminer la mission ; aucun effet durable sur le profil n’est établi par le guide.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-soluce-mission-the-missing-link/",
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://gta6ops.com/collectibles/missable-collectibles/",
               "https://www.vicecitytracker.com/unique-weapons",
-              "https://gta6wiki.eu/guides/gta-6-unique-weapon-locations/"
+              "https://gta6wiki.eu/guides/gta-6-unique-weapon-locations/",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ],
             "availability": "missable"
           },
@@ -2410,11 +2415,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Choisis de travailler ensemble si le jeu le propose.",
             "hint": "Choisis de travailler ensemble si le jeu le propose.",
-            "solution": "Demander de l’aide améliore la relation sans bloquer la mission. Les ressources disponibles dépendent des préparatifs précédents, pas de ce choix.",
+            "solution": "Choisis de travailler à deux : cela accélère la préparation et améliore la relation.",
             "sources": [
               "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
               "https://gta6fg.com/guides/choices/",
-              "https://www.videogameschronicle.com//guide/gta-6-hidden-charges-ask-for-help-or-go-solo/"
+              "https://www.videogameschronicle.com//guide/gta-6-hidden-charges-ask-for-help-or-go-solo/",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ]
           },
           {
@@ -2424,11 +2430,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte la table de la première pièce avant de partir.",
             "hint": "Inspecte la table de la première pièce avant de partir.",
-            "solution": "Le sac rouge posé sur la table est signalé comme une récompense de 3 500 $. Les guides recommandent de le récupérer avant de quitter l'appartement.",
+            "solution": "Récupère le sac facultatif indiqué : un bonus Professionnel et une récompense de 3 500 $ sont rapportés par le guide. À confirmer en jeu.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://game-checklists.com/gta6/guides/missables/",
-              "https://gtavihub.pl/en/guides/chapter-3-choices/"
+              "https://gtavihub.pl/en/guides/chapter-3-choices/",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ]
           },
           {
@@ -3066,11 +3073,12 @@ window.LEONIDA_DATA = [
             "title": "Choix facultatif — récompense",
             "detail": "Privilégie une résolution calme si tu souhaites découvrir la suite.",
             "hint": "Privilégie une résolution calme si tu souhaites découvrir la suite.",
-            "solution": "Épargner Felipe ouvre Collect Felipe’s Gift ; l'autre choix donne une récompense en argent signalée à 20 000 $. Aucun impact sur la meilleure fin n'est établi.",
+            "solution": "Épargner ouvre une interaction ultérieure et une récompense unique ; privilégie cette option pour découvrir davantage de contenu. Aucun bonus de profil précis n’est établi ici.",
             "kind": "story",
             "sources": [
               "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
-              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/"
+              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
+              "https://gta6walk.com/guides/choices-and-consequences/"
             ],
             "confidence": "sourced"
           },
@@ -3534,10 +3542,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Accepte d'aider si tu souhaites vivre la séquence complète.",
             "hint": "Accepte d'aider si tu souhaites vivre la séquence complète.",
-            "solution": "Accepte d'aider Mattia et conduis-le à l'hôpital dans le délai affiché. Les guides signalent un bonus de profil supérieur au niveau Professionnel en cas d'arrivée à temps. Refuser écourte la mission. Aucun délai chiffré vérifié.",
+            "solution": "Accepte d’aider pour vivre la version longue de la mission et sa scène supplémentaire. Un effet Professionnel est rapporté mais reste incertain.",
             "sources": [
               "https://atlasgta6.com/fr-FR/missions/vc-baby",
-              "https://www.gta6.fr/guide/soluce-vc-baby.html"
+              "https://www.gta6.fr/guide/soluce-vc-baby.html",
+              "https://whofinished.com/en/guides/gta-6-choices",
+              "https://gta6walk.com/guides/choices-and-consequences/"
             ],
             "availability": "missable"
           },

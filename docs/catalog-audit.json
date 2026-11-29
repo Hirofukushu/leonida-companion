@@ -613,7 +613,11 @@
     },
     {
       "id": "c2-defuse",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://whofinished.com/en/guides/gta-6-choices"
+      ],
+      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
     },
     {
       "id": "c2-gun",
@@ -1045,7 +1049,12 @@
     },
     {
       "id": "c3-dealer-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://leonidata.com/blog/story-missions/gta-6-dealers-choice-walkthrough/",
+        "https://gtaculture.com/missions/gta-6-dealers-choice-mission"
+      ],
+      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
     },
     {
       "id": "c3-halifax-choice",
@@ -1153,7 +1162,11 @@
     },
     {
       "id": "c3-safe-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://whofinished.com/en/guides/gta-6-choices"
+      ],
+      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
     },
     {
       "id": "c3-gil",
@@ -1168,11 +1181,9 @@
       "id": "c3-monty",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/collectibles/missable-collectibles/",
-        "https://www.vicecitytracker.com/unique-weapons",
-        "https://gta6wiki.eu/guides/gta-6-unique-weapon-locations/"
+        "https://whofinished.com/en/guides/gta-6-choices"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
     },
     {
       "id": "c3-billy",
@@ -1192,11 +1203,19 @@
     },
     {
       "id": "c3-charges-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://whofinished.com/en/guides/gta-6-choices"
+      ],
+      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
     },
     {
       "id": "c3-redbag",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://whofinished.com/en/guides/gta-6-choices"
+      ],
+      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
     },
     {
       "id": "ch3-save",
@@ -1592,7 +1611,11 @@
     },
     {
       "id": "c4-felipe-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6walk.com/guides/choices-and-consequences/"
+      ],
+      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
     },
     {
       "id": "c4-felipe-gift",
@@ -1818,7 +1841,12 @@
     },
     {
       "id": "c5-baby-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://whofinished.com/en/guides/gta-6-choices",
+        "https://gta6walk.com/guides/choices-and-consequences/"
+      ],
+      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
     },
     {
       "id": "c5-unfinished",
