@@ -1101,7 +1101,8 @@ window.LEONIDA_DATA = [
               "https://www.theleonida.com/guides/gta-6-alans-wife-janet",
               "https://www.gta6-help.com/en/gta-6/random-events/alans-request-find-janet/"
             ],
-            "encounterType": "interactive"
+            "encounterType": "interactive",
+            "encounterRegion": "Leonida Keys"
           },
           {
             "id": "enc-whale",
@@ -1115,7 +1116,8 @@ window.LEONIDA_DATA = [
               "https://www.gtabase.com/fr/gta-6/carte/?feature=random-event",
               "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
-            "encounterType": "interactive"
+            "encounterType": "interactive",
+            "encounterRegion": "Leonida Keys"
           },
           {
             "id": "enc-scooter",
@@ -1129,7 +1131,8 @@ window.LEONIDA_DATA = [
               "https://www.gtabase.com/gta-6/map/?feature=random-event",
               "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
-            "encounterType": "interactive"
+            "encounterType": "interactive",
+            "encounterRegion": "Leonida Keys"
           },
           {
             "id": "enc-tiger",
@@ -1143,7 +1146,8 @@ window.LEONIDA_DATA = [
               "https://www.gtabase.com/gta-6/map/?feature=random-event",
               "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
-            "encounterType": "interactive"
+            "encounterType": "interactive",
+            "encounterRegion": "Leonida Keys"
           },
           {
             "id": "enc-merman",
@@ -1157,7 +1161,8 @@ window.LEONIDA_DATA = [
               "https://www.gtabase.com/fr/gta-6/carte/?feature=random-event",
               "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
-            "encounterType": "interactive"
+            "encounterType": "interactive",
+            "encounterRegion": "Leonida Keys"
           },
           {
             "id": "enc-dog",
@@ -1170,7 +1175,68 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
-            "encounterType": "interactive"
+            "encounterType": "interactive",
+            "encounterRegion": "Leonida Keys"
+          },
+          {
+            "id": "enc-jimmy",
+            "title": "Un marin nocturne",
+            "kind": "general",
+            "confidence": "sourced",
+            "encounterType": "interactive",
+            "encounterRegion": "Leonida Keys",
+            "detail": "Leonida Keys — repère facultatif, disponibilité non garantie.",
+            "hint": "Key Lento, près d’un bar au sud-ouest de la maison. Entre 2 et 4 h selon les guides.",
+            "solution": "Refuse sa première demande, puis accepte les 5 $. Suis-le pour récupérer son équipement.",
+            "sources": [
+              "https://openleonida.com/guides/gta-vi-random-events/",
+              "https://gta6pocket.com/en/random-events/"
+            ]
+          },
+          {
+            "id": "enc-parrot",
+            "title": "Des voix derrière un commerce",
+            "kind": "general",
+            "confidence": "sourced",
+            "encounterType": "interactive",
+            "encounterRegion": "Leonida Keys",
+            "detail": "Leonida Keys — repère facultatif, disponibilité non garantie.",
+            "hint": "Écoute près de Three Sheets Liquor.",
+            "solution": "Un perroquet indique une cache. Explore les environs du générateur. Ce lieu fixe n’est pas nécessairement un événement aléatoire.",
+            "sources": [
+              "https://theleonida.com/activities/random-events",
+              "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters"
+            ]
+          },
+          {
+            "id": "enc-plane",
+            "title": "De la fumée dans les marais",
+            "kind": "general",
+            "confidence": "sourced",
+            "encounterType": "interactive",
+            "encounterRegion": "Grassrivers",
+            "detail": "Grassrivers — repère facultatif, disponibilité non garantie.",
+            "hint": "Routes vers Hamlet ; observé au chapitre 1 sur PS5.",
+            "solution": "Approche du site du crash et reste attentif aux personnes qui arrivent ensuite.",
+            "sources": [
+              "https://theleonida.com/activities/random-events",
+              "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters",
+              "https://openleonida.com/guides/gta-vi-random-events/"
+            ]
+          },
+          {
+            "id": "enc-boar",
+            "title": "Une agitation près des arbres",
+            "kind": "general",
+            "confidence": "check",
+            "encounterType": "ambient",
+            "encounterRegion": "Leonida Keys",
+            "detail": "Leonida Keys — repère facultatif, disponibilité non garantie.",
+            "hint": "Observe les abords forestiers.",
+            "solution": "Une scène avec un sanglier est répertoriée sur la carte ; interaction et répétition non établies.",
+            "sources": [
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ]
           }
         ]
       },
@@ -3058,7 +3124,8 @@ window.LEONIDA_DATA = [
               "https://gta-top.com/en/gta-6/random-events",
               "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
-            "encounterType": "interactive"
+            "encounterType": "interactive",
+            "encounterRegion": "Grassrivers"
           },
           {
             "id": "enc-dumpster",
@@ -3072,7 +3139,8 @@ window.LEONIDA_DATA = [
               "https://gta-top.com/en/gta-6/random-events",
               "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
-            "encounterType": "interactive"
+            "encounterType": "interactive",
+            "encounterRegion": "Vice City"
           },
           {
             "id": "enc-fox",
@@ -3086,7 +3154,8 @@ window.LEONIDA_DATA = [
               "https://gta-top.com/en/gta-6/random-events",
               "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
-            "encounterType": "interactive"
+            "encounterType": "interactive",
+            "encounterRegion": "Vice City"
           },
           {
             "id": "enc-neighbors",
@@ -3099,7 +3168,130 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
-            "encounterType": "ambient"
+            "encounterType": "ambient",
+            "encounterRegion": "Vice City"
+          },
+          {
+            "id": "enc-gene",
+            "title": "Un passager inattendu",
+            "kind": "general",
+            "confidence": "sourced",
+            "encounterType": "interactive",
+            "encounterRegion": "Vice City",
+            "detail": "Vice City — repère facultatif, disponibilité non garantie.",
+            "hint": "Ocean Beach, en soirée ; chapitres 3 et 4 rapportés.",
+            "solution": "Écoute sa demande et décide si tu veux l’aider. Une montre particulière est signalée.",
+            "sources": [
+              "https://openleonida.com/guides/gta-vi-random-events/",
+              "https://www.gta6-help.com/en/gta-6/random-events/random-events-overview/"
+            ]
+          },
+          {
+            "id": "enc-passenger",
+            "title": "Un passager sans invitation",
+            "kind": "general",
+            "confidence": "sourced",
+            "encounterType": "interactive",
+            "encounterRegion": "Vice City",
+            "detail": "Vice City — repère facultatif, disponibilité non garantie.",
+            "hint": "Circule avec Jason près de Vice Beach.",
+            "solution": "Un inconnu peut demander un trajet. Suis les indications en jeu si tu acceptes.",
+            "sources": [
+              "https://openleonida.com/guides/gta-vi-random-events/",
+              "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters",
+              "https://www.gta6-help.com/en/gta-6/random-events/random-events-overview/"
+            ]
+          },
+          {
+            "id": "enc-burned",
+            "title": "Un accident de circulation",
+            "kind": "general",
+            "confidence": "sourced",
+            "encounterType": "interactive",
+            "encounterRegion": "Vice City",
+            "detail": "Vice City — repère facultatif, disponibilité non garantie.",
+            "hint": "Surveille les véhicules accidentés.",
+            "solution": "Porte secours au conducteur et écoute sa proposition. Pour une approche professionnelle, évite le chantage ; effet sur le profil non établi.",
+            "sources": [
+              "https://theleonida.com/activities/random-events",
+              "https://openleonida.com/guides/gta-vi-random-events/",
+              "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters"
+            ]
+          },
+          {
+            "id": "enc-couch",
+            "title": "Une demande de déménagement",
+            "kind": "general",
+            "confidence": "sourced",
+            "encounterType": "interactive",
+            "encounterRegion": "Vice City",
+            "detail": "Vice City — repère facultatif, disponibilité non garantie.",
+            "hint": "Une personne demande de l’aide avec un meuble.",
+            "solution": "Accepter peut lancer une aventure sur une île. Prévois du temps avant d’accepter.",
+            "sources": [
+              "https://openleonida.com/guides/gta-vi-random-events/",
+              "https://exploregta6.com/locations/random-event"
+            ]
+          },
+          {
+            "id": "enc-tempesta",
+            "title": "Un désaccord avec un dépanneur",
+            "kind": "general",
+            "confidence": "sourced",
+            "encounterType": "interactive",
+            "encounterRegion": "Vice City",
+            "detail": "Vice City — repère facultatif, disponibilité non garantie.",
+            "hint": "NE 3rd Street ; début d’après-midi rapporté.",
+            "solution": "Une opportunité de véhicule liée à Randy est signalée. Ne la confonds pas avec son cadeau final.",
+            "sources": [
+              "https://openleonida.com/guides/gta-vi-random-events/",
+              "https://gta6pocket.com/en/random-events/",
+              "https://www.gta6-help.com/en/gta-6/random-events/random-events-overview/"
+            ]
+          },
+          {
+            "id": "enc-bridge",
+            "title": "Une rencontre sur un pont",
+            "kind": "general",
+            "confidence": "sourced",
+            "encounterType": "interactive",
+            "encounterRegion": "Vice City",
+            "detail": "Vice City — repère facultatif, disponibilité non garantie.",
+            "hint": "Observe les personnes qui filment sur les ponts.",
+            "solution": "Un influenceur sollicite une interaction ; issue exacte non confirmée.",
+            "sources": [
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+              "https://togame.io/b/gta-6-random-encounters-map/"
+            ]
+          },
+          {
+            "id": "enc-motel",
+            "title": "Des bruits près d’un motel",
+            "kind": "general",
+            "confidence": "sourced",
+            "encounterType": "interactive",
+            "encounterRegion": "Grassrivers",
+            "detail": "Grassrivers — repère facultatif, disponibilité non garantie.",
+            "hint": "Au sud de Hamlet, Manatee Motel selon un guide.",
+            "solution": "Explore prudemment le lieu ; un danger animal est signalé.",
+            "sources": [
+              "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters",
+              "https://www.gta6-help.com/en/gta-6/random-events/random-events-overview/"
+            ]
+          },
+          {
+            "id": "enc-ghostship",
+            "title": "Des voix près du phare",
+            "kind": "general",
+            "confidence": "check",
+            "encounterType": "interactive",
+            "encounterRegion": "Ambrosia",
+            "detail": "Ambrosia — repère facultatif, disponibilité non garantie.",
+            "hint": "Explore le phare de nuit.",
+            "solution": "Un inventaire décrit une suite d’indices et une apparition ; conditions exactes à confirmer.",
+            "sources": [
+              "https://exploregta6.com/locations/random-event"
+            ]
           }
         ]
       }
