@@ -806,28 +806,31 @@
       "id": "c2-gun",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        "https://www.youtube.com/watch?v=7ntQkk94so8",
+        "https://leonidawikis.com/en/guides/missables"
       ],
       "scope": "Current index or targeted missable review only; no full certification.",
-      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
+      "finding": "Optional mission shown in indexed video description and listed as expiring in guide; complete before chapter transition."
     },
     {
       "id": "c2-look",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        "https://www.youtube.com/watch?v=7ntQkk94so8",
+        "https://leonidawikis.com/en/guides/missables"
       ],
       "scope": "Current index or targeted missable review only; no full certification.",
-      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
+      "finding": "Optional mission shown in indexed video description and listed as expiring in guide; complete before chapter transition."
     },
     {
       "id": "c2-howlook",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        "https://www.youtube.com/watch?v=7ntQkk94so8",
+        "https://leonidawikis.com/en/guides/missables"
       ],
       "scope": "Current index or targeted missable review only; no full certification.",
-      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
+      "finding": "Optional mission shown in indexed video description and listed as expiring in guide; complete before chapter transition."
     },
     {
       "id": "c2-moses-sales",
@@ -845,7 +848,7 @@
     },
     {
       "id": "c2-photos",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 1,
@@ -855,7 +858,13 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.gamebrief.net/gta-6/gta-6-missables-time-sensitive-missions",
+        "https://gtasix.org/en/walkthrough/missables-chapter-2/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Reported chapter 3 soft-lock; finish in chapter 2 as precaution, not confirmed universal bug."
     },
     {
       "id": "c2-kyle1",
@@ -1027,7 +1036,7 @@
     },
     {
       "id": "c2-wyman-classics",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -1038,7 +1047,13 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://gtasix.org/en/walkthrough/missables-chapter-2/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Prioritize initial parking encounter; edition-specific later task deadline only reported, not confirmed."
     },
     {
       "id": "c2-kelly-map",
@@ -1056,7 +1071,7 @@
     },
     {
       "id": "c2-pool",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -1067,7 +1082,13 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.gamebrief.net/gta-6/gta-6-missables-time-sensitive-missions",
+        "https://gta.guide/gta-6/guides/missables-chapters-2-5"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Sources disagree on permanent availability; recommend before Checking Out."
     },
     {
       "id": "c2-bowling-extra",
@@ -1608,7 +1629,7 @@
     },
     {
       "id": "c3-safe-practice",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -1619,7 +1640,13 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://gta-hub.eu/en/gta6/news/gta-6-missables-mission-only-items-weapons-cars"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Unique reward reported; second source cites Vice, independent confirmation pending."
     },
     {
       "id": "c3-safe-choice",
@@ -2128,7 +2155,7 @@
     },
     {
       "id": "c4-felipe-gift",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2139,7 +2166,14 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
+        "https://gta.guide/gta-6/guides/missables-chapters-2-5"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Spare to unlock gift; complete initial mission before Power Play; gift deadline unverified."
     },
     {
       "id": "c4-eddie",
@@ -2296,7 +2330,7 @@
     },
     {
       "id": "c4-relation",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 1,
@@ -2306,7 +2340,13 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-endings-guide",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Relationship matters for ending variants; no chapter-four specific threshold verified."
     },
     {
       "id": "c4-pete1",
@@ -2501,7 +2541,7 @@
     },
     {
       "id": "final-prof-jason",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 3,
@@ -2513,11 +2553,17 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-endings-guide",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Professional recommended for desired variant; exact per-character thresholds unverified."
     },
     {
       "id": "final-prof-lucia",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2528,11 +2574,17 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-endings-guide",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Professional recommended; exact per-character thresholds unverified."
     },
     {
       "id": "final-relationship",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 3,
@@ -2544,11 +2596,17 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-endings-guide",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Maximum relationship recommended for desired variant."
     },
     {
       "id": "final-savings",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 5,
@@ -2562,7 +2620,13 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-endings-guide",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Two million family savings criterion for specific desired variant, not general story completion."
     },
     {
       "id": "c5-balance",
@@ -2607,7 +2671,7 @@
     },
     {
       "id": "c5-choice1",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 3,
@@ -2619,11 +2683,17 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-endings-guide",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "First decision determines route; keep details behind spoiler gate."
     },
     {
       "id": "c5-choice2",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 3,
@@ -2635,11 +2705,17 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-endings-guide",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Final prompt depends on route and preparation; exact French labels unverified."
     },
     {
       "id": "c5-free-roam",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 3,
@@ -2651,11 +2727,17 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/missables-chapters-2-5",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Returns to pre-finale exploration; not general replay."
     },
     {
       "id": "epilogue-check",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2666,7 +2748,13 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/missables-chapters-2-5",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Pre-finale exploration resumes."
     },
     {
       "id": "epilogue-save",
@@ -2690,7 +2778,7 @@
     },
     {
       "id": "epilogue-final",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2701,7 +2789,13 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/missables-chapters-2-5",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Finale accessible again; general replay not available."
     },
     {
       "id": "post-strangers",
