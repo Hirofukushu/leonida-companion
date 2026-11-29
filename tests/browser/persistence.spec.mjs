@@ -34,6 +34,26 @@ test.describe('offline cache',()=>{
  await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller),{timeout:20000}).toBe(true);
  const chromium=browserName==='chromium';
  if(chromium) await context.setOffline(true);else expect((await request.post('/__test/outage/on')).status()).toBe(204);
- try{if(!chromium) expect((await request.get('/?origin-probe=1')).status()).toBe(503);await page.reload();await expect(page.locator('#main')).not.toBeEmpty();await settings(page).click();await expect(page.locator('#text-size')).toHaveValue('large');await expect(page.locator('#app-version')).toHaveText('v0.5.4');}finally{if(chromium) await context.setOffline(false);else expect((await request.post('/__test/outage/off')).status()).toBe(204);}
+ try{if(!chromium) expect((await request.get('/?origin-probe=1')).status()).toBe(503);await page.reload();await expect(page.locator('#main')).not.toBeEmpty();await settings(page).click();await expect(page.locator('#text-size')).toHaveValue('large');await expect(page.locator('#app-version')).toHaveText('v0.5.5');}finally{if(chromium) await context.setOffline(false);else expect((await request.post('/__test/outage/off')).status()).toBe(204);}
  });
+});
+
+test('objective completion and undo survive reload',async({page})=>{
+ await page.goto('./');
+ const chapters=page.locator('.sidebar > nav > button[data-view="chapitres"]');
+ await chapters.click();
+ const first=page.locator('#main input[data-task]:visible').first();
+ await expect(first).toBeVisible();
+ const id=await first.getAttribute('data-task');
+ expect(id).toBeTruthy();
+ const task=page.locator('#main input[data-task='+JSON.stringify(id)+']').first();
+ await expect(task).not.toBeChecked();
+ await task.check();
+ await expect.poll(()=>page.evaluate(({key,id})=>JSON.parse(localStorage.getItem(key)).checked[id],{key,id})).toBe(true);
+ await page.reload();await chapters.click();
+ await expect(task).toBeChecked();
+ await task.uncheck();
+ await expect.poll(()=>page.evaluate(({key,id})=>JSON.parse(localStorage.getItem(key)).checked[id],{key,id})).toBe(false);
+ await page.reload();await chapters.click();
+ await expect(task).not.toBeChecked();
 });
