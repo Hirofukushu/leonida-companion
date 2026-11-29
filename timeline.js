@@ -296,6 +296,13 @@ window.LEONIDA_TIMELINE = {
       "category": "side",
       "placement": "indicative",
       "requires": "explore-dodos-twin"
+    },
+    "kenton-check": {
+      "mission": "route-tourist",
+      "timing": "after",
+      "category": "side",
+      "placement": "indicative",
+      "requires": "ch1-kenton"
     }
   },
   "notes": "Les liens définissent le moment pratique d'affichage, pas une preuve de fenêtre d'apparition ou de caractère manquable. Les échéances incertaines sont indiquées dans chaque fiche. Les identifiants des objectifs restent stables. v0.8 : ordre indicatif d'après PowerPyx ; plusieurs missions peuvent être réalisées dans un ordre différent. Seules les fenêtres explicitement étayées produisent un rappel persistant. v0.11 : rappels des cinq préparatifs avant Coming Home ; fenêtre établie par des extraits de guides, non testée en jeu. v0.12 : la sauvegarde préventive est avancée avant Recalibration par prudence ; l'échéance exacte est contradictoire entre deux guides. v0.13 : 22 fiches de missions principales et tâches bancaires intégrées en sous-objectifs. Le décompte varie selon les guides. Les deux activités de récupération sont distinctes. Les enquêtes de Kirk sont rattachées à un repère pratique, sans preuve de déblocage par cette mission.",
@@ -791,6 +798,80 @@ window.LEONIDA_TIMELINE = {
           "mission": "c3-tyrone",
           "timing": "later",
           "category": "general"
+        },
+        "kenton-finale": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative",
+          "requires": "kenton-check"
+        },
+        "papa-start": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "papa-trial": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative",
+          "requires": "papa-start"
+        },
+        "papa-duo": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative",
+          "requires": "papa-trial"
+        },
+        "papa-stunts": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative",
+          "requires": "papa-duo"
+        },
+        "papa-flight": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative",
+          "requires": "papa-stunts"
+        },
+        "papa-finale": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative",
+          "requires": "papa-flight"
+        },
+        "randy-mamba": {
+          "mission": "c3-keys",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative",
+          "requires": "c3-randy"
+        },
+        "randy-thrax": {
+          "mission": "c3-keys",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative",
+          "requires": "c3-randy"
+        },
+        "yasmani-gold": {
+          "mission": "c3-jewelry",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "yasmani-bank": {
+          "mission": "c3-jewelry",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
         }
       },
       "notes": "Ordre indicatif selon PowerPyx ; certaines missions simultanées. Les 38 entrées du sommaire sont représentées par des missions ou des sous-objectifs. Les activités ouvertes sans déclencheur précis sont rattachées à titre de repère."
@@ -983,6 +1064,23 @@ window.LEONIDA_TIMELINE = {
           "timing": "later",
           "category": "general",
           "requires": "c4-billy4"
+        },
+        "randy-delivery": {
+          "mission": "c4-ocean",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative",
+          "requires": [
+            "randy-mamba",
+            "randy-thrax"
+          ]
+        },
+        "randy-gift": {
+          "mission": "c4-ocean",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative",
+          "requires": "randy-delivery"
         }
       },
       "notes": "39 étapes de référence couvertes, tâches courtes et options regroupées ; ordre indicatif. Plusieurs sources ne sont accessibles que par extraits. Les titres anglais ne sont pas présentés comme des traductions officielles."
