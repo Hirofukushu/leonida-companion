@@ -687,7 +687,9 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://gta6walk.com/guides/strangers-and-freaks/"
+              "https://gta6walk.com/guides/strangers-and-freaks/",
+              "https://gtascoop.com/guides/gta-6-missables/",
+              "https://gta6collectiblesmap.com/articles/gta-6-missables-by-chapter"
             ],
             "confidence": "sourced",
             "availability": "temporary",
@@ -1330,11 +1332,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avant de quitter le chapitre, vérifie les réserves accessibles au domicile.",
             "hint": "Inspecte la cache sous le plancher.",
-            "solution": "Récupère l’argent de la cache avant Tourist Trap. Les guides signalent que cette réserve ne sera plus accessible ensuite. Utilise ou place les fonds selon tes besoins.",
+            "solution": "Vérifie et récupère la réserve avant Tourist Trap par prudence. Les guides divergent sur sa récupération ultérieure : ne considère pas sa perte définitive comme établie.",
             "sources": [
               "https://heistplaybook.com/guides/gta-6-missables/",
               "https://www.vyceframes.com/en/guides/missables",
-              "https://gta-top.com/en/gta-6/missables"
+              "https://gta-top.com/en/gta-6/missables",
+              "https://lootmapped.com/gta-6/walkthrough/missables/",
+              "https://leonipedia.com/guides/missables/"
             ],
             "availability": "missable"
           }
@@ -2576,7 +2580,9 @@ window.LEONIDA_DATA = [
               "https://gta6ops.com/collectibles/missable-collectibles/",
               "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
               "https://gtascoop.com/guides/gta-6-missables/",
-              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://lootmapped.com/gta-6/walkthrough/missables/",
+              "https://completegta6.com/how-to/gta-6-chapter-3-missables-what-to-get-before-it-ends/"
             ],
             "availability": "missable"
           },
@@ -2616,7 +2622,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Surveille les appels ; si tu as refusé, reprends contact avant de quitter le chapitre.",
             "hint": "Surveille les appels ; si tu as refusé, reprends contact avant de quitter le chapitre.",
-            "solution": "Si tu conserves l’objet et refuses la proposition initiale, rappelle Halifax avant la transition. VICE est cité pour le risque de perdre la suite ; délai exact inconnu.",
+            "solution": "Si tu as conservé l’objet, rappelle Halifax avant la fin du chapitre 3 pour ne pas manquer la suite. Plusieurs guides signalent cette échéance ; le moment exact reste incertain.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://game-checklists.com/gta6/guides/missables/",
@@ -2625,7 +2631,10 @@ window.LEONIDA_DATA = [
               "https://gtascoop.com/guides/gta-6-missables/",
               "https://www.gamebrief.net/gta-6/gta-6-missables-time-sensitive-missions",
               "https://www.vyceframes.com/en/guides/missables",
-              "https://heistplaybook.com/guides/gta-6-missables/"
+              "https://heistplaybook.com/guides/gta-6-missables/",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://gta.guide/gta-6/guides/missables-chapters-2-5",
+              "https://completegta6.com/how-to/gta-6-chapter-3-missables-what-to-get-before-it-ends/"
             ]
           },
           {
@@ -2835,7 +2844,10 @@ window.LEONIDA_DATA = [
               "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
               "https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/",
               "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
-              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://lootmapped.com/gta-6/walkthrough/missables/",
+              "https://gta-top.com/en/gta-6/missables"
             ],
             "availability": "missable"
           },
@@ -2907,7 +2919,8 @@ window.LEONIDA_DATA = [
               "https://game-checklists.com/gta6/guides/missables/",
               "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
               "https://www.vicecitytracker.com/unique-weapons",
-              "https://gta6gang.com/guides/gta6-missables.html"
+              "https://gta6gang.com/guides/gta6-missables.html",
+              "https://completegta6.com/how-to/gta-6-chapter-3-missables-what-to-get-before-it-ends/"
             ],
             "availability": "missable"
           },
@@ -2926,7 +2939,8 @@ window.LEONIDA_DATA = [
               "https://www.vicecitytracker.com/unique-weapons",
               "https://gta6wiki.eu/guides/gta-6-unique-weapon-locations/",
               "https://whofinished.com/en/guides/gta-6-choices",
-              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://completegta6.com/how-to/gta-6-chapter-3-missables-what-to-get-before-it-ends/"
             ],
             "availability": "missable"
           },
@@ -2998,10 +3012,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Conserve un emplacement manuel séparé avant la dernière mission.",
             "hint": "Conserve un emplacement manuel séparé avant la dernière mission.",
-            "solution": "Les guides recommandent de terminer les activités du logement, les invitations limitées et les suites facultatives avant The Cartel Heist. L'instant exact du verrouillage varie selon les guides.",
+            "solution": "Conserve une sauvegarde avant les choix et récupérations uniques, notamment Dubious Provenance, Safe Word, The Missing Link, puis avant The Cartel Heist. Les guides ne garantissent pas la rejouabilité des missions.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
-              "https://game-checklists.com/gta6/guides/missables/"
+              "https://game-checklists.com/gta6/guides/missables/",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://gta.guide/gta-6/guides/missables-chapters-2-5"
             ]
           },
           {
@@ -4139,7 +4155,8 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
               "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
               "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/",
-              "https://goleonida.com/guides/missables"
+              "https://goleonida.com/guides/missables",
+              "https://gta.guide/gta-6/guides/missables-chapters-2-5"
             ],
             "confidence": "crosschecked",
             "availability": "missable"
@@ -4257,7 +4274,7 @@ window.LEONIDA_DATA = [
             "title": "This is a Free Call From… — invitation à durée limitée",
             "detail": "Avec Lucia, donne la priorité au sablier dès son apparition.",
             "hint": "Avec Lucia, donne la priorité au sablier dès son apparition.",
-            "solution": "Avec Lucia, surveille le sablier près de Hamlet après Lawyer Up. Accepte rapidement si proposé ; les guides divergent sur la première apparition.",
+            "solution": "Surveille les invitations et le sablier avec Lucia dès le chapitre 3, puis après Lawyer Up au chapitre 4. Accepte dès apparition ; les guides divergent sur le chapitre de déclenchement.",
             "kind": "urgent",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
@@ -4271,7 +4288,8 @@ window.LEONIDA_DATA = [
               "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
               "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/",
               "https://gtafieldguide.com/guides/missables/",
-              "https://glorydays.gg/guides/missable-one-off-strangers"
+              "https://glorydays.gg/guides/missable-one-off-strangers",
+              "https://gta-top.com/en/gta-6/missables"
             ],
             "confidence": "check",
             "availability": "missable"
@@ -4355,7 +4373,9 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
               "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/",
-              "https://lootmapped.com/fr/gta-6/walkthrough/missables/"
+              "https://lootmapped.com/fr/gta-6/walkthrough/missables/",
+              "https://lootmapped.com/gta-6/walkthrough/missables/",
+              "https://gta.guide/gta-6/guides/missables-chapters-2-5"
             ],
             "confidence": "sourced"
           },
@@ -4780,7 +4800,9 @@ window.LEONIDA_DATA = [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/",
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-5-liste/",
               "https://www.theverge.com/entertainment/1043362/grand-theft-auto-6-ending",
-              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://gta.guide/gta-6/guides/missables-chapters-2-5",
+              "https://gta-top.com/en/gta-6/missables"
             ]
           },
           {
