@@ -3,7 +3,7 @@ test('startup, navigation and reload preserve a working interface',async({page})
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('./');
  await expect(page.locator('#main')).not.toBeEmpty();
- await expect(page.locator('#app-version')).toHaveText('v0.5.0');
+ await expect(page.locator('#app-version')).toHaveText('v0.5.1');
  await page.locator('.sidebar > nav > button[data-view="chapitres"]').click();
  await expect(page.locator('.sidebar > nav > button[data-view="chapitres"]')).toHaveClass(/active/);
  await expect(page.locator('#main')).not.toBeEmpty();
