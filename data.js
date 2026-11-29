@@ -522,7 +522,7 @@ window.LEONIDA_DATA = [
           {
             "id": "lucia-glasses",
             "title": "Day Release — lunettes de Lucia",
-            "detail": "Inspecter le yacht et parler aux personnages accessibles avant de partir.",
+            "detail": "Sur le pont intermédiaire du yacht, parle au couple près de l’escalier avant de quitter les lieux.",
             "kind": "unique",
             "confidence": "check",
             "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé.",
@@ -536,7 +536,7 @@ window.LEONIDA_DATA = [
           {
             "id": "donnie-glasses",
             "title": "Bye Bye Don (Don Gone) — lunettes aviateur",
-            "detail": "Certains guides signalent des lunettes dans la salle de bains de la caravane, mais la soluce détaillée PowerPyx ne les confirme pas. Inspecter librement les lieux sans considérer cette récompense comme établie.",
+            "detail": "Plusieurs guides, dont une soluce illustrée, confirment les lunettes dans la salle de bains de la caravane. Récupère-les avant de quitter les lieux.",
             "kind": "unique",
             "confidence": "check",
             "sources": [
