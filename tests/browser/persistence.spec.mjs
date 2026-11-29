@@ -34,7 +34,7 @@ test.describe('offline cache',()=>{
  await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller),{timeout:20000}).toBe(true);
  const chromium=browserName==='chromium';
  if(chromium) await context.setOffline(true);else expect((await request.post('/__test/outage/on')).status()).toBe(204);
- try{if(!chromium) expect((await request.get('/?origin-probe=1')).status()).toBe(503);await page.reload();await expect(page.locator('#main')).not.toBeEmpty();await settings(page).click();await expect(page.locator('#text-size')).toHaveValue('large');await expect(page.locator('#app-version')).toHaveText('v0.5.8');}finally{if(chromium) await context.setOffline(false);else expect((await request.post('/__test/outage/off')).status()).toBe(204);}
+ try{if(!chromium) expect((await request.get('/?origin-probe=1')).status()).toBe(503);await page.reload();await expect(page.locator('#main')).not.toBeEmpty();await settings(page).click();await expect(page.locator('#text-size')).toHaveValue('large');await expect(page.locator('#app-version')).toHaveText('v0.5.9');}finally{if(chromium) await context.setOffline(false);else expect((await request.post('/__test/outage/off')).status()).toBe(204);}
  });
 });
 
@@ -92,4 +92,36 @@ test('declared stage resumes and advances only after explicit confirmation',asyn
  await page.reload();
  await page.locator('#main [data-dashboard-resume]').first().click();
  await expect(page.locator('#main input[data-task='+JSON.stringify(next)+']').first()).toBeVisible();
+});
+
+test('journal create, search, edit and confirmed deletion persist',async({page})=>{
+ await page.goto('./');
+ const journal=page.locator('.sidebar > nav > button[data-view="journal"]');
+ await journal.click();
+ await page.locator('[data-journal-new]').click();
+ await page.locator('#journal-title').fill('Note de test');
+ await page.locator('#journal-body').fill('Souvenir de test');
+ await page.locator('[data-journal-save]').click();
+ const entries=()=>page.evaluate(k=>JSON.parse(localStorage.getItem(k)).journal,key);
+ await expect.poll(async()=>(await entries()).length).toBe(1);
+ await page.reload();await journal.click();
+ await page.locator('#journal-search').fill('introuvable');
+ await expect(page.locator('[data-journal-open]')).toHaveCount(0);
+ await page.locator('#journal-search').fill('Note de test');
+ await page.locator('[data-journal-open]').click();
+ await expect(page.locator('.journal-paper')).toContainText('Souvenir de test');
+ await page.locator('.journal-paper [data-journal-edit]').click();
+ await page.locator('#journal-body').fill('Souvenir modifié');
+ await page.locator('[data-journal-save]').click();
+ await page.reload();await journal.click();
+ await page.locator('[data-journal-open]').click();
+ await expect(page.locator('.journal-paper')).toContainText('Souvenir modifié');
+ page.once('dialog',d=>d.dismiss());
+ await page.locator('.journal-paper [data-journal-delete]').click();
+ await expect(page.locator('.journal-paper')).toBeVisible();
+ page.once('dialog',d=>d.accept());
+ await page.locator('.journal-paper [data-journal-delete]').click();
+ await expect.poll(async()=>(await entries()).length).toBe(0);
+ await page.reload();await journal.click();
+ await expect(page.locator('[data-journal-open]')).toHaveCount(0);
 });
