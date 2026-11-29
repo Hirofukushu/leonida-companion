@@ -1173,11 +1173,12 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
             "hint": "Explore les plages et îlots proches, notamment Shoeless Keys.",
-            "solution": "Un personnage costumé propose une interaction autour de photos. Suis les choix affichés. L’emplacement précis et les effets sur le Focus restent incertains.",
+            "solution": "Un homme costumé diffuse en direct sur une plage des Shoeless Keys. Des selfies sont possibles ; les effets sur le Focus ne sont pas établis.",
             "sources": [
               "https://gta6ops.com/guides/random-encounters/",
               "https://meowdb.com/gta6/activities",
-              "https://leonidex.app/routes/random-events/"
+              "https://leonidex.app/routes/random-events/",
+              "https://gta6map.io/location/random-event"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Leonida Keys"
@@ -1292,10 +1293,11 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Leonida Keys — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Rusty Anchor",
-            "solution": "Un client demande de l'aide pour rentrer.",
+            "solution": "Un homme demande de l’argent devant le Rusty Anchor. Tu peux lui payer son retour. GTA Scoop précise que la scène provient d’une carte communautaire, sans confirmation indépendante.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
-              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+              "https://jeffed.studio/guides/gta-6/random-event/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Leonida Keys"
@@ -2067,10 +2069,13 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Après Slam Dunk",
-            "solution": "Une embuscade peut survenir après le déblocage des opérations adverses.",
+            "solution": "Après Slam Dunk et le déblocage des opérations adverses, une riposte routière est signalée. Aucun horaire garanti.",
             "sources": [
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
-              "https://www.districtvi.games/fr/map/c/random-events"
+              "https://www.districtvi.games/fr/map/c/random-events",
+              "https://www.gtabase.com/gta-6/map/?feature=random-event",
+              "https://jeffed.studio/guides/gta-6/random-event/",
+              "https://www.districtvi.games/map/c/random-events"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Port Gellhorn"
@@ -2082,10 +2087,12 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Près des rampes de quads",
-            "solution": "Un défi facultatif avec mise de 500 $ est rapporté.",
+            "solution": "Un groupe observe des sauts en quad et propose un défi au-dessus d’un bâtiment. Une mise de 500 $ est rapportée.",
             "sources": [
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
-              "https://www.districtvi.games/fr/map/c/random-events"
+              "https://www.districtvi.games/fr/map/c/random-events",
+              "https://jeffed.studio/guides/gta-6/random-event/",
+              "https://maps.tildrix.dev/en/gta-6/random-events?l=1"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Port Gellhorn"
@@ -2131,10 +2138,12 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Routes rurales",
-            "solution": "Une femme sollicite ton aide ; suis les choix affichés.",
+            "solution": "Une femme en robe de chambre demande de venir aider son mari blessé dans leur maison. L’issue reste à vérifier.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
-              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+              "https://www.gtabase.com/gta-6/map/?feature=random-event",
+              "https://www.wikigtavi.com/map/random-events"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Port Gellhorn"
@@ -3320,9 +3329,11 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Hamlet / Grassrivers — rencontre facultative, déclenchement non garanti.",
             "hint": "Écoute les appels sur les routes rurales.",
-            "solution": "Transport vers l’hôpital rapporté ; disponibilité non établie.",
+            "solution": "Un chasseur blessé doit être conduit à l’hôpital. Plusieurs cartes mentionnent une variante du Laird 350 en récompense ; vérifie en jeu.",
             "sources": [
-              "https://gta6pocket.com/en/random-events/"
+              "https://gta6pocket.com/en/random-events/",
+              "https://www.wikigtavi.com/map/random-events",
+              "https://www.districtvi.games/map/c/random-events"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Grassrivers"
@@ -3511,7 +3522,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Vice Beach",
-            "solution": "Un défi de lutte est rapporté, avec une récompense de 1 000 $.",
+            "solution": "Un défi de lutte est signalé à Vice City ; GTA Scoop indique 1 000 $ de récompense. Déclenchement non confirmé.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
@@ -3526,10 +3537,11 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Prêteur sur gages",
-            "solution": "Deux personnes ont besoin d'aide pour sortir.",
+            "solution": "Deux femmes se retrouvent coincées lors d’un cambriolage du prêteur sur gages. Une possibilité de les aider est rapportée.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
-              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+              "https://gtamap.tildrix.dev/fr/gta-6/random-events"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Vice City"
@@ -3556,10 +3568,11 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Vice Beach, de nuit",
-            "solution": "Un ancien dirigeant parle de sa vie ; aucune récompense établie.",
+            "solution": "Un ancien dirigeant est signalé parmi les rencontres, possiblement de nuit. Aucun lieu précis ni récompense confirmés.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
-              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+              "https://maps.tildrix.dev/en/gta-6/random-events?l=1"
             ],
             "encounterType": "ambient",
             "encounterRegion": "Vice City"
@@ -3586,7 +3599,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Crosstown, après Here, Kitty Kitty",
-            "solution": "Une autre manière de découvrir un laboratoire est rapportée.",
+            "solution": "Suivre un véhicule de police peut conduire à un laboratoire Kitty Litter ; GTA Scoop rapporte 2 000 $. Ne considère pas cette piste comme obligatoire.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
@@ -3601,11 +3614,12 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "La Perle, près des passants.",
-            "solution": "Un passant demande une cigarette et peut indiquer une planque. Déclenchement non garanti.",
+            "solution": "Un passant peut proposer un tour avec une cigarette, notamment à Key Lento. La piste de planque à Vice City pourrait être une rencontre distincte ; ne pas les confondre.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
-              "https://gtarocks.com/en/random-events"
+              "https://gtarocks.com/en/random-events",
+              "https://maps.tildrix.dev/en/gta-6/random-events?l=1"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Vice City"
@@ -5666,10 +5680,12 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Plusieurs régions possibles",
-            "solution": "Une personne demande de l'argent après un retrait.",
+            "solution": "Une demande de 500 $ après un retrait est signalée sur une carte. Un témoignage de jeu décrit une autre sollicitation après un dépôt : ne confonds pas ces variantes.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
-              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+              "https://maps.tildrix.dev/en/gta-6/random-events?l=1",
+              "https://gitm.gg/guides/gta-6-random-events/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Port Gellhorn"
