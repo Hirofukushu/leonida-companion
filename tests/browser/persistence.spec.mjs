@@ -41,7 +41,13 @@ test.describe('offline cache',()=>{
 test('objective completion and undo survive reload',async({page})=>{
  await page.goto('./');
  const chapters=page.locator('.sidebar > nav > button[data-view="chapitres"]');
- const openMission=async()=>{await chapters.click();await page.locator('#main button[data-mission]:not(.route-locked)').first().click();};
+ page.on('dialog',d=>d.accept());
+ const openMission=async()=>{
+  await chapters.click();
+  const protectedList=page.locator('#main details.route-protected');
+  if(await protectedList.count()) await protectedList.locator('summary').click();
+  await page.locator('#main .mission-picker button[data-mission]').first().click();
+ };
  await openMission();
  const first=page.locator('#main input[data-task]:visible').first();
  await expect(first).toBeVisible();
