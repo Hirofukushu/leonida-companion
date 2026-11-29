@@ -108,94 +108,108 @@ window.LEONIDA_DATA = [
           {
             "id": "route-island",
             "title": "Island Dreams",
-            "detail": "Mission principale pour Kenton ; intitulé français en jeu à confirmer.",
+            "detail": "Jason · Key Lento. Après Hé, Arnold !. Récompense : 400 $.",
             "kind": "general",
             "sources": [
+              "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "Une occasion de compléter le catalogue animalier.",
+            "solution": "Suis Kenton, utilise le détecteur dans la zone de recherche et porte assistance aux participants."
           },
           {
             "id": "route-feng",
             "title": "Feng Shui",
-            "detail": "Mission principale qui précède plusieurs préparatifs facultatifs pour Lucia.",
+            "detail": "Jason · Key Lento. Après Island Dreams. Aucune récompense annoncée.",
             "kind": "general",
             "sources": [
+              "https://www.powerpyx.com/gta-6-feng-shui-meet-cal-walkthrough/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "Des préparatifs facultatifs deviennent pertinents ensuite.",
+            "solution": "Réorganise les meubles puis participe aux activités proposées."
           },
           {
             "id": "route-coming",
             "title": "Coming Home",
-            "detail": "Mission principale. Finir d'abord les préparatifs facultatifs qui t'intéressent.",
+            "detail": "Jason · Hamlet. Après Feng Shui et les appels de Lucia. Aucune récompense monétaire annoncée.",
             "kind": "general",
             "sources": [
+              "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "Les cinq préparatifs facultatifs favorisent la relation selon PowerPyx.",
+            "solution": "Termine les préparatifs souhaités avant de rejoindre le marqueur. Privilégie les interactions positives."
           },
           {
             "id": "route-buck",
             "title": "BuckMe",
-            "detail": "Mission principale : introduit les comptes bancaires et l'épargne.",
+            "detail": "Jason · Key Lento. Après Coming Home et un appel de Lucia. Débloque BuckMe avec 100 $ de bienvenue.",
             "kind": "general",
             "sources": [
+              "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "Attention : l’épargne familiale est irréversible selon PowerPyx.",
+            "solution": "Suis le tutoriel bancaire. Ne transfère ensuite que les sommes dont tu n’as pas besoin immédiatement."
           },
           {
             "id": "route-clean",
             "title": "Nettoyer Après Donnie (Clean Up After Donnie)",
-            "detail": "Mission principale. Attention à ne pas la confondre avec Don Gone.",
+            "detail": "Jason · Hamlet. Le lendemain de Coming Home, après un appel. Récompense : 600 $.",
             "kind": "general",
             "sources": [
+              "https://www.powerpyx.com/gta-6-clean-up-after-donnie-donnies-drop-walkthrough/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "Le paiement arrive ultérieurement dans la boîte aux lettres.",
+            "solution": "Interroge le témoin, examine le colis et suis les marqueurs jusqu’à la livraison."
           },
           {
             "id": "route-earth",
             "title": "Terre à Terre (Down to Earth)",
-            "detail": "Mission principale ; surveiller ensuite les propositions d'interactions facultatives.",
+            "detail": "Jason · Key Lento. Après Clean Up After Donnie et Buck Me. Aucune récompense monétaire annoncée.",
             "kind": "general",
             "sources": [
+              "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "PowerPyx indique que neutraliser sans tuer favorise le profil Professionnel.",
+            "solution": "Suis les objectifs de Brian et privilégie les neutralisations non létales lorsque le jeu le permet."
           },
           {
             "id": "route-clear",
             "title": "Ciel Dégagé (Clear Skies)",
-            "detail": "Mission principale ; terminer les ventes à Donnie avant cette mission si tu souhaites utiliser son service.",
+            "detail": "Jason · Southwind. Après Down to Earth et un appel de Brian. Aucune récompense annoncée.",
             "kind": "urgent",
             "sources": [
+              "https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
               "https://www.gta6.fr/guide/soluce.html"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "Termine les ventes à Donnie avant cette mission par prudence ; échéance à confirmer séparément.",
+            "solution": "Rejoins le marqueur dans l’après-midi et suis les objectifs. La mission suivante démarre automatiquement selon PowerPyx."
           },
           {
             "id": "route-building",
