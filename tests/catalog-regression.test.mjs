@@ -24,3 +24,5 @@ test('official completion reference has 35 unique requirements and weights total
 test('missable review IDs exist and chapter one lost drugs reminder reaches cutoff',()=>{const review=JSON.parse(readFileSync(new URL('../docs/missable-review.json',import.meta.url),'utf8'));for(const e of review.entries){assert.ok(ids.has(e.id));if(e.availability)assert.equal(all.find(i=>i.id===e.id).availability,e.availability)}assert.equal(w.LEONIDA_TIMELINE.links['ch1-find-lost-drugs'].reminderUntil,'route-tourist')});
 
 test('early exploration suggestions are not mandatory or timed',()=>{for(const id of ['explore-freddie','explore-scarlet','explore-dodos']){assert.ok(ids.has(id));const l=w.LEONIDA_TIMELINE.links[id];assert.equal(l.category,'side');assert.equal(l.reminderUntil,undefined);assert.equal(all.find(i=>i.id===id).availability,undefined)}});
+
+ test('preparation tracker does not promise a map marker',()=>{const i=all.find(i=>i.id==='c3-planning');assert.match(i.detail,/pas de marqueur propre/);assert.match(i.solution,/automatiquement/)});
