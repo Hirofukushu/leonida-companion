@@ -83,7 +83,8 @@ window.LEONIDA_TIMELINE = {
     "cal-bar": {
       "mission": "route-swamped",
       "timing": "before",
-      "category": "side"
+      "category": "side",
+      "reminderUntil": "route-tourist"
     },
     "lucia-glasses": {
       "mission": "route-release",
@@ -136,9 +137,9 @@ window.LEONIDA_TIMELINE = {
       "category": "later"
     },
     "ch1-cal-fishing": {
-      "mission": "route-swamped",
+      "mission": "route-feng",
       "timing": "after",
-      "category": "later"
+      "category": "side"
     },
     "new-scan": {
       "mission": "gone-fishing",
