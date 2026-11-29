@@ -3831,12 +3831,13 @@ window.LEONIDA_DATA = [
             "title": "Nouveaux braquages de coffres",
             "detail": "Vérifie que la série de Yasmani est suffisamment avancée.",
             "hint": "Vérifie que la série de Yasmani est suffisamment avancée.",
-            "solution": "Les coffres bancaires sont débloqués après That’s Where The Money Is… au chapitre 4. Consulte les emplacements du guide de progression ; ces activités ne sont pas nécessaires pour profiter du monde libre.",
+            "solution": "Objectif du 100 % : 8/8 coffres. Vérifie le compteur en jeu.",
             "kind": "general",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
-              "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/"
+              "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           }
         ]
@@ -4002,7 +4003,7 @@ window.LEONIDA_DATA = [
             "title": "Lectures et magazines",
             "detail": "Explore les échanges de livres et commerces accessibles.",
             "hint": "Explore les échanges de livres et commerces accessibles.",
-            "solution": "30 lectures sur 34, échanges de livres compris, pour le 100 %.",
+            "solution": "Objectif du 100 % : 30/34 lectures distinctes, échanges compris. Vérifie le compteur en jeu.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
@@ -4010,7 +4011,8 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           },
           {
@@ -4018,14 +4020,15 @@ window.LEONIDA_DATA = [
             "title": "Cartes à collectionner",
             "detail": "Choisis un ensemble à rechercher.",
             "hint": "Choisis un ensemble à rechercher.",
-            "solution": "15 ensembles complets sur 18 pour le 100 % ; 3 pour le trophée dédié.",
+            "solution": "Objectif du 100 % : 15/18 ensembles complets. Vérifie le compteur en jeu.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           },
           {
@@ -4033,7 +4036,7 @@ window.LEONIDA_DATA = [
             "title": "Repères WAiNK",
             "detail": "Explore les curiosités, sculptures et monuments.",
             "hint": "Explore les curiosités, sculptures et monuments.",
-            "solution": "100 scans WAiNK pour le 100 %. Le total publié varie selon les guides.",
+            "solution": "Objectif du 100 % : 100 lieux. Vérifie le compteur en jeu.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
@@ -4041,7 +4044,8 @@ window.LEONIDA_DATA = [
               "https://www.gtabase.com/gta-6/map/",
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           },
           {
@@ -4049,14 +4053,15 @@ window.LEONIDA_DATA = [
             "title": "Playlists cachées",
             "detail": "Observe les affiches susceptibles d'être scannées.",
             "hint": "Observe les affiches susceptibles d'être scannées.",
-            "solution": "2 playlists uniques sur 2 pour le 100 %.",
+            "solution": "Objectif du 100 % : 2/2 playlists. Vérifie le compteur en jeu.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations",
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           },
           {
@@ -4064,7 +4069,7 @@ window.LEONIDA_DATA = [
             "title": "Épaves et trésors sous-marins",
             "detail": "Poursuis les sites de plongée de Kenton et explore librement.",
             "hint": "Poursuis les sites de plongée de Kenton et explore librement.",
-            "solution": "33 découvertes sous-marines sur 33 pour le 100 %.",
+            "solution": "Objectif du 100 % : 33/33 découvertes. Vérifie le compteur en jeu.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
@@ -4072,7 +4077,8 @@ window.LEONIDA_DATA = [
               "https://www.gtabase.com/gta-6/map/",
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           },
           {
@@ -4168,14 +4174,15 @@ window.LEONIDA_DATA = [
             "title": "Jeux d'arcade et défis",
             "detail": "Découvre les mini-jeux sans objectif de performance imposé.",
             "hint": "Découvre les mini-jeux sans objectif de performance imposé.",
-            "solution": "Jouer aux quatre jeux vidéo recensés pour le 100 %.",
+            "solution": "Objectif du 100 % : 4/4 jeux. Vérifie le compteur en jeu.",
             "kind": "general",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://www.powerpyx.com/gta-6-all-challenges-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           },
           {
@@ -4206,9 +4213,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 100/125 flamants. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-meditation",
@@ -4219,9 +4227,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 15/18 méditations. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-styles",
@@ -4232,9 +4241,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 70/79 styles. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-stunts",
@@ -4245,9 +4255,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 300/397 cascades. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-drones",
@@ -4258,9 +4269,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 42/42 épreuves. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-basket",
@@ -4271,9 +4283,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 90/100 paniers. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-races",
@@ -4284,9 +4297,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 30/40 courses gagnées. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-challenges",
@@ -4297,9 +4311,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 70/80 défis. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-shooting",
@@ -4310,9 +4325,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 42/42 médailles d’or. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-kenton",
@@ -4323,9 +4339,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 5/7 ensembles. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-bret",
@@ -4336,9 +4353,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 15/15 contrats. Vérifie le compteur en jeu."
           }
         ]
       },

@@ -309,7 +309,11 @@
     },
     {
       "id": "ch1-kenton",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "ch1-cal-fishing",
@@ -373,11 +377,19 @@
     },
     {
       "id": "ch1-kirk-start",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "ch1-kirk-effigies",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c2-bag",
@@ -577,11 +589,19 @@
     },
     {
       "id": "c2-kyle1",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c2-kyle2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c2-dunk",
@@ -593,19 +613,35 @@
     },
     {
       "id": "c2-moses-jobs",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c2-moses-gift",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c2-billy1",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c2-billy2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c2-avery",
@@ -625,7 +661,11 @@
     },
     {
       "id": "c2-bret",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c2-hunt",
@@ -633,7 +673,11 @@
     },
     {
       "id": "c2-kirk",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c2-choice",
@@ -969,7 +1013,11 @@
     },
     {
       "id": "c3-yago-start",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-lorena1",
@@ -981,7 +1029,11 @@
     },
     {
       "id": "c3-kyle",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-tool",
@@ -1005,7 +1057,11 @@
     },
     {
       "id": "c3-yago2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-lorena2",
@@ -1017,7 +1073,11 @@
     },
     {
       "id": "c3-randy",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-nextjob",
@@ -1025,7 +1085,11 @@
     },
     {
       "id": "yago-race",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-planning",
@@ -1064,11 +1128,19 @@
     },
     {
       "id": "c3-billy",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-yago-end",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-charges-choice",
@@ -1084,23 +1156,43 @@
     },
     {
       "id": "c3-andy1",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-andy2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-andy3",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-andy4",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-andy5",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-atm",
@@ -1116,11 +1208,19 @@
     },
     {
       "id": "c3-tyrone1",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-tyrone2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-dunk",
@@ -1498,7 +1598,11 @@
     },
     {
       "id": "c4-pete1",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "pete-gun",
@@ -1510,27 +1614,51 @@
     },
     {
       "id": "c4-pete2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c4-pete3",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c4-pete4",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c4-pete5",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c4-billy4",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c4-billy5",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c5-bird",
@@ -1686,19 +1814,35 @@
     },
     {
       "id": "post-strangers",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "post-merle",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "post-papa",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "post-missing",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "post-events",
@@ -1706,7 +1850,13 @@
     },
     {
       "id": "post-vaults",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "8/8 coffres"
     },
     {
       "id": "post-ufo",
@@ -1754,23 +1904,53 @@
     },
     {
       "id": "post-books",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "30/34 lectures distinctes, échanges compris"
     },
     {
       "id": "post-cards",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "15/18 ensembles complets"
     },
     {
       "id": "post-waink",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "100 lieux"
     },
     {
       "id": "post-playlists",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "2/2 playlists"
     },
     {
       "id": "post-diving",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "33/33 découvertes"
     },
     {
       "id": "post-bottles",
@@ -1798,7 +1978,13 @@
     },
     {
       "id": "post-arcade",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "4/4 jeux"
     },
     {
       "id": "epilogue-trophies",
@@ -1811,47 +1997,113 @@
     },
     {
       "id": "post-target-flamingos",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "100/125 flamants"
     },
     {
       "id": "post-target-meditation",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "15/18 méditations"
     },
     {
       "id": "post-target-styles",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "70/79 styles"
     },
     {
       "id": "post-target-stunts",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "300/397 cascades"
     },
     {
       "id": "post-target-drones",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "42/42 épreuves"
     },
     {
       "id": "post-target-basket",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "90/100 paniers"
     },
     {
       "id": "post-target-races",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "30/40 courses gagnées"
     },
     {
       "id": "post-target-challenges",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "70/80 défis"
     },
     {
       "id": "post-target-shooting",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "42/42 médailles d’or"
     },
     {
       "id": "post-target-kenton",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "5/7 ensembles"
     },
     {
       "id": "post-target-bret",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "15/15 contrats"
     },
     {
       "id": "post-activity-basejump",
