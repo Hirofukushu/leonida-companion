@@ -3,7 +3,7 @@ test('startup, navigation and reload preserve a working interface',async({page})
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('./');
  await expect(page.locator('#main')).not.toBeEmpty();
- await expect(page.locator('#app-version')).toHaveText('v0.5.7');
+ await expect(page.locator('#app-version')).toHaveText('v0.5.8');
  await page.locator('.sidebar > nav > button[data-view="chapitres"]').click();
  await expect(page.locator('.sidebar > nav > button[data-view="chapitres"]')).toHaveClass(/active/);
  await expect(page.locator('#main')).not.toBeEmpty();
@@ -41,4 +41,27 @@ test('protected mission requires consent and permission expires on reload',async
  await expect(protectedList).toBeVisible();
  await protectedList.locator('summary').click();
  await expect(mission).toContainText('Mission masquée');
+});
+
+test('hint levels reveal progressively and detailed sources require consent',async({page})=>{
+ await page.goto('./');
+ await page.locator('.sidebar > nav > button[data-view="chapitres"]').click();
+ await page.locator('#main details.route-protected summary').click();
+ page.once('dialog',d=>d.accept());
+ await page.locator('#main .mission-picker button[data-mission]').first().click();
+ const objective=page.locator('#main .mission-detail .objective').first();
+ await expect(objective.locator('.detail-block')).toHaveCount(0);
+ await expect(objective.locator('[data-deep]')).toHaveCount(0);
+ await objective.locator('[data-hint]').click();
+ await expect(objective.locator('[data-deep]')).toBeVisible();
+ await expect(objective.locator('.detail-block')).toHaveCount(0);
+ page.once('dialog',d=>d.dismiss());
+ await objective.locator('[data-deep]').click();
+ await expect(objective.locator('.detail-block')).toHaveCount(0);
+ page.once('dialog',d=>d.accept());
+ await objective.locator('[data-deep]').click();
+ await expect(objective.locator('.detail-block')).toBeVisible();
+ await objective.locator('[data-hide]').click();
+ await expect(objective.locator('.detail-block')).toHaveCount(0);
+ await expect(objective.locator('[data-hint]')).toBeVisible();
 });
