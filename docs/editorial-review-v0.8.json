@@ -1,0 +1,663 @@
+{
+  "baseline": "0.7.0",
+  "date": "2026-11-29",
+  "sourcePolicy": {
+    "primary": "https://www.rockstargames.com/fr/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+    "officialGuide": "IGN guide recommended by Rockstar; individual passages not yet reviewed",
+    "rule": "Distinguish source existence, claim support, independent corroboration and gameplay verification. Do not promote confidence based solely on number of links."
+  },
+  "pending": [
+    {
+      "id": "cal-bar",
+      "chapter": "1",
+      "priority": "high",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/missions/ring-the-bell",
+        "https://heistbook.com/missions/ring-the-bell/",
+        "https://game-checklists.com/gta6/guides/missables/",
+        "https://allgtaworld.com/guides/gta-6-missables"
+      ]
+    },
+    {
+      "id": "lucia-glasses",
+      "chapter": "1",
+      "priority": "normal",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-1-liste/",
+        "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide",
+        "https://allgtaworld.com/guides/gta-6-missables"
+      ]
+    },
+    {
+      "id": "donnie-glasses",
+      "chapter": "1",
+      "priority": "normal",
+      "status": "targeted-review",
+      "sources": [
+        "https://leonipedia.com/fr/guides/missables/",
+        "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/",
+        "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-1-liste/",
+        "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide",
+        "https://allgtaworld.com/guides/gta-6-missables"
+      ]
+    },
+    {
+      "id": "ch1-cal-fishing",
+      "chapter": "1",
+      "priority": "normal",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/missions/catch-a-bigger-fish",
+        "https://gtadb.gg/missions/missable/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ]
+    },
+    {
+      "id": "enc-alan",
+      "chapter": "1",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://openleonida.com/guides/gta-vi-random-events/"
+      ]
+    },
+    {
+      "id": "enc-scooter",
+      "chapter": "1",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=random-event",
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://powerupgaming.co.uk/2026/11/23/gta-6-the-weirdest-things-you-can-discover-in-leonida/"
+      ]
+    },
+    {
+      "id": "enc-tiger",
+      "chapter": "1",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://meowdb.com/gta6/activities",
+        "https://leonidex.app/routes/random-events/"
+      ]
+    },
+    {
+      "id": "enc-merman",
+      "chapter": "1",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://meowdb.com/gta6/activities",
+        "https://leonidex.app/routes/random-events/"
+      ]
+    },
+    {
+      "id": "enc-dog",
+      "chapter": "1",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://gta-6wiki.com/easter-eggs/",
+        "https://openleonida.com/guides/gta-vi-random-events/"
+      ]
+    },
+    {
+      "id": "enc-jimmy",
+      "chapter": "1",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6pocket.com/en/random-events/",
+        "https://openleonida.com/guides/gta-vi-random-events/",
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://leonidex.app/routes/random-events/"
+      ]
+    },
+    {
+      "id": "enc-plane",
+      "chapter": "1",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://powerupgaming.co.uk/2026/11/23/gta-6-the-weirdest-things-you-can-discover-in-leonida/",
+        "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters"
+      ]
+    },
+    {
+      "id": "enc-boar",
+      "chapter": "1",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://leonidex.app/routes/random-events/"
+      ]
+    },
+    {
+      "id": "enc-rusty-drunk",
+      "chapter": "1",
+      "priority": "encounter",
+      "status": "pending-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ]
+    },
+    {
+      "id": "c2-bryson",
+      "chapter": "2",
+      "priority": "normal",
+      "status": "targeted-review",
+      "sources": [
+        "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
+        "https://oggo.gg/guides/gta-6-chapter-2-walkthrough-missions-missables-point-of-no-return",
+        "https://gta6ops.com/collectibles/missable-collectibles/",
+        "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
+      ]
+    },
+    {
+      "id": "c2-bowling-extra",
+      "chapter": "2",
+      "priority": "normal",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtahubmap.com/en/guides/missables/",
+        "https://nextlevelguides.app/gta-6/missables/"
+      ]
+    },
+    {
+      "id": "c2-checkout-equipment",
+      "chapter": "2",
+      "priority": "normal",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
+        "https://game-checklists.com/gta6/guides/missables/",
+        "https://www.gta6walk.com/walkthrough/"
+      ]
+    },
+    {
+      "id": "c2-outfitters",
+      "chapter": "2",
+      "priority": "normal",
+      "status": "targeted-review",
+      "sources": [
+        "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
+      ]
+    },
+    {
+      "id": "c2-free-registration",
+      "chapter": "2",
+      "priority": "normal",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtahubmap.com/en/guides/missables/"
+      ]
+    },
+    {
+      "id": "enc-kolt-ambush",
+      "chapter": "2",
+      "priority": "encounter",
+      "status": "pending-review",
+      "sources": [
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://www.districtvi.games/fr/map/c/random-events"
+      ]
+    },
+    {
+      "id": "enc-atv-rally",
+      "chapter": "2",
+      "priority": "encounter",
+      "status": "pending-review",
+      "sources": [
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://www.districtvi.games/fr/map/c/random-events"
+      ]
+    },
+    {
+      "id": "enc-caleb-tractor",
+      "chapter": "2",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters"
+      ]
+    },
+    {
+      "id": "enc-harper-dog",
+      "chapter": "2",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://www.districtvi.games/fr/map/c/random-events"
+      ]
+    },
+    {
+      "id": "enc-farm-wife",
+      "chapter": "2",
+      "priority": "encounter",
+      "status": "pending-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ]
+    },
+    {
+      "id": "c3-gil",
+      "chapter": "3",
+      "priority": "high",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
+        "https://game-checklists.com/gta6/guides/missables/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://www.vicecitytracker.com/unique-weapons",
+        "https://gta6gang.com/guides/gta6-missables.html"
+      ]
+    },
+    {
+      "id": "enc-hunters",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6pocket.com/en/random-events/"
+      ]
+    },
+    {
+      "id": "enc-dumpster",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/"
+      ]
+    },
+    {
+      "id": "enc-fox",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://gta6pocket.com/en/random-events/"
+      ]
+    },
+    {
+      "id": "enc-neighbors",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ]
+    },
+    {
+      "id": "enc-gene",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/"
+      ]
+    },
+    {
+      "id": "enc-passenger",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/"
+      ]
+    },
+    {
+      "id": "enc-burned",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/"
+      ]
+    },
+    {
+      "id": "enc-couch",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/"
+      ]
+    },
+    {
+      "id": "enc-tempesta",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6pocket.com/en/random-events/"
+      ]
+    },
+    {
+      "id": "enc-ghostship",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://exploregta6.com/locations/random-event"
+      ]
+    },
+    {
+      "id": "enc-sahara-delivery",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ]
+    },
+    {
+      "id": "enc-beach-grappler",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "pending-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ]
+    },
+    {
+      "id": "enc-bikini-robbery",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "pending-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ]
+    },
+    {
+      "id": "enc-sewer-voice",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "pending-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ]
+    },
+    {
+      "id": "enc-ai-ceo",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "pending-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ]
+    },
+    {
+      "id": "enc-jackson",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://gta6ops.com/guides/random-encounters/"
+      ]
+    },
+    {
+      "id": "enc-kitty-tail",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "pending-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ]
+    },
+    {
+      "id": "enc-cigarette-trick",
+      "chapter": "3",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://gtarocks.com/en/random-events"
+      ]
+    },
+    {
+      "id": "c4-shayna",
+      "chapter": "4",
+      "priority": "high",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+        "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
+        "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+        "https://gta6vcity.com/en/guides/gta6-missable-missions/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
+        "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
+        "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+      ]
+    },
+    {
+      "id": "pete-gun",
+      "chapter": "4",
+      "priority": "high",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/",
+        "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
+        "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://www.vicecitytracker.com/unique-weapons"
+      ]
+    },
+    {
+      "id": "final-savings",
+      "chapter": "5",
+      "priority": "normal",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+        "https://gta6gang.com/guides/gta6-endings.html",
+        "https://gta6.evergamer.com/what-happens-to-your-money-in-each-ending",
+        "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5",
+        "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/"
+      ]
+    },
+    {
+      "id": "post-penumbra",
+      "chapter": "6",
+      "priority": "normal",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gta6walk.com/fr/guides/voitures-secretes-emplacements/",
+        "https://cutscenewire.com/games/gta-6/secrets/gta-6-easter-eggs-and-secrets-list/"
+      ]
+    },
+    {
+      "id": "post-thrax",
+      "chapter": "6",
+      "priority": "normal",
+      "status": "targeted-review",
+      "sources": [
+        "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+      ]
+    },
+    {
+      "id": "enc-sal",
+      "chapter": "6",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ]
+    },
+    {
+      "id": "enc-beefslap",
+      "chapter": "6",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/"
+      ]
+    },
+    {
+      "id": "enc-iguana",
+      "chapter": "6",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/"
+      ]
+    },
+    {
+      "id": "enc-bear-protest",
+      "chapter": "6",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/"
+      ]
+    },
+    {
+      "id": "enc-cat-raid",
+      "chapter": "6",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/"
+      ]
+    },
+    {
+      "id": "enc-paleo",
+      "chapter": "6",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://www.gtabase.com/gta-6/map/?feature=random-event"
+      ]
+    },
+    {
+      "id": "enc-tourist-bear",
+      "chapter": "6",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://www.gtabase.com/gta-6/map/?feature=random-event"
+      ]
+    },
+    {
+      "id": "enc-prepper",
+      "chapter": "6",
+      "priority": "encounter",
+      "status": "pending-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ]
+    },
+    {
+      "id": "enc-barn",
+      "chapter": "6",
+      "priority": "encounter",
+      "status": "pending-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ]
+    },
+    {
+      "id": "enc-ghost-road",
+      "chapter": "6",
+      "priority": "encounter",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters",
+        "https://gtarocks.com/en/random-events"
+      ]
+    },
+    {
+      "id": "enc-self-driving",
+      "chapter": "6",
+      "priority": "encounter",
+      "status": "pending-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ]
+    },
+    {
+      "id": "enc-atm-request",
+      "chapter": "6",
+      "priority": "encounter",
+      "status": "pending-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ]
+    },
+    {
+      "id": "post-discovery-hidden-packages",
+      "chapter": "6",
+      "priority": "normal",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/"
+      ]
+    },
+    {
+      "id": "post-discovery-loot-boxes",
+      "chapter": "6",
+      "priority": "normal",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/"
+      ]
+    },
+    {
+      "id": "post-discovery-car-meets",
+      "chapter": "6",
+      "priority": "normal",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/"
+      ]
+    },
+    {
+      "id": "post-discovery-gym",
+      "chapter": "6",
+      "priority": "normal",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/"
+      ]
+    }
+  ]
+}
