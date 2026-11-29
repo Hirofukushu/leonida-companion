@@ -361,7 +361,18 @@
     },
     {
       "id": "ch1-profile",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-criminal-profile-explained/",
+          "https://www.gtabase.com/fr/articles/gta-6/profil-criminel-de-gta-6-explique-du-professionnel-au-psychopathe"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "ch1-save",
@@ -820,11 +831,31 @@
     },
     {
       "id": "c2-moses-sales",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c2-photos",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-creepy-photos-missing-persons-side-mission-in-gta-6-chapter-2"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c2-kyle1",
@@ -854,7 +885,17 @@
     },
     {
       "id": "c2-garage",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c2-moses-jobs",
@@ -950,7 +991,17 @@
     },
     {
       "id": "c2-choice",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "ch2-side",
@@ -976,15 +1027,47 @@
     },
     {
       "id": "c2-wyman-classics",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-transgressor-locations/",
+          "https://gta6univers.com/guides/voitures-classiques-wyman-gta-6-emplacements"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c2-kelly-map",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://www.gtavl.com/news/gta-6-chapter-2-missables/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c2-pool",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+          "https://gta.exputer.com/gta-6/guides/pool-opponents/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c2-bowling-extra",
@@ -996,11 +1079,33 @@
     },
     {
       "id": "c2-checkout-equipment",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 3,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
+          "https://game-checklists.com/gta6/guides/missables/",
+          "https://www.gta6walk.com/walkthrough/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c2-outfitters",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c3-welcome",
@@ -1364,7 +1469,18 @@
     },
     {
       "id": "c3-tool",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+          "https://atlasgta6.com/missions/meet-the-heders"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c3-richardson",
@@ -1438,7 +1554,18 @@
     },
     {
       "id": "c3-nextjob",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+          "https://gta6walk.com/walkthrough/errands-chapter-3/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "yago-race",
@@ -1450,15 +1577,49 @@
     },
     {
       "id": "c3-planning",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+          "https://gta6walk.com/walkthrough/errands-chapter-3/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c3-cargo",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 3,
+        "sources": [
+          "https://atlasgta6.com/missions/company-property",
+          "https://www.allthingsgta.com/missions/company-property/",
+          "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c3-safe-practice",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.leonidapayouts.com/missables/chapter-3/",
+          "https://www.gtabase.com/gta-6/missions/safe-word"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c3-safe-choice",
@@ -1614,7 +1775,17 @@
     },
     {
       "id": "c3-dunk",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c4-ocean",
@@ -1908,7 +2079,18 @@
     },
     {
       "id": "c4-freecar",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/",
+          "https://atlasgta6.com/fr-FR/missions/chapter-4"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c4-date",
@@ -1946,7 +2128,18 @@
     },
     {
       "id": "c4-felipe-gift",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
+          "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c4-eddie",
@@ -1958,23 +2151,78 @@
     },
     {
       "id": "c4-nate-choice",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://gtahubmap.com/fr/guides/missables/",
+          "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c4-remote",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://gta6pocket.com/en/magazines-books-comics/",
+          "https://game-checklists.com/gta6/magazines-books-comics-checklist/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify alternate locations and permanent availability.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c4-call-nate",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+          "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c4-nate-wait",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+          "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c4-rafa",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+          "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c4-shayna",
@@ -1987,7 +2235,18 @@
     },
     {
       "id": "c4-shayna-choice",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
+          "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c4-plans",
@@ -2037,7 +2296,17 @@
     },
     {
       "id": "c4-relation",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c4-pete1",
@@ -2190,7 +2459,18 @@
     },
     {
       "id": "c5-stealth",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/",
+          "https://gta6walk.com/walkthrough/bird-in-the-hand/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c5-baby-choice",
@@ -2221,27 +2501,100 @@
     },
     {
       "id": "final-prof-jason",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 3,
+        "sources": [
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+          "https://gta6gang.com/guides/gta6-endings.html",
+          "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "final-prof-lucia",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+          "https://gta6gang.com/guides/gta6-endings.html"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "final-relationship",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 3,
+        "sources": [
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+          "https://gta6gang.com/guides/gta6-endings.html",
+          "https://gta6.house/library/items/family-savings"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "final-savings",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 5,
+        "sources": [
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+          "https://gta6gang.com/guides/gta6-endings.html",
+          "https://gta6.evergamer.com/what-happens-to-your-money-in-each-ending",
+          "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5",
+          "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c5-balance",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 4,
+        "sources": [
+          "https://www.gta6.fr/guide/soluce-pay-abes-fee-chapitre-5.html",
+          "https://gta6central.fr/guides/gta-6-conseils-chapitre-5",
+          "https://gta6.evergamer.com/what-happens-to-your-money-in-each-ending",
+          "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c5-income",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://geekslands.fr/gta-6-chapitre-5-choses-a-faire/",
+          "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-5-liste/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "final-save",
@@ -2254,19 +2607,66 @@
     },
     {
       "id": "c5-choice1",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 3,
+        "sources": [
+          "https://gta6gang.com/guides/gta6-endings.html",
+          "https://www.gtabase.com/fr/gta-6/missions/chapitre-5-fin",
+          "https://atlasgta6.com/fr-FR/missions/protective-custody"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c5-choice2",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 3,
+        "sources": [
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings-end-of-the-road-swim-for-it-no-surrender/",
+          "https://gta6gang.com/guides/gta6-endings.html"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "c5-free-roam",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 3,
+        "sources": [
+          "https://www.theverge.com/entertainment/1043362/grand-theft-auto-6-ending",
+          "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough",
+          "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-5-liste/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "epilogue-check",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://dotesports.com/gta/guides/gta-6-free-roam-after-story",
+          "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "epilogue-save",
@@ -2290,7 +2690,18 @@
     },
     {
       "id": "epilogue-final",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://dotesports.com/gta/guides/gta-6-free-roam-after-story",
+          "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-strangers",
@@ -2327,7 +2738,17 @@
     },
     {
       "id": "post-events",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://www.gtabase.com/fr/gta-6/carte/?feature=random-event"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-vaults",
@@ -2341,47 +2762,168 @@
     },
     {
       "id": "post-ufo",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 4,
+        "sources": [
+          "https://gtaguide.fr/articles/gta-6-creatures-mysterieuses-liste-ou-les-trouver/",
+          "https://gameta.gg/gta6/guides/easter-eggs/",
+          "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+          "https://gtaguide.fr/articles/gta-6-ameliorations-permanentes-sante-focus-endurance-quetes/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-skunk",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://cutscenewire.com/games/gta-6/secrets/gta-6-easter-eggs-and-secrets-list/",
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-bunker",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://cutscenewire.com/games/gta-6/secrets/gta-6-easter-eggs-and-secrets-list/",
+          "https://gtaguide.fr/articles/gta-6-creatures-mysterieuses-liste-ou-les-trouver/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-tower",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://gta6bunker.com/easter-eggs/",
+          "https://maxwanted.com/gta-6-easter-eggs/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify alternate locations and permanent availability.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-easter",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://cutscenewire.com/games/gta-6/secrets/gta-6-easter-eggs-and-secrets-list/",
+          "https://team-mate.net/en/gta6/guides/secret-places/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-wyman",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.gta6walk.com/fr/guides/voitures-secretes-emplacements/",
+          "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-penumbra",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.gta6walk.com/fr/guides/voitures-secretes-emplacements/",
+          "https://cutscenewire.com/games/gta-6/secrets/gta-6-easter-eggs-and-secrets-list/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-thrax",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-ridgway",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://gtaguide.fr/articles/gta-6-vehicules-insolites-fun-ou-trouver-hydroglisseur-helico/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-standouts",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.gtabase.com/fr/gta-6/carte/?feature=standout-vehicle",
+          "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify alternate locations and permanent availability.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "epilogue-collections",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
+          "https://www.gtabase.com/gta-6/map/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify alternate locations and permanent availability.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-books",
@@ -2435,19 +2977,63 @@
     },
     {
       "id": "post-bottles",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.gtabase.com/gta-6/map/",
+          "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify alternate locations and permanent availability.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-watches",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.gtabase.com/gta-6/map/",
+          "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify alternate locations and permanent availability.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-couple",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/",
+          "https://www.gtabase.com/fr/gta-6/missions-secondaires/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-water",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.gtabase.com/fr/gta-6/missions-secondaires/",
+          "https://www.gtabase.com/gta-6/map/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-sports",
@@ -2460,7 +3046,20 @@
     },
     {
       "id": "post-fitness",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 4,
+        "sources": [
+          "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+          "https://www.gtabase.com/fr/gta-6/missions-secondaires/",
+          "https://allthings.how/gta-6-how-to-level-up-focus/",
+          "https://gtaguide.fr/articles/gta-6-ameliorations-permanentes-sante-focus-endurance-quetes/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-arcade",
@@ -2593,15 +3192,45 @@
     },
     {
       "id": "post-activity-basejump",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://allthings.how/gta-6-activities-list/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-activity-flight",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://allthings.how/gta-6-activities-list/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-activity-nightlife",
-      "status": "pending"
+      "status": "pending",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://allthings.how/gta-6-activities-list/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      }
     },
     {
       "id": "post-activity-race-rating",
