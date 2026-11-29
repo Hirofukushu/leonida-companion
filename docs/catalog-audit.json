@@ -794,10 +794,13 @@
         "https://www.powerpyx.com/gta-6-behind-on-payments-walkthrough/",
         "https://metaforge.app/gta-6/gta-6-chapter-2-missables-point-of-no-return",
         "https://www.vyceframes.com/en/guides/missables",
-        "https://heistplaybook.com/guides/gta-6-missables/"
+        "https://heistplaybook.com/guides/gta-6-missables/",
+        "https://game-checklists.com/gta6/guides/missables/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://www.taishgaming.com/news/gta-6-missables-guide"
       ],
-      "scope": "2026-11-29: multiple summaries cite VICE; no independent confirmation.",
-      "finding": "Si le collier a été acheté au chapitre 1, règle la note auprès de Linda avec Lucia pour le récupérer. Le montant initial rapporté est de 900 $ ; vérifie le montant affiché."
+      "scope": "2026-11-29: checked published passages; no gameplay verification; uncertainty retained.",
+      "finding": "Règle la note de Linda tôt si tu veux récupérer le collier acheté au chapitre 1. Les guides indiquent 900 $ au départ, 1 080 $ après les courses, puis une hausse après Slam Dunk."
     },
     {
       "id": "motel-mags",
@@ -844,10 +847,11 @@
         "https://oggo.gg/guides/gta-6-chapter-2-walkthrough-missions-missables-point-of-no-return",
         "https://gta6ops.com/collectibles/missable-collectibles/",
         "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return",
-        "https://gta-top.com/en/gta-6/missables"
+        "https://gta-top.com/en/gta-6/missables",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
       ],
-      "scope": "2026-11-29: retrieved source excerpts checked; exact conditions and source independence not guaranteed. Confidence retained.",
-      "finding": "Inspecte la machine à laver du motel avant le départ. GTA Top classe encore cette carte parmi les informations à source unique ; perte définitive non établie."
+      "scope": "2026-11-29: checked published passages; no gameplay verification; uncertainty retained.",
+      "finding": "Inspecte la machine à laver avant le départ du motel. VICE et Leonida Players signalent cette carte ; la possibilité de retrouver cet exemplaire ailleurs reste incertaine."
     },
     {
       "id": "c2-wyman",
@@ -1008,9 +1012,15 @@
       "id": "c2-billy1",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
+        "https://www.gta6walk.com/fr/soluce/chapitre-2/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://game-checklists.com/gta6/guides/missables/",
+        "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
       ],
-      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
+      "scope": "2026-11-29: checked published passages; no gameplay verification; uncertainty retained.",
+      "finding": "Découvre le Mud Club pendant le chapitre 2 par précaution. Des joueurs signalent des difficultés après la transition, mais les guides divergent sur la disponibilité ultérieure."
     },
     {
       "id": "c2-billy2",
@@ -1215,11 +1225,12 @@
         "note": "Existing references inventoried only; no external source verification performed in this pass."
       },
       "sources": [
-        "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/",
-        "https://game-checklists.com/gta6/guides/missables/"
+        "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
+        "https://game-checklists.com/gta6/guides/missables/",
+        "https://www.gta6walk.com/walkthrough/"
       ],
-      "finding": "Shotgun on bed after regaining Jason; permanent loss not established.",
-      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
+      "finding": "Vérifie le lit avant de quitter la chambre. Game Checklists classe le fusil comme signalement non confirmé ; aucune perte définitive établie.",
+      "scope": "2026-11-29: checked published passages; no gameplay verification; uncertainty retained."
     },
     {
       "id": "c2-outfitters",
@@ -1237,8 +1248,8 @@
       "sources": [
         "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
       ],
-      "finding": "Single guide reports Darknite Drifter $2400; no confirmed deadline.",
-      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
+      "finding": "Leonida Players indique un prix de 2 400 $ chez Gellhorn Outfitters. Vérifie le prix en jeu ; aucune échéance confirmée.",
+      "scope": "2026-11-29: checked published passages; no gameplay verification; uncertainty retained."
     },
     {
       "id": "c3-welcome",
