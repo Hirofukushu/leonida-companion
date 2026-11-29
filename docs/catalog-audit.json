@@ -4446,6 +4446,116 @@
       ],
       "scope": "2026-11-29: published guide excerpts; no gameplay validation.",
       "finding": "Le premier enregistrement gratuit auprès de Moses est rapporté par GTA Hub, qui cite GTABase. Vérifie le prix affiché avant de confirmer."
+    },
+    {
+      "id": "post-discovery-street-art",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/",
+        "https://gta6cut.com/guides/gta-6-collectibles",
+        "https://vicecityplaybook.com/guides/collectibles-and-activities/"
+      ],
+      "scope": "2026-11-29: GTABase map and published collection summaries consulted; totals of map pins are not game totals; no gameplay verification.",
+      "finding": "Repère les œuvres murales pendant tes déplacements. Les deux inventaires indiquent 112 œuvres."
+    },
+    {
+      "id": "post-discovery-murals",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/",
+        "https://gta6cut.com/guides/gta-6-collectibles",
+        "https://vicecityplaybook.com/guides/collectibles-and-activities/"
+      ],
+      "scope": "2026-11-29: GTABase map and published collection summaries consulted; totals of map pins are not game totals; no gameplay verification.",
+      "finding": "Cinq fresques distinctes sont recensées. Observe les bâtiments et utilise la carte si nécessaire."
+    },
+    {
+      "id": "post-discovery-no-flusher",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/",
+        "https://vicecityplaybook.com/guides/collectibles-and-activities/",
+        "https://maxwanted.com/gta-6-collectibles/"
+      ],
+      "scope": "2026-11-29: GTABase map and published collection summaries consulted; totals of map pins are not game totals; no gameplay verification.",
+      "finding": "Les tags constituent une piste d’exploration distincte. La carte et le guide divergent sur le total ; ne prends pas le nombre de points cartographiés pour un total définitif."
+    },
+    {
+      "id": "post-discovery-hidden-packages",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/"
+      ],
+      "scope": "2026-11-29: GTABase map and published collection summaries consulted; totals of map pins are not game totals; no gameplay verification.",
+      "finding": "Explore les recoins et utilise le filtre Hidden Package de la carte. Aucun total définitif retenu."
+    },
+    {
+      "id": "post-discovery-loot-boxes",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/"
+      ],
+      "scope": "2026-11-29: GTABase map and published collection summaries consulted; totals of map pins are not game totals; no gameplay verification.",
+      "finding": "La carte distingue les caisses jaunes et les conteneurs SCOOP. Explore-les selon tes envies, sans objectif de quantité."
+    },
+    {
+      "id": "post-discovery-car-meets",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/"
+      ],
+      "scope": "2026-11-29: GTABase map and published collection summaries consulted; totals of map pins are not game totals; no gameplay verification.",
+      "finding": "La carte répertorie des lieux de rassemblement automobile. Les horaires et conditions restent à vérifier."
+    },
+    {
+      "id": "post-discovery-fishing-species",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/",
+        "https://vicecityplaybook.com/guides/collectibles-and-activities/"
+      ],
+      "scope": "2026-11-29: GTABase map and published collection summaries consulted; totals of map pins are not game totals; no gameplay verification.",
+      "finding": "Le guide recense 35 espèces de poissons ; utilise les lieux de pêche cartographiés pour varier tes découvertes."
+    },
+    {
+      "id": "post-discovery-book-swaps",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/",
+        "https://gta6cut.com/guides/gta-6-collectibles",
+        "https://vicecityplaybook.com/guides/collectibles-and-activities/"
+      ],
+      "scope": "2026-11-29: GTABase map and published collection summaries consulted; totals of map pins are not game totals; no gameplay verification.",
+      "finding": "Sept échanges sont répertoriés. Ils complètent les lectures, sans constituer un objectif de platine obligatoire pour ton carnet."
+    },
+    {
+      "id": "post-discovery-bridge-flights",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/",
+        "https://vicecityplaybook.com/guides/collectibles-and-activities/"
+      ],
+      "scope": "2026-11-29: GTABase map and published collection summaries consulted; totals of map pins are not game totals; no gameplay verification.",
+      "finding": "Les inventaires recensent 202 passages sous les ponts, distincts des sauts et autres figures."
+    },
+    {
+      "id": "post-discovery-knife-flights",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/",
+        "https://vicecityplaybook.com/guides/collectibles-and-activities/"
+      ],
+      "scope": "2026-11-29: GTABase map and published collection summaries consulted; totals of map pins are not game totals; no gameplay verification.",
+      "finding": "Quarante figures sont recensées ; consulte les lieux sur la carte."
+    },
+    {
+      "id": "post-discovery-gym",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/"
+      ],
+      "scope": "2026-11-29: GTABase map and published collection summaries consulted; totals of map pins are not game totals; no gameplay verification.",
+      "finding": "Explore les salles de sport répertoriées sur la carte. Les effets précis de chaque exercice restent à vérifier."
     }
   ]
 }
