@@ -449,7 +449,9 @@ window.LEONIDA_DATA = [
             "kind": "urgent",
             "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/"
+              "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions"
             ],
             "availability": "missable",
             "hint": "Activité temporaire : à privilégier dès son apparition.",
@@ -465,7 +467,9 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/",
               "https://www.gta6walk.com/fr/soluce/get-shirleys-rum-scooter-soluce/",
               "https://gta6solutions.com/fr/wiki/soluce/recuperer-scooter-shirley/",
-              "https://gtavifrance.com/mission/1-get-shirley-s-rum.html"
+              "https://gtavifrance.com/mission/1-get-shirley-s-rum.html",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions"
             ],
             "availability": "missable",
             "hint": "PowerPyx indique une nouvelle interaction environ un jour après le premier service ; ce délai est indicatif.",
@@ -489,17 +493,17 @@ window.LEONIDA_DATA = [
           {
             "id": "cal-bar",
             "title": "Cal — Ring the Bell! (sortie au Rusty Anchor)",
-            "detail": "Surveiller l'invitation de Cal et privilégier cette sortie avant d'enchaîner les missions principales. La fenêtre exacte d'apparition est contradictoire selon les guides : ne pas considérer l'échéance comme certaine.",
+            "detail": "Invitation après Day Release, sur le trajet vers Swamped. Fais le détour avant de rencontrer Brian : échéance prudente, des joueurs rapportent une disponibilité plus tardive.",
             "kind": "urgent",
             "confidence": "check",
             "sources": [
-              "https://gta-top.com/en/gta-6/missables",
-              "https://www.gta6walk.com/fr/soluce/chapitre-1/",
-              "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide",
-              "https://www.gta6walk.com/walkthrough/"
+              "https://www.gtabase.com/gta-6/missions/ring-the-bell",
+              "https://heistbook.com/missions/ring-the-bell/",
+              "https://game-checklists.com/gta6/guides/missables/"
             ],
-            "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé.",
-            "solution": "Réponds dès le message de Cal ; plusieurs guides situent la limite au début de Swamped. Ne présume pas d’une seconde chance."
+            "hint": "Priorité dès le message de Cal.",
+            "solution": "Accepte de raccompagner Cal et termine le trajet. Refuser les boissons est possible. Aucun effet précis sur le profil criminel n’est établi. Les guides divergent sur le 100 % et la dernière occasion.",
+            "availability": "missable"
           }
         ]
       },
@@ -564,12 +568,10 @@ window.LEONIDA_DATA = [
             "kind": "story",
             "confidence": "crosschecked",
             "sources": [
-              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap",
-              "https://www.gamesradar.com/games/grand-theft-auto/gta-6-criminal-profiles/",
-              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-criminal-profile-honor-system-explained/",
-              "https://allthings.how/gta-6-criminal-profile-explained/"
+              "https://www.powerpyx.com/gta-6-criminal-profile-explained/",
+              "https://www.gtabase.com/fr/articles/gta-6/profil-criminel-de-gta-6-explique-du-professionnel-au-psychopathe"
             ],
-            "solution": "Consulte séparément le profil de Jason et de Lucia. Privilégie la discrétion et les options non létales proposées par le jeu. Les quatre premiers paliers sont réversibles ; le dernier est permanent."
+            "solution": "Les profils de Jason et Lucia sont séparés. Évite les agressions inutiles et privilégie la discrétion. Consulte le profil dans le menu après une décision ; aucun seuil numérique ni effet universel d’un choix narratif n’est confirmé."
           },
           {
             "id": "ch1-save",
@@ -658,15 +660,17 @@ window.LEONIDA_DATA = [
           {
             "id": "ch1-cal-fishing",
             "title": "Cal — sortie de pêche",
-            "detail": "Une activité de pêche avec Cal est mentionnée dans les guides, mais elle n'est pas établie comme manquable en chapitre 1. À faire selon ton envie, sans urgence artificielle.",
+            "detail": "Défi proposé par Cal après Feng Shui. GTABase indique qu’il reste actif après le chapitre 1, contrairement à GTADB.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
+              "https://www.gtabase.com/gta-6/missions/catch-a-bigger-fish",
+              "https://gtadb.gg/missions/missable/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
             ],
-            "confidence": "sourced",
+            "confidence": "check",
             "availability": "temporary",
-            "hint": "Cette activité peut attendre.",
-            "solution": "Les activités de pêche de Cal redeviennent disponibles plus tard selon le guide."
+            "hint": "À faire dès le message si tu veux éviter tout risque.",
+            "solution": "Rejoins la zone de pêche indiquée et relève le défi. Gain de Focus et trophée associé ; échéance définitive non confirmée."
           }
         ]
       },
@@ -876,13 +880,14 @@ window.LEONIDA_DATA = [
             "safeTitle": "Mission facultative de recherche",
             "kind": "general",
             "confidence": "sourced",
-            "detail": "Mission distincte de Donnie’s Lost Drugs.",
-            "hint": "Surveille les appels après Terre à Terre.",
-            "solution": "Avec Jason, après l'appel de Brian ou Donnie, explore les quatre zones de recherche indiquées dans les marais et récupère les colis en suivant les signaux sonores, puis rapporte-les à la caravane de Donnie. La fenêtre exacte de disparition reste à vérifier.",
+            "detail": "Appel après Down to Earth. Priorité avant Clear Skies pour conserver la meilleure option de vente ; disparition de la mission elle-même non établie.",
+            "hint": "Traite les quatre zones dès l’appel.",
+            "solution": "Suis les marqueurs et rapporte les colis à un receleur disponible. Aucun effet chiffré sur l’alignement confirmé.",
             "sources": [
               "https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough/",
               "https://www.gtabase.com/gta-6/missions/find-the-lost-drugs"
-            ]
+            ],
+            "availability": "temporary"
           },
           {
             "id": "ch1-kirk-start",
@@ -2234,12 +2239,14 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Dès que l'icône de sablier apparaît, donne la priorité à cette course.",
             "hint": "Dès que l'icône de sablier apparaît, donne la priorité à cette course.",
-            "solution": "Réponds dès l’apparition du sablier ; la durée exacte n’est pas établie.",
+            "solution": "Priorité dès le sablier. La durée exacte et l’effet sur le profil criminel ne sont pas établis. Ne considère pas la fin du chapitre comme une garantie de disponibilité.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://game-checklists.com/gta6/guides/missables/",
-              "https://gta6vcity.com/en/guides/gta6-missable-missions/"
+              "https://gta6vcity.com/en/guides/gta6-missable-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions"
             ],
             "availability": "missable"
           },
@@ -3115,13 +3122,15 @@ window.LEONIDA_DATA = [
             "title": "This is a Free Call From… — invitation à durée limitée",
             "detail": "Avec Lucia, donne la priorité au sablier dès son apparition.",
             "hint": "Avec Lucia, donne la priorité au sablier dès son apparition.",
-            "solution": "Réponds dès le sablier avec Lucia. Certains guides signalent une apparition dès le chapitre 3.",
+            "solution": "Priorité dès le sablier. La durée exacte et l’effet sur le profil criminel ne sont pas établis. Ne considère pas la fin du chapitre comme une garantie de disponibilité.",
             "kind": "urgent",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
               "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
-              "https://gta6vcity.com/en/guides/gta6-missable-missions/"
+              "https://gta6vcity.com/en/guides/gta6-missable-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions"
             ],
             "confidence": "sourced",
             "availability": "missable"
