@@ -26,10 +26,7 @@ Le nombre de sites ne suffit pas : vérifier les pages, leur date, leur provenan
 ## Livraison
 Lots cohérents, tests sur le dernier commit, conservation des sauvegardes, anti-spoiler, traçabilité des décisions. Les tests de code ne certifient pas les faits du jeu. Ne pas attendre la phase 0.5 pour corriger une régression critique.
 
-## Exploration : périmètre et preuves (29 novembre 2026)
-- Rockstar confirme la sortie et le guide IGN : https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available
-- https://www.gta6everything.com/guides/gta-6-side-missions-and-random-events distingue les observations de presse d'un inventaire officiel inexistant dans les sources consultées.
-- https://gta6ops.com/guides/random-encounters/ fournit des descriptions concrètes, mais leur provenance indépendante reste à établir.
-- https://fansgta.com/en/guides/gta-6-open-world-encounters-choices/ attribue l'exemple du personnage dans le conteneur à IGN.
-- Prioriser les rencontres narratives distinctes ; ne pas promettre un pourcentage de couverture du monde. Aucun chiffre global certifié.
-- Les sources antérieures non relues restent à vérifier.
+## Exploration : périmètre et preuves
+- Les URL historiques constituent des pistes, non une preuve de consultation. Les affirmations de consultation antérieures ne sont pas certifiées par cette version.
+- Prioriser les rencontres narratives distinctes ; aucun chiffre global de couverture certifié.
+- Les repères sans chapitre établi restent conservateurs ; risque de découverte tardive.
