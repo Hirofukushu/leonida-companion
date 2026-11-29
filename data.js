@@ -1593,7 +1593,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Accepter la proposition permet de voir davantage de scènes.",
             "hint": "Accepter la proposition permet de voir davantage de scènes.",
-            "solution": "Selon PowerPyx, accepter d'aider donne une séquence et un achat de vêtements supplémentaires. Refuser raccourcit la mission. Le résultat principal est identique ; aucun bonus Professionnel n'est établi.",
+            "solution": "Selon PowerPyx, accepter d'aider donne une séquence et un achat de vêtements supplémentaires. Refuser raccourcit la mission. Le résultat principal est identique ; un guide rapporte des effets sur le profil et la relation, mais le gain exact de profil Professionnel reste à confirmer.",
             "sources": [
               "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/"
             ]
@@ -4076,7 +4076,7 @@ window.LEONIDA_DATA = [
             "title": "Véhicule remarquable — Thrax",
             "detail": "Consulte les demandes de véhicules et les résidences de Starfish Island.",
             "hint": "Consulte les demandes de véhicules et les résidences de Starfish Island.",
-            "solution": "Un guide situe des variantes du Thrax dans la demande de Randy sur Dalton Island et à une résidence de Starfish Island. Ne suppose pas que les deux variantes ou occasions sont interchangeables.",
+            "solution": "Distingue le véhicule à livrer pour Randy de la variante conservable de Starfish Island. Plusieurs guides décrivent une piste facultative de dix tags No Flusher à Vice Beach ; suis-la si tu souhaites découvrir cette histoire cachée.",
             "kind": "unique",
             "confidence": "check",
             "sources": [
