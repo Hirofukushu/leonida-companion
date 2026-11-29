@@ -1587,7 +1587,7 @@
     },
     {
       "id": "c3-nextjob",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -1598,7 +1598,13 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "scope": "Direct search excerpts reviewed; source independence not established.",
+      "sources": [
+        "https://www.gta6walk.com/walkthrough/errands-chapter-3/",
+        "https://padcodes.com/gta-6/guides/story/chapter-3-walkthrough/"
+      ],
+      "finding": "Waiting task after Credit Check; about one game day reported, not guaranteed."
     },
     {
       "id": "yago-race",
@@ -1610,7 +1616,7 @@
     },
     {
       "id": "c3-planning",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -1621,7 +1627,14 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "scope": "Direct search excerpts reviewed; source independence not established.",
+      "sources": [
+        "https://gtafieldguide.com/missions/chapter-3/heist-planning/",
+        "https://atlasgta6.com/missions/heist-planning",
+        "https://www.gta6walk.com/walkthrough/errands-chapter-3/"
+      ],
+      "finding": "Tracker, not playable mission; no marker; completion timing differs by guide."
     },
     {
       "id": "c3-cargo",
