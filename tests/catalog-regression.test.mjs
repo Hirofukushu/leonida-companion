@@ -42,3 +42,12 @@ test('encounter inventory has stable IDs and indicative anchors',()=>{const t=w.
 test('milestone inventory retains audit coverage and provisional encounters',()=>{const audit=JSON.parse(readFileSync(new URL('../docs/catalog-audit.json',import.meta.url),'utf8'));assert.equal(new Set(audit.entries.map(e=>e.id)).size,all.length);for(const i of all){assert.ok(audit.entries.some(e=>e.id===i.id),i.id);if(i.encounterType)assert.notEqual(i.availability,'missable');}assert.ok(all.length>=363);assert.ok(all.filter(i=>i.encounterType).length>=30);});
 
 test('expanded encounter audit stays optional and has multiple references',()=>{const entries=chapters.flatMap(c=>c.groups.filter(g=>g.title==='Rencontres spontanées — audit élargi').flatMap(g=>g.items));assert.equal(entries.length,18);for(const i of entries){assert.equal(i.confidence,'check');assert.ok(new Set(i.sources).size>=2);assert.equal(i.availability,undefined);}});
+
+test('backup strips future mission declarations and invalid journal mission references',()=>{
+ const source=readFileSync(new URL('../backup-core.js',import.meta.url),'utf8');
+ const window={};new Function('window',source)(window);
+ const DATA=[{id:'1'},{id:'2'}],missionRoutes=ch=>ch==='1'?[{id:'a'}]:ch==='2'?[{id:'b'}]:[];
+ const env={DATA,missionRoutes,all:[{id:'a'},{id:'b'}],profileNames:{},cleanProfiles:()=>({}),cleanRelationship:()=>[],cleanFinances:()=>({}),cleanJournal:v=>v||[],cleanAppearance:v=>v,appearance:{}};
+ const result=window.LEONIDA_BACKUP.validateBackup({format:'leonida-companion',version:1,checked:{a:true},progressChapter:'1',currentMission:{'1':'a','2':'b'},lastMission:{'2':'b'},journal:[{chapter:'1',mission:'b'},{chapter:'1',mission:'a'}]},env);
+ assert.deepEqual(result.currentMission,{'1':'a'});assert.deepEqual(result.lastMission,{});assert.equal(result.journal[0].mission,null);assert.equal(result.journal[1].mission,'a');assert.equal(result.checked.a,true);
+});
