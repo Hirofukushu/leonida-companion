@@ -4267,8 +4267,8 @@
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://www.gtabase.com/gta-6/map/?feature=random-event"
       ],
-      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
-      "finding": "Écoute le personnage et accepte la course si elle est proposée."
+      "scope": "2026-11-29: GTA Scoop article body inspected; secondary references not independently verified. Provisional confidence retained.",
+      "finding": "Une course à pied sur Mount Kalaga est rapportée par un guide communautaire. Aucun gain ni horaire obligatoire établi."
     },
     {
       "id": "enc-tourist-bear",
@@ -4277,8 +4277,8 @@
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://www.gtabase.com/gta-6/map/?feature=random-event"
       ],
-      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
-      "finding": "Aide le touriste si la scène apparaît ; plusieurs emplacements sont rapportés."
+      "scope": "2026-11-29: GTA Scoop article body inspected; secondary references not independently verified. Provisional confidence retained.",
+      "finding": "Une rencontre avec un touriste près de la mine MacAlister est rapportée ; d’autres observations existent sur des routes rurales. Récompense et emplacement non garantis."
     },
     {
       "id": "enc-sahara-delivery",
@@ -4311,8 +4311,8 @@
         "https://gtarocks.com/en/random-events",
         "https://maps.tildrix.dev/en/gta-6/random-events?l=1"
       ],
-      "scope": "2026-11-29: retrieved source excerpts checked; maps may share data, no independent gameplay confirmation. Confidence remains provisional.",
-      "finding": "Un passant peut proposer un tour avec une cigarette, notamment à Key Lento. La piste de planque à Vice City pourrait être une rencontre distincte ; ne pas les confondre."
+      "scope": "2026-11-29: GTA Scoop article body inspected; secondary references not independently verified. Provisional confidence retained.",
+      "finding": "Distingue le passant de La Perle, qui indique une planque, de celui qui évoque un studio après les activités de Tyrone. Les déclencheurs restent incertains."
     },
     {
       "id": "enc-kolt-ambush",
@@ -4403,8 +4403,8 @@
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
-      "finding": "Une conversation peut se poursuivre à un autre endroit."
+      "scope": "2026-11-29: GTA Scoop article body inspected; secondary references not independently verified. Provisional confidence retained.",
+      "finding": "Deux inventaires communautaires signalent une conversation près d’une bouche d’égout, puis une seconde rencontre. Aucun emplacement exact ni récompense établis."
     },
     {
       "id": "enc-ai-ceo",
@@ -4444,8 +4444,8 @@
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
-      "finding": "Un occupant propose des défis facultatifs."
+      "scope": "2026-11-29: GTA Scoop article body inspected; secondary references not independently verified. Provisional confidence retained.",
+      "finding": "Piste communautaire non confirmée : une visite du bunker pourrait être suivie d’une invitation différée. Un effet négatif sur le couple est rapporté si tu entres seul ; ne le considère pas comme établi."
     },
     {
       "id": "enc-barn",
@@ -4454,8 +4454,8 @@
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
-      "finding": "Une personne retenue demande de l'aide."
+      "scope": "2026-11-29: GTA Scoop article body inspected; secondary references not independently verified. Provisional confidence retained.",
+      "finding": "Signalement communautaire non confirmé : une personne appelle à l’aide dans une grange. Une récompense est évoquée, sans localisation exacte."
     },
     {
       "id": "enc-ghost-road",
@@ -4466,18 +4466,18 @@
         "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters",
         "https://gtarocks.com/en/random-events"
       ],
-      "scope": "2026-11-29: Tracker and GTA Rocks place it in Lummox County; exact conditions uncertain.",
-      "finding": "Une apparition nocturne est rapportée sur cette route. Les heures et conditions exactes ne sont pas garanties."
+      "scope": "2026-11-29: GTA Scoop article body inspected; secondary references not independently verified. Provisional confidence retained.",
+      "finding": "Une apparition sur Sassafrass Road est décrite par GTA Scoop, qui cite Game Rant. Le guide indique une conduite lente en solo entre 1 h et 4 h ; aucun gain matériel."
     },
     {
       "id": "enc-self-driving",
-      "status": "pending-review",
+      "status": "targeted-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
-      "finding": "Le système antivol peut prendre le contrôle du véhicule."
+      "scope": "2026-11-29: GTA Scoop article body inspected; secondary references not independently verified. Provisional confidence retained.",
+      "finding": "Un véhicule électrique peut se verrouiller et se diriger vers la police. Signalé dès le chapitre 3 avec Lucia après obtention du cloneur de clés ; pas limité à Mount Kalaga."
     },
     {
       "id": "enc-atm-request",
