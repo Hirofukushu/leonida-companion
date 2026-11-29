@@ -478,17 +478,20 @@ window.LEONIDA_DATA = [
           {
             "id": "down-meditate",
             "title": "Méditer avec Lucia — chapitre 1",
-            "detail": "Après Terre à Terre, surveille Lucia dans la cuisine de la maison de Jason le matin. Accepte sa proposition et rejoins-la sur la terrasse. L'interaction de ce chapitre est unique, mais une initiation de remplacement existe plus tard. Le moment précis peut varier.",
+            "detail": "Surveille les invitations matinales après Terre à Terre. Scène exclusive au chapitre, facultative pour les trophées et le 100 %.",
             "kind": "relation",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
               "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/",
-              "https://completegta6.com/collectibles/gta-6-meditation-spots-locations-missable/"
+              "https://completegta6.com/collectibles/gta-6-meditation-spots-locations-missable/",
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+              "https://www.powerpyx.com/gta-6-all-meditation-spot-locations",
+              "https://gta6.evergamer.com/missables"
             ],
             "availability": "missable",
             "hint": "Surveille les invitations matinales au domicile.",
-            "solution": "Après Terre à Terre, suis Lucia sur la terrasse et accepte la méditation. Le moment exact peut varier. Les guides divergent sur la nécessité de cette séance pour le trophée ; fais-la par précaution."
+            "solution": "Cette scène unique reste intéressante pour le couple. PowerPyx confirme désormais qu’elle n’est nécessaire ni au trophée de méditation ni au 100 %. Le moment de déclenchement varie."
           },
           {
             "id": "cal-bar",
@@ -549,12 +552,14 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/",
-              "https://www.actugaming.net/soluce-bye-bye-don-gta-6-834724/"
+              "https://www.actugaming.net/soluce-bye-bye-don-gta-6-834724/",
+              "https://www.gta6walk.com/collectibles/missables/",
+              "https://completegta6.com/weapons/gta-6-unique-weapons-free-locations/"
             ],
             "availability": "missable",
             "safeTitle": "Équipement unique à récupérer",
             "hint": "Inspecte le coffre du véhicule avant de terminer l'objectif.",
-            "solution": "Dans le coffre de la voiture de Donnie, récupère la variante Donnie’s H&L .38 avant de détruire le véhicule. Ce guide indique qu'elle est définitivement manquable."
+            "solution": "Inspecte le coffre du véhicule avant sa destruction. La variante est définitivement manquable selon les guides concordants ; elle n’est pas requise pour le 100 %."
           }
         ]
       },
@@ -1152,12 +1157,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Explore la réception.",
             "hint": "Explore la réception.",
-            "solution": "Lis les deux exemplaires à la réception et à la cafétéria avant le départ. Des exemplaires alternatifs existent selon PowerPyx.",
+            "solution": "Lis Help Me Help You Help Me à la réception avant le départ. Wizard Wang est suivi dans une fiche distincte.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-2-liste/",
               "https://warppipes.com/fr/gta-6/magazines-books-comics/mag-help-me-help-you-help-me",
               "https://gta6ops.com/collectibles/missable-collectibles/",
-              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+              "https://www.gta6walk.com/activities/magazines-books-comics/"
             ]
           },
           {
@@ -1183,7 +1189,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte la cuisine commune.",
             "hint": "Inspecte la cuisine commune.",
-            "solution": "Inspecte le réfrigérateur et les sanitaires du bureau avant le départ. Deux cartes sont signalées sans autre emplacement confirmé ; la troisième fait l’objet de divergences. Le 100 % reste possible.",
+            "solution": "Inspecte le réfrigérateur de la cuisine pour Victor Maravilla. La carte des sanitaires est suivie séparément. Ces emplacements ferment au départ, sans bloquer le 100 %.",
             "sources": [
               "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
               "https://www.gta6walk.com/collectibles/missables/",
@@ -1580,10 +1586,11 @@ window.LEONIDA_DATA = [
             "title": "Kingpin Bowling — équipement facultatif",
             "detail": "Explore les pièces accessibles pendant cette activité.",
             "hint": "Explore les pièces accessibles pendant cette activité.",
-            "solution": "Un guide situe un équipement près du billard au nord-est et une montre dans une pièce au sud-est. La variante et son caractère exclusif restent à vérifier.",
+            "solution": "Inspecte les objets signalés lors de la visite. Le braquage peut revenir après un délai prolongé ; l’exclusivité de cet équipement précis reste non confirmée.",
             "kind": "unique",
             "sources": [
-              "https://gtahubmap.com/en/guides/missables/"
+              "https://gtahubmap.com/en/guides/missables/",
+              "https://nextlevelguides.app/gta-6/missables/"
             ],
             "confidence": "check"
           },
@@ -2006,7 +2013,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte les objets et l’ordinateur dans la chambre.",
             "hint": "Inspecte les objets et l’ordinateur dans la chambre.",
-            "solution": "Termine la récupération avant The Cartel Heist. Les guides signalent que le code peut cesser de fonctionner au chapitre suivant.",
+            "solution": "Sur le portable, sélectionne Muffins, Queen puis 15. Lis le message et utilise le code 92665 au garage indiqué. Termine avant la transition par précaution.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-laptop-password-aunties-place-la-perle/",
               "https://www.gamesradar.com/games/grand-theft-auto/gta-6-growler-pink-porsche/",
@@ -2327,11 +2334,13 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Inspecte les objets accessibles avant de terminer.",
             "hint": "Inspecte les objets accessibles avant de terminer.",
-            "solution": "Inspecte le coffre d’entraînement pendant Safe Word ; vérifie la variante dans ton inventaire.",
+            "solution": "Ouvre le coffre d’entraînement facultatif avant de terminer la mission. Plusieurs guides signalent la variante Gil’s Kalinga .50 ; sa disponibilité ultérieure reste à vérifier.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://game-checklists.com/gta6/guides/missables/",
-              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://www.vicecitytracker.com/unique-weapons",
+              "https://gta6gang.com/guides/gta6-missables.html"
             ]
           },
           {
@@ -2341,11 +2350,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte le sol dans la pièce des photos avant de partir.",
             "hint": "Inspecte le sol dans la pièce des photos avant de partir.",
-            "solution": "Inspecte le sol de la salle photo pendant The Missing Link avant de poursuivre.",
+            "solution": "Reviens dans la salle photo après le premier affrontement et récupère la variante au sol avant de poursuivre. Les guides divergent sur l’orthographe de son nom.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-soluce-mission-the-missing-link/",
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
-              "https://gta6ops.com/collectibles/missable-collectibles/"
+              "https://gta6ops.com/collectibles/missable-collectibles/",
+              "https://www.vicecitytracker.com/unique-weapons",
+              "https://gta6wiki.eu/guides/gta-6-unique-weapon-locations/"
             ],
             "availability": "missable"
           },
@@ -3186,11 +3197,14 @@ window.LEONIDA_DATA = [
             "title": "Équipement particulier à récupérer",
             "detail": "Inspecte les objets accessibles avant de rejoindre le véhicule de départ.",
             "hint": "Inspecte les objets accessibles avant de rejoindre le véhicule de départ.",
-            "solution": "Plusieurs guides signalent une variante unique au sol pendant la dernière séquence avec Jason. Vérifie l'indication de ramassage avant de quitter la zone.",
+            "solution": "Récupère la variante au sol pendant la défense d’Andrea, avant de rejoindre le véhicule. Sa disponibilité ultérieure n’est pas établie.",
             "kind": "unique",
             "sources": [
               "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
-              "https://gtahubmap.com/fr/guides/missables/"
+              "https://gtahubmap.com/fr/guides/missables/",
+              "https://gta6ops.com/collectibles/missable-collectibles/",
+              "https://www.vicecitytracker.com/unique-weapons",
+              "https://gta6wiki.eu/guides/gta-6-unique-weapon-locations/"
             ],
             "confidence": "sourced",
             "availability": "missable"
@@ -3266,15 +3280,16 @@ window.LEONIDA_DATA = [
             "title": "Pilot Pete — équipement unique",
             "detail": "Inspecte l'arrière du hangar au premier rendez-vous.",
             "hint": "Inspecte l'arrière du hangar au premier rendez-vous.",
-            "solution": "Inspecte la pièce arrière du hangar pendant Passing the Torch.",
+            "solution": "Inspecte le hangar pendant la mission indiquée. La variante est signalée comme manquable par certains guides ; aucune seconde occasion n’est établie.",
             "kind": "unique",
             "sources": [
               "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/",
               "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
               "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
-              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://www.vicecitytracker.com/unique-weapons"
             ],
-            "confidence": "sourced",
+            "confidence": "check",
             "availability": "missable"
           },
           {
@@ -4168,12 +4183,13 @@ window.LEONIDA_DATA = [
             "title": "Progression officielle (facultatif)",
             "detail": "Consulte les objectifs du jeu seulement si tu en as envie.",
             "hint": "Consulte les objectifs du jeu seulement si tu en as envie.",
-            "solution": "Les objets perdus ne bloquent pas nécessairement le 100 % : les seuils de collection sont inférieurs aux totaux disponibles.",
+            "solution": "PowerPyx confirme que tous les objectifs du 100 % et les trophées restent réalisables après l’histoire. Cela ne garantit pas la récupération de chaque objet ou scène unique.",
             "kind": "general",
             "confidence": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
-              "https://gta6ops.com/collectibles/missable-collectibles/"
+              "https://gta6ops.com/collectibles/missable-collectibles/",
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
             ]
           }
         ]

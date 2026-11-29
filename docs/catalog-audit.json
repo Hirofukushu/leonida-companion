@@ -1,0 +1,1297 @@
+{
+  "date": "2026-11-29",
+  "scope": "Current pass only. Pending means not verified in this pass, not necessarily incorrect.",
+  "entries": [
+    {
+      "id": "prologue-sauvegarde",
+      "status": "pending"
+    },
+    {
+      "id": "route-gear-up",
+      "status": "pending"
+    },
+    {
+      "id": "route-just-scratch",
+      "status": "pending"
+    },
+    {
+      "id": "route-lab-fees",
+      "status": "pending"
+    },
+    {
+      "id": "route-unwanted",
+      "status": "pending"
+    },
+    {
+      "id": "route-pipework",
+      "status": "pending"
+    },
+    {
+      "id": "route-arnold",
+      "status": "pending"
+    },
+    {
+      "id": "route-island",
+      "status": "pending"
+    },
+    {
+      "id": "route-feng",
+      "status": "pending"
+    },
+    {
+      "id": "route-coming",
+      "status": "pending"
+    },
+    {
+      "id": "route-buck",
+      "status": "pending"
+    },
+    {
+      "id": "route-clean",
+      "status": "pending"
+    },
+    {
+      "id": "route-earth",
+      "status": "pending"
+    },
+    {
+      "id": "route-clear",
+      "status": "pending"
+    },
+    {
+      "id": "route-building",
+      "status": "pending"
+    },
+    {
+      "id": "route-release",
+      "status": "pending"
+    },
+    {
+      "id": "route-swamped",
+      "status": "pending"
+    },
+    {
+      "id": "route-dongone",
+      "status": "pending"
+    },
+    {
+      "id": "route-recalibration",
+      "status": "pending"
+    },
+    {
+      "id": "route-tourist",
+      "status": "pending"
+    },
+    {
+      "id": "route-home",
+      "status": "pending"
+    },
+    {
+      "id": "route-discharge",
+      "status": "pending"
+    },
+    {
+      "id": "brian-spare",
+      "status": "pending"
+    },
+    {
+      "id": "gone-fishing",
+      "status": "pending"
+    },
+    {
+      "id": "ashes",
+      "status": "pending"
+    },
+    {
+      "id": "lethal",
+      "status": "pending"
+    },
+    {
+      "id": "orca",
+      "status": "pending"
+    },
+    {
+      "id": "offhook",
+      "status": "pending"
+    },
+    {
+      "id": "bodycopy",
+      "status": "pending"
+    },
+    {
+      "id": "shirley-rum",
+      "status": "pending"
+    },
+    {
+      "id": "shirley-scoot",
+      "status": "pending"
+    },
+    {
+      "id": "down-meditate",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+        "https://www.powerpyx.com/gta-6-all-meditation-spot-locations",
+        "https://gta6.evergamer.com/missables"
+      ],
+      "scope": "solution only; other claims not fully verified"
+    },
+    {
+      "id": "cal-bar",
+      "status": "pending"
+    },
+    {
+      "id": "lucia-glasses",
+      "status": "pending"
+    },
+    {
+      "id": "donnie-glasses",
+      "status": "pending"
+    },
+    {
+      "id": "donnie-revolver",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gta6walk.com/collectibles/missables/",
+        "https://completegta6.com/weapons/gta-6-unique-weapons-free-locations/"
+      ],
+      "scope": "solution only; other claims not fully verified"
+    },
+    {
+      "id": "ch1-profile",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-save",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-shirley-check",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-donnie-bag",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-donnie-choice",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-lostdrugs",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-kenton",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-cal-fishing",
+      "status": "pending"
+    },
+    {
+      "id": "new-scan",
+      "status": "pending"
+    },
+    {
+      "id": "new-animals",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-groceries",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-flowers",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-necklace",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-haircut",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-clothes",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-clockout",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-deposit",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-savefuture",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-fishing-cash",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-mandy-cigar",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-transition-finances",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-find-lost-drugs",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-kirk-start",
+      "status": "pending"
+    },
+    {
+      "id": "ch1-kirk-effigies",
+      "status": "pending"
+    },
+    {
+      "id": "c2-bag",
+      "status": "pending"
+    },
+    {
+      "id": "c2-care",
+      "status": "pending"
+    },
+    {
+      "id": "c2-moved",
+      "status": "pending"
+    },
+    {
+      "id": "c2-girls",
+      "status": "pending"
+    },
+    {
+      "id": "c2-moses",
+      "status": "pending"
+    },
+    {
+      "id": "c2-supplier",
+      "status": "pending"
+    },
+    {
+      "id": "c2-ambulance",
+      "status": "pending"
+    },
+    {
+      "id": "c2-slam",
+      "status": "pending"
+    },
+    {
+      "id": "c2-driver",
+      "status": "pending"
+    },
+    {
+      "id": "c2-breakfast",
+      "status": "pending"
+    },
+    {
+      "id": "c2-coffee",
+      "status": "pending"
+    },
+    {
+      "id": "c2-afternoon",
+      "status": "pending"
+    },
+    {
+      "id": "c2-checkout",
+      "status": "pending"
+    },
+    {
+      "id": "c2-rent-intro",
+      "status": "pending"
+    },
+    {
+      "id": "c2-rent",
+      "status": "pending"
+    },
+    {
+      "id": "motel-mags",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gta6walk.com/activities/magazines-books-comics/",
+        "https://gta6ops.com/collectibles/missable-collectibles/"
+      ],
+      "scope": "solution only; other claims not fully verified"
+    },
+    {
+      "id": "c2-wizard",
+      "status": "pending"
+    },
+    {
+      "id": "motel-cards",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gta6walk.com/collectibles/missables/",
+        "https://gta6ops.com/collectibles/missable-collectibles/"
+      ],
+      "scope": "solution only; other claims not fully verified"
+    },
+    {
+      "id": "c2-vicki",
+      "status": "pending"
+    },
+    {
+      "id": "c2-bryson",
+      "status": "pending"
+    },
+    {
+      "id": "c2-wyman",
+      "status": "pending"
+    },
+    {
+      "id": "c2-defuse",
+      "status": "pending"
+    },
+    {
+      "id": "c2-gun",
+      "status": "pending"
+    },
+    {
+      "id": "c2-look",
+      "status": "pending"
+    },
+    {
+      "id": "c2-howlook",
+      "status": "pending"
+    },
+    {
+      "id": "c2-moses-sales",
+      "status": "pending"
+    },
+    {
+      "id": "c2-photos",
+      "status": "pending"
+    },
+    {
+      "id": "c2-kyle1",
+      "status": "pending"
+    },
+    {
+      "id": "c2-kyle2",
+      "status": "pending"
+    },
+    {
+      "id": "c2-dunk",
+      "status": "pending"
+    },
+    {
+      "id": "c2-garage",
+      "status": "pending"
+    },
+    {
+      "id": "c2-moses-jobs",
+      "status": "pending"
+    },
+    {
+      "id": "c2-moses-gift",
+      "status": "pending"
+    },
+    {
+      "id": "c2-billy1",
+      "status": "pending"
+    },
+    {
+      "id": "c2-billy2",
+      "status": "pending"
+    },
+    {
+      "id": "c2-avery",
+      "status": "pending"
+    },
+    {
+      "id": "c2-bowling",
+      "status": "pending"
+    },
+    {
+      "id": "c2-impound",
+      "status": "pending"
+    },
+    {
+      "id": "c2-budget",
+      "status": "pending"
+    },
+    {
+      "id": "c2-bret",
+      "status": "pending"
+    },
+    {
+      "id": "c2-hunt",
+      "status": "pending"
+    },
+    {
+      "id": "c2-kirk",
+      "status": "pending"
+    },
+    {
+      "id": "c2-choice",
+      "status": "pending"
+    },
+    {
+      "id": "ch2-side",
+      "status": "pending"
+    },
+    {
+      "id": "ch2-save",
+      "status": "pending"
+    },
+    {
+      "id": "c2-wyman-classics",
+      "status": "pending"
+    },
+    {
+      "id": "c2-kelly-map",
+      "status": "pending"
+    },
+    {
+      "id": "c2-pool",
+      "status": "pending"
+    },
+    {
+      "id": "c2-bowling-extra",
+      "status": "targeted-review",
+      "sources": [
+        "https://nextlevelguides.app/gta-6/missables/"
+      ],
+      "scope": "solution only; other claims not fully verified"
+    },
+    {
+      "id": "c2-checkout-equipment",
+      "status": "pending"
+    },
+    {
+      "id": "c2-outfitters",
+      "status": "pending"
+    },
+    {
+      "id": "c3-welcome",
+      "status": "pending"
+    },
+    {
+      "id": "c3-dealer",
+      "status": "pending"
+    },
+    {
+      "id": "c3-antique",
+      "status": "pending"
+    },
+    {
+      "id": "c3-mia",
+      "status": "pending"
+    },
+    {
+      "id": "c3-tyrone",
+      "status": "pending"
+    },
+    {
+      "id": "c3-boobie",
+      "status": "pending"
+    },
+    {
+      "id": "c3-heders",
+      "status": "pending"
+    },
+    {
+      "id": "c3-jewelry",
+      "status": "pending"
+    },
+    {
+      "id": "c3-car",
+      "status": "pending"
+    },
+    {
+      "id": "c3-billing",
+      "status": "pending"
+    },
+    {
+      "id": "c3-impressions",
+      "status": "pending"
+    },
+    {
+      "id": "c3-traffic",
+      "status": "pending"
+    },
+    {
+      "id": "c3-credit",
+      "status": "pending"
+    },
+    {
+      "id": "c3-keys",
+      "status": "pending"
+    },
+    {
+      "id": "c3-ride",
+      "status": "pending"
+    },
+    {
+      "id": "c3-bank",
+      "status": "pending"
+    },
+    {
+      "id": "c3-security",
+      "status": "pending"
+    },
+    {
+      "id": "c3-slipping",
+      "status": "pending"
+    },
+    {
+      "id": "c3-property",
+      "status": "pending"
+    },
+    {
+      "id": "c3-safe",
+      "status": "pending"
+    },
+    {
+      "id": "c3-missing",
+      "status": "pending"
+    },
+    {
+      "id": "c3-cooties",
+      "status": "pending"
+    },
+    {
+      "id": "c3-charges",
+      "status": "pending"
+    },
+    {
+      "id": "c3-bricked",
+      "status": "pending"
+    },
+    {
+      "id": "c3-estate",
+      "status": "pending"
+    },
+    {
+      "id": "c3-heist",
+      "status": "pending"
+    },
+    {
+      "id": "apartment-books",
+      "status": "pending"
+    },
+    {
+      "id": "c3-book2",
+      "status": "pending"
+    },
+    {
+      "id": "vanessa-car",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/collectibles/missable-collectibles/"
+      ],
+      "scope": "solution only; other claims not fully verified"
+    },
+    {
+      "id": "c3-dealer-choice",
+      "status": "pending"
+    },
+    {
+      "id": "c3-halifax-choice",
+      "status": "pending"
+    },
+    {
+      "id": "c3-halifax-follow",
+      "status": "pending"
+    },
+    {
+      "id": "c3-wheels",
+      "status": "pending"
+    },
+    {
+      "id": "c3-yago-start",
+      "status": "pending"
+    },
+    {
+      "id": "c3-lorena1",
+      "status": "pending"
+    },
+    {
+      "id": "c3-drive",
+      "status": "pending"
+    },
+    {
+      "id": "c3-kyle",
+      "status": "pending"
+    },
+    {
+      "id": "c3-tool",
+      "status": "pending"
+    },
+    {
+      "id": "c3-richardson",
+      "status": "pending"
+    },
+    {
+      "id": "c3-donovan",
+      "status": "pending"
+    },
+    {
+      "id": "c3-casa",
+      "status": "pending"
+    },
+    {
+      "id": "c3-sell",
+      "status": "pending"
+    },
+    {
+      "id": "c3-yago2",
+      "status": "pending"
+    },
+    {
+      "id": "c3-lorena2",
+      "status": "pending"
+    },
+    {
+      "id": "c3-karim",
+      "status": "pending"
+    },
+    {
+      "id": "c3-randy",
+      "status": "pending"
+    },
+    {
+      "id": "c3-nextjob",
+      "status": "pending"
+    },
+    {
+      "id": "yago-race",
+      "status": "pending"
+    },
+    {
+      "id": "c3-planning",
+      "status": "pending"
+    },
+    {
+      "id": "c3-cargo",
+      "status": "pending"
+    },
+    {
+      "id": "c3-safe-practice",
+      "status": "pending"
+    },
+    {
+      "id": "c3-safe-choice",
+      "status": "pending"
+    },
+    {
+      "id": "c3-gil",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vicecitytracker.com/unique-weapons",
+        "https://gta6gang.com/guides/gta6-missables.html"
+      ],
+      "scope": "solution only; other claims not fully verified"
+    },
+    {
+      "id": "c3-monty",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/collectibles/missable-collectibles/",
+        "https://www.vicecitytracker.com/unique-weapons",
+        "https://gta6wiki.eu/guides/gta-6-unique-weapon-locations/"
+      ],
+      "scope": "solution only; other claims not fully verified"
+    },
+    {
+      "id": "c3-billy",
+      "status": "pending"
+    },
+    {
+      "id": "c3-yago-end",
+      "status": "pending"
+    },
+    {
+      "id": "c3-charges-choice",
+      "status": "pending"
+    },
+    {
+      "id": "c3-redbag",
+      "status": "pending"
+    },
+    {
+      "id": "ch3-save",
+      "status": "pending"
+    },
+    {
+      "id": "c3-andy1",
+      "status": "pending"
+    },
+    {
+      "id": "c3-andy2",
+      "status": "pending"
+    },
+    {
+      "id": "c3-andy3",
+      "status": "pending"
+    },
+    {
+      "id": "c3-andy4",
+      "status": "pending"
+    },
+    {
+      "id": "c3-andy5",
+      "status": "pending"
+    },
+    {
+      "id": "c3-atm",
+      "status": "pending"
+    },
+    {
+      "id": "c3-payday",
+      "status": "pending"
+    },
+    {
+      "id": "c3-van",
+      "status": "pending"
+    },
+    {
+      "id": "c3-tyrone1",
+      "status": "pending"
+    },
+    {
+      "id": "c3-tyrone2",
+      "status": "pending"
+    },
+    {
+      "id": "c3-dunk",
+      "status": "pending"
+    },
+    {
+      "id": "c4-ocean",
+      "status": "pending"
+    },
+    {
+      "id": "c4-life",
+      "status": "pending"
+    },
+    {
+      "id": "c4-pool",
+      "status": "pending"
+    },
+    {
+      "id": "c4-cars",
+      "status": "pending"
+    },
+    {
+      "id": "c4-lawyer",
+      "status": "pending"
+    },
+    {
+      "id": "c4-heavy",
+      "status": "pending"
+    },
+    {
+      "id": "c4-party",
+      "status": "pending"
+    },
+    {
+      "id": "c4-photo",
+      "status": "pending"
+    },
+    {
+      "id": "c4-gainz",
+      "status": "pending"
+    },
+    {
+      "id": "c4-blood",
+      "status": "pending"
+    },
+    {
+      "id": "c4-baggage",
+      "status": "pending"
+    },
+    {
+      "id": "c4-watch",
+      "status": "pending"
+    },
+    {
+      "id": "c4-amateur",
+      "status": "pending"
+    },
+    {
+      "id": "c4-cash",
+      "status": "pending"
+    },
+    {
+      "id": "c4-dirty",
+      "status": "pending"
+    },
+    {
+      "id": "c4-babysitting",
+      "status": "pending"
+    },
+    {
+      "id": "c4-evidence",
+      "status": "pending"
+    },
+    {
+      "id": "c4-child",
+      "status": "pending"
+    },
+    {
+      "id": "c4-power",
+      "status": "pending"
+    },
+    {
+      "id": "c4-surveillance",
+      "status": "pending"
+    },
+    {
+      "id": "c4-delivery",
+      "status": "pending"
+    },
+    {
+      "id": "c4-team",
+      "status": "pending"
+    },
+    {
+      "id": "c4-catered",
+      "status": "pending"
+    },
+    {
+      "id": "c4-headliners",
+      "status": "pending"
+    },
+    {
+      "id": "c4-heist",
+      "status": "pending"
+    },
+    {
+      "id": "c4-loose",
+      "status": "pending"
+    },
+    {
+      "id": "c4-sunset",
+      "status": "pending"
+    },
+    {
+      "id": "c4-zero",
+      "status": "pending"
+    },
+    {
+      "id": "c4-old-home",
+      "status": "pending"
+    },
+    {
+      "id": "c4-freecar",
+      "status": "pending"
+    },
+    {
+      "id": "c4-date",
+      "status": "pending"
+    },
+    {
+      "id": "c4-fee",
+      "status": "pending"
+    },
+    {
+      "id": "felipe",
+      "status": "pending"
+    },
+    {
+      "id": "c4-felipe-choice",
+      "status": "pending"
+    },
+    {
+      "id": "c4-felipe-gift",
+      "status": "pending"
+    },
+    {
+      "id": "c4-eddie",
+      "status": "pending"
+    },
+    {
+      "id": "c4-nate-choice",
+      "status": "pending"
+    },
+    {
+      "id": "c4-remote",
+      "status": "pending"
+    },
+    {
+      "id": "c4-call-nate",
+      "status": "pending"
+    },
+    {
+      "id": "c4-nate-wait",
+      "status": "pending"
+    },
+    {
+      "id": "c4-rafa",
+      "status": "pending"
+    },
+    {
+      "id": "c4-shayna",
+      "status": "pending"
+    },
+    {
+      "id": "c4-shayna-choice",
+      "status": "pending"
+    },
+    {
+      "id": "c4-plans",
+      "status": "pending"
+    },
+    {
+      "id": "c4-heist-item",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/collectibles/missable-collectibles/",
+        "https://www.vicecitytracker.com/unique-weapons",
+        "https://gta6wiki.eu/guides/gta-6-unique-weapon-locations/"
+      ],
+      "scope": "solution only; other claims not fully verified"
+    },
+    {
+      "id": "c4-money",
+      "status": "pending"
+    },
+    {
+      "id": "c4-valentina",
+      "status": "pending"
+    },
+    {
+      "id": "ch4-save",
+      "status": "pending"
+    },
+    {
+      "id": "c4-relation",
+      "status": "pending"
+    },
+    {
+      "id": "c4-pete1",
+      "status": "pending"
+    },
+    {
+      "id": "pete-gun",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vicecitytracker.com/unique-weapons"
+      ],
+      "scope": "solution only; other claims not fully verified"
+    },
+    {
+      "id": "c4-pete2",
+      "status": "pending"
+    },
+    {
+      "id": "c4-pete3",
+      "status": "pending"
+    },
+    {
+      "id": "c4-pete4",
+      "status": "pending"
+    },
+    {
+      "id": "c4-pete5",
+      "status": "pending"
+    },
+    {
+      "id": "c4-billy4",
+      "status": "pending"
+    },
+    {
+      "id": "c4-billy5",
+      "status": "pending"
+    },
+    {
+      "id": "c5-bird",
+      "status": "pending"
+    },
+    {
+      "id": "c5-liberties",
+      "status": "pending"
+    },
+    {
+      "id": "c5-doggie",
+      "status": "pending"
+    },
+    {
+      "id": "c5-baby",
+      "status": "pending"
+    },
+    {
+      "id": "c5-savage",
+      "status": "pending"
+    },
+    {
+      "id": "c5-abe",
+      "status": "pending"
+    },
+    {
+      "id": "c5-custody",
+      "status": "pending"
+    },
+    {
+      "id": "c5-road",
+      "status": "pending"
+    },
+    {
+      "id": "c5-stealth",
+      "status": "pending"
+    },
+    {
+      "id": "c5-baby-choice",
+      "status": "pending"
+    },
+    {
+      "id": "c5-unfinished",
+      "status": "pending"
+    },
+    {
+      "id": "c5-fee",
+      "status": "pending"
+    },
+    {
+      "id": "final-prof-jason",
+      "status": "pending"
+    },
+    {
+      "id": "final-prof-lucia",
+      "status": "pending"
+    },
+    {
+      "id": "final-relationship",
+      "status": "pending"
+    },
+    {
+      "id": "final-savings",
+      "status": "pending"
+    },
+    {
+      "id": "c5-balance",
+      "status": "pending"
+    },
+    {
+      "id": "c5-income",
+      "status": "pending"
+    },
+    {
+      "id": "final-save",
+      "status": "pending"
+    },
+    {
+      "id": "c5-choice1",
+      "status": "pending"
+    },
+    {
+      "id": "c5-choice2",
+      "status": "pending"
+    },
+    {
+      "id": "c5-free-roam",
+      "status": "pending"
+    },
+    {
+      "id": "epilogue-check",
+      "status": "pending"
+    },
+    {
+      "id": "epilogue-save",
+      "status": "pending"
+    },
+    {
+      "id": "epilogue-missables",
+      "status": "pending"
+    },
+    {
+      "id": "epilogue-final",
+      "status": "pending"
+    },
+    {
+      "id": "post-strangers",
+      "status": "pending"
+    },
+    {
+      "id": "post-merle",
+      "status": "pending"
+    },
+    {
+      "id": "post-papa",
+      "status": "pending"
+    },
+    {
+      "id": "post-missing",
+      "status": "pending"
+    },
+    {
+      "id": "post-events",
+      "status": "pending"
+    },
+    {
+      "id": "post-vaults",
+      "status": "pending"
+    },
+    {
+      "id": "post-ufo",
+      "status": "pending"
+    },
+    {
+      "id": "post-skunk",
+      "status": "pending"
+    },
+    {
+      "id": "post-bunker",
+      "status": "pending"
+    },
+    {
+      "id": "post-tower",
+      "status": "pending"
+    },
+    {
+      "id": "post-easter",
+      "status": "pending"
+    },
+    {
+      "id": "post-wyman",
+      "status": "pending"
+    },
+    {
+      "id": "post-penumbra",
+      "status": "pending"
+    },
+    {
+      "id": "post-thrax",
+      "status": "pending"
+    },
+    {
+      "id": "post-ridgway",
+      "status": "pending"
+    },
+    {
+      "id": "post-standouts",
+      "status": "pending"
+    },
+    {
+      "id": "epilogue-collections",
+      "status": "pending"
+    },
+    {
+      "id": "post-books",
+      "status": "pending"
+    },
+    {
+      "id": "post-cards",
+      "status": "pending"
+    },
+    {
+      "id": "post-waink",
+      "status": "pending"
+    },
+    {
+      "id": "post-playlists",
+      "status": "pending"
+    },
+    {
+      "id": "post-diving",
+      "status": "pending"
+    },
+    {
+      "id": "post-bottles",
+      "status": "pending"
+    },
+    {
+      "id": "post-watches",
+      "status": "pending"
+    },
+    {
+      "id": "post-couple",
+      "status": "pending"
+    },
+    {
+      "id": "post-water",
+      "status": "pending"
+    },
+    {
+      "id": "post-sports",
+      "status": "pending"
+    },
+    {
+      "id": "post-fitness",
+      "status": "pending"
+    },
+    {
+      "id": "post-arcade",
+      "status": "pending"
+    },
+    {
+      "id": "epilogue-trophies",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+      ],
+      "scope": "solution only; other claims not fully verified"
+    },
+    {
+      "id": "post-target-flamingos",
+      "status": "pending"
+    },
+    {
+      "id": "post-target-meditation",
+      "status": "pending"
+    },
+    {
+      "id": "post-target-styles",
+      "status": "pending"
+    },
+    {
+      "id": "post-target-stunts",
+      "status": "pending"
+    },
+    {
+      "id": "post-target-drones",
+      "status": "pending"
+    },
+    {
+      "id": "post-target-basket",
+      "status": "pending"
+    },
+    {
+      "id": "post-target-races",
+      "status": "pending"
+    },
+    {
+      "id": "post-target-challenges",
+      "status": "pending"
+    },
+    {
+      "id": "post-target-shooting",
+      "status": "pending"
+    },
+    {
+      "id": "post-target-kenton",
+      "status": "pending"
+    },
+    {
+      "id": "post-target-bret",
+      "status": "pending"
+    },
+    {
+      "id": "post-activity-basejump",
+      "status": "pending"
+    },
+    {
+      "id": "post-activity-flight",
+      "status": "pending"
+    },
+    {
+      "id": "post-activity-nightlife",
+      "status": "pending"
+    },
+    {
+      "id": "post-activity-race-rating",
+      "status": "pending"
+    }
+  ]
+}
