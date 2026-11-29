@@ -873,9 +873,11 @@
       },
       "sources": [
         "https://www.gamebrief.net/gta-6/gta-6-missables-time-sensitive-missions",
-        "https://gtasix.org/en/walkthrough/missables-chapter-2/"
+        "https://gtasix.org/en/walkthrough/missables-chapter-2/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations/",
+        "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-creepy-photos-missing-persons-side-mission-in-gta-6-chapter-2"
       ],
-      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "scope": "Direct search-result evidence reviewed; not full certification. Updated narrative guidance; exact triggers remain provisional.",
       "finding": "Reported chapter 3 soft-lock; finish in chapter 2 as precaution, not confirmed universal bug."
     },
     {
@@ -2942,9 +2944,11 @@
       "id": "post-merle",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-final-flush-hidden-side-mission-in-gta-6-and-get-a-permanent-stamina-increase",
+        "https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/"
       ],
-      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending. Updated narrative guidance; exact triggers remain provisional."
     },
     {
       "id": "post-papa",
@@ -3588,7 +3592,7 @@
         "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
       ],
-      "scope": "Initial encounter and first quest verified in walkthrough; earliest practical access and later stages pending."
+      "scope": "Initial encounter and first quest verified in walkthrough; earliest practical access and later stages pending. Updated narrative guidance; exact triggers remain provisional."
     },
     {
       "id": "explore-scarlet",
@@ -3604,9 +3608,75 @@
       "status": "targeted-review",
       "sources": [
         "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/",
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Initial encounter and first quest verified in walkthrough; earliest practical access and later stages pending."
+      "scope": "Initial encounter and first quest verified in walkthrough; earliest practical access and later stages pending. Updated narrative guidance; exact triggers remain provisional."
+    },
+    {
+      "id": "explore-merle-start",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-final-flush-hidden-side-mission-in-gta-6-and-get-a-permanent-stamina-increase",
+        "https://gta6.house/guides/gta-6-strangers-and-freaks-missions-guide"
+      ],
+      "scope": "Quest sequence and availability from indexed guides; placement indicative; no gameplay validation."
+    },
+    {
+      "id": "explore-freddie-return",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6-life.com/en/guides/retest-freddies-defenses-walkthrough/"
+      ],
+      "scope": "Quest sequence and availability from indexed guides; placement indicative; no gameplay validation."
+    },
+    {
+      "id": "explore-scarlet-return",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6.house/guides/gta-6-strangers-and-freaks-missions-guide"
+      ],
+      "scope": "Quest sequence and availability from indexed guides; placement indicative; no gameplay validation."
+    },
+    {
+      "id": "explore-dodos-chimp",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Quest sequence and availability from indexed guides; placement indicative; no gameplay validation."
+    },
+    {
+      "id": "explore-dodos-orca",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Quest sequence and availability from indexed guides; placement indicative; no gameplay validation."
+    },
+    {
+      "id": "explore-dodos-twin",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/",
+        "https://gta6.house/guides/gta-6-strangers-and-freaks-missions-guide"
+      ],
+      "scope": "Quest sequence and availability from indexed guides; placement indicative; no gameplay validation."
+    },
+    {
+      "id": "explore-dodos-finale",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/",
+        "https://gta6.house/guides/gta-6-strangers-and-freaks-missions-guide"
+      ],
+      "scope": "Quest sequence and availability from indexed guides; placement indicative; no gameplay validation."
     }
   ]
 }
