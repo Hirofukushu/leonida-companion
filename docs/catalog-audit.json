@@ -327,14 +327,23 @@
       "id": "lucia-glasses",
       "status": "targeted-review",
       "sources": [
-        "https://gta.guide/gta-6/guides/walkthrough"
+        "https://gta.guide/gta-6/guides/walkthrough",
+        "https://vicecitymedialab.com/en/guides/gta-6-chapter-1-missions-and-missables",
+        "https://www.reddit.com/r/Trophies/comments/1y3kzz6/grand_theft_auto_vi_spoilerfree_chapter_1/"
       ],
       "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
-      "finding": "Yacht pickup reported by chapter guide; independent confirmation pending."
+      "finding": "Middle deck couple near stairs corroborated by guide and player report."
     },
     {
       "id": "donnie-glasses",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://allthings.how/gta-6-don-gone-walkthrough/",
+        "https://grandtheft.gg/missions/don-gone/",
+        "https://gta.guide/gta-6/missions/don-gone"
+      ],
+      "scope": "Targeted walkthrough review; not full certification.",
+      "finding": "Screenshot-backed pickup in trailer bathroom; omission in another walkthrough is not contradiction."
     },
     {
       "id": "donnie-revolver",
@@ -372,11 +381,23 @@
     },
     {
       "id": "ch1-donnie-bag",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://grandtheft.gg/missions/don-gone/",
+        "https://gta.guide/gta-6/missions/don-gone"
+      ],
+      "scope": "Targeted walkthrough review; not full certification.",
+      "finding": "Bag and six belongings corroborated."
     },
     {
       "id": "ch1-donnie-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://grandtheft.gg/missions/don-gone/",
+        "https://allthings.how/gta-6-don-gone-walkthrough/"
+      ],
+      "scope": "Targeted walkthrough review; not full certification.",
+      "finding": "Avoiding fight reported by GrandTheft.gg; other walkthrough describes combat. Profile and ending effects unverified."
     },
     {
       "id": "ch1-lostdrugs",
