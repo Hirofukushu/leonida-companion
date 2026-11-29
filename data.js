@@ -235,10 +235,12 @@ window.LEONIDA_DATA = [
               "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
-              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
+              "https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/"
             ],
             "confidence": "sourced",
-            "hint": "Vérifie les invitations facultatives avant de commencer."
+            "hint": "Vérifie les invitations facultatives avant de commencer.",
+            "solution": "Pour privilégier la relation, choisis les activités à deux lorsqu’elles sont proposées, prends la photo facultative à l’avant du bateau et utilise les mouvements de danse proposés. VGC confirme ces occasions de renforcer le lien."
           },
           {
             "id": "route-swamped",
@@ -451,11 +453,13 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions"
+              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
             ],
             "availability": "missable",
             "hint": "Activité temporaire : à privilégier dès son apparition.",
-            "solution": "Effectue le service demandé par Shirley. PowerPyx indique un gain de concentration et de réputation Professionnel. Non requis pour les 100 %."
+            "solution": "Effectue le service demandé par Shirley. PowerPyx indique un gain de concentration et de réputation Professionnel. Non requis pour les 100 %.\nPrécaution : Termine cette demande dès son apparition, avant Tourist Trap."
           },
           {
             "id": "shirley-scoot",
@@ -469,11 +473,13 @@ window.LEONIDA_DATA = [
               "https://gta6solutions.com/fr/wiki/soluce/recuperer-scooter-shirley/",
               "https://gtavifrance.com/mission/1-get-shirley-s-rum.html",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions"
+              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
+              "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi",
+              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
             ],
             "availability": "missable",
             "hint": "PowerPyx indique une nouvelle interaction environ un jour après le premier service ; ce délai est indicatif.",
-            "solution": "Si la conversation avec Peggy est encore en cours, effectue une autre activité puis reviens. Lorsque la demande est disponible, récupère le scooter de Peggy et conduis-le à l'intérieur de l'espace indiqué chez Shirley pour valider la livraison. Échéance : avant Tourist Trap. Le délai de déblocage exact reste inconnu."
+            "solution": "Si la conversation avec Peggy est encore en cours, effectue une autre activité puis reviens. Lorsque la demande est disponible, récupère le scooter de Peggy et conduis-le à l'intérieur de l'espace indiqué chez Shirley pour valider la livraison. Échéance : avant Tourist Trap. Le délai de déblocage exact reste inconnu.\nPrécaution : Surveille la seconde demande environ un jour après la première ; termine-la avant Tourist Trap."
           },
           {
             "id": "down-meditate",
@@ -516,7 +522,7 @@ window.LEONIDA_DATA = [
           {
             "id": "lucia-glasses",
             "title": "Day Release — lunettes de Lucia",
-            "detail": "Inspecter le yacht et parler aux personnages accessibles avant de partir.",
+            "detail": "Sur le pont intermédiaire du yacht, parle au couple près de l’escalier avant de quitter les lieux.",
             "kind": "unique",
             "confidence": "check",
             "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé.",
@@ -530,7 +536,7 @@ window.LEONIDA_DATA = [
           {
             "id": "donnie-glasses",
             "title": "Bye Bye Don (Don Gone) — lunettes aviateur",
-            "detail": "Certains guides signalent des lunettes dans la salle de bains de la caravane, mais la soluce détaillée PowerPyx ne les confirme pas. Inspecter librement les lieux sans considérer cette récompense comme établie.",
+            "detail": "Plusieurs guides, dont une soluce illustrée, confirment les lunettes dans la salle de bains de la caravane. Récupère-les avant de quitter les lieux.",
             "kind": "unique",
             "confidence": "check",
             "sources": [
@@ -559,7 +565,7 @@ window.LEONIDA_DATA = [
             "availability": "missable",
             "safeTitle": "Équipement unique à récupérer",
             "hint": "Inspecte le coffre du véhicule avant de terminer l'objectif.",
-            "solution": "Inspecte le coffre du véhicule avant sa destruction. La variante est définitivement manquable selon les guides concordants ; elle n’est pas requise pour le 100 %."
+            "solution": "Inspecte le coffre du véhicule avant sa destruction. La variante est définitivement manquable selon les guides concordants ; elle n’est pas requise pour le 100 %.\nPrécaution : Ouvre le coffre avant de détruire le véhicule."
           }
         ]
       },
@@ -655,12 +661,14 @@ window.LEONIDA_DATA = [
             "detail": "Les recherches sous-marines de Kenton peuvent être reprises quand il recontacte Jason plus tard. Inutile de tout terminer avant la transition.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
+              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ],
             "confidence": "sourced",
             "availability": "temporary",
             "hint": "Tu peux poursuivre cette série d'activités ultérieurement.",
-            "solution": "Le guide indique que les marqueurs de Kenton disparaissent temporairement puis reviennent plus tard."
+            "solution": "Le guide indique que les marqueurs de Kenton disparaissent temporairement puis reviennent plus tard.\nLa chaîne comporte deux étapes de plongée et de contact, puis une mission au chapitre 3. Ne considère pas la collecte comme la fin de cette histoire."
           },
           {
             "id": "ch1-cal-fishing",
@@ -688,9 +696,12 @@ window.LEONIDA_DATA = [
             "detail": "Scanner les véhicules rencontrés dès le début permet d'avancer sur l'objectif final. Il ne faut pas scanner tous les véhicules.",
             "kind": "collect",
             "sources": [
-              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap",
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "confidence": "crosschecked"
+            "confidence": "crosschecked",
+            "solution": "Scanne progressivement 200 modèles de véhicules distincts pour le 100 % officiel, y compris bateaux et aéronefs."
           },
           {
             "id": "new-animals",
@@ -698,9 +709,12 @@ window.LEONIDA_DATA = [
             "detail": "Étudier les espèces rencontrées ; la checklist des 100 % ne demande qu'une partie des espèces disponibles.",
             "kind": "collect",
             "sources": [
-              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap",
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "confidence": "crosschecked"
+            "confidence": "crosschecked",
+            "solution": "Observe 100 espèces ou variantes animales distinctes aux jumelles pour le 100 % officiel ; la chasse n’est pas nécessaire pour ce compteur."
           }
         ]
       },
@@ -716,11 +730,13 @@ window.LEONIDA_DATA = [
               "https://www.supersoluce.com/soluce/gta-vi/les-missions-optionnelles-du-chapitre-1?support=ps5",
               "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-1-toutes-les-missions-dans-lordre/",
               "https://vifieldguide.com/guides/optional-jobs/",
-              "https://respawnerz.in/gta-6-chapter-1-optional-missions-guide"
+              "https://respawnerz.in/gta-6-chapter-1-optional-missions-guide",
+              "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+              "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
             ],
             "confidence": "sourced",
             "hint": "Effectue cette préparation si elle est proposée avant la mission suivante. Le caractère définitivement manquable n'est pas établi par la liste principale consultée.",
-            "solution": "Suis le marqueur de l'épicerie de Key Lento, récupère les provisions et rapporte-les. Termine cette préparation avant Coming Home. Le montant et la liste exacte des articles restent à confirmer."
+            "solution": "Suis le marqueur de l'épicerie de Key Lento, récupère les provisions et rapporte-les. Termine cette préparation avant Coming Home. Le montant et la liste exacte des articles restent à confirmer. Les cinq préparatifs ensemble sont associés à un niveau initial de relation de trois cœurs sur quatre selon GTA6Walk."
           },
           {
             "id": "ch1-flowers",
@@ -731,11 +747,13 @@ window.LEONIDA_DATA = [
               "https://www.supersoluce.com/soluce/gta-vi/les-missions-optionnelles-du-chapitre-1?support=ps5",
               "https://spica.wiki/gta6/fr/guide/chapter-1/",
               "https://gtasixmissions.com/chapter-1-missions/",
-              "https://gta6solutions.com/fr/wiki/soluce/commander-fleurs-lucia/"
+              "https://gta6solutions.com/fr/wiki/soluce/commander-fleurs-lucia/",
+              "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+              "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
             ],
             "confidence": "sourced",
             "hint": "Effectue cette préparation si elle est proposée avant la mission suivante. Le caractère définitivement manquable n'est pas établi par la liste principale consultée.",
-            "solution": "Rends-toi au stand de fleurs signalé sur la carte, dans le sud de Key Lento. Choisis un bouquet ; le marchand organise sa livraison. Les tarifs dépendent du choix. Fais-le avant Coming Home."
+            "solution": "Rends-toi au stand de fleurs signalé sur la carte, dans le sud de Key Lento. Choisis un bouquet ; le marchand organise sa livraison. Les tarifs dépendent du choix. Fais-le avant Coming Home. Les cinq préparatifs ensemble sont associés à un niveau initial de relation de trois cœurs sur quatre selon GTA6Walk."
           },
           {
             "id": "ch1-necklace",
@@ -747,11 +765,13 @@ window.LEONIDA_DATA = [
               "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-1-toutes-les-missions-dans-lordre/",
               "https://sixsourced.com/fr/missions/feng-shui/",
               "https://allgtaworld.com/fr/guides/gta-6-elements-manquables",
-              "https://mygta6map.com/fr/guides/soluce/chapitre-1/coming-home/"
+              "https://mygta6map.com/fr/guides/soluce/chapitre-1/coming-home/",
+              "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+              "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
             ],
             "confidence": "sourced",
             "hint": "Effectue cette préparation si elle est proposée avant la mission suivante. Le caractère définitivement manquable n'est pas établi par la liste principale consultée.",
-            "solution": "La bijouterie The Siren’s Chest est située au sud-ouest de Key Lento. Prévois environ 475 $ : les sources donnent des prix divergents (425 à 475 $). Vérifie le prix affiché en jeu. Achète le cadeau avant Coming Home. Aucun effet précis sur la fin n'est confirmé."
+            "solution": "La bijouterie The Siren’s Chest est située au sud-ouest de Key Lento. Prévois environ 475 $ : les sources donnent des prix divergents (425 à 475 $). Vérifie le prix affiché en jeu. Achète le cadeau avant Coming Home. Aucun effet précis sur la fin n'est confirmé. Les cinq préparatifs ensemble sont associés à un niveau initial de relation de trois cœurs sur quatre selon GTA6Walk."
           },
           {
             "id": "ch1-haircut",
@@ -762,11 +782,13 @@ window.LEONIDA_DATA = [
               "https://www.supersoluce.com/soluce/gta-vi/les-missions-optionnelles-du-chapitre-1?support=ps5",
               "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-1-toutes-les-missions-dans-lordre/",
               "https://vifieldguide.com/guides/optional-jobs/",
-              "https://mygta6map.com/fr/guides/soluce/chapitre-1/coming-home/"
+              "https://mygta6map.com/fr/guides/soluce/chapitre-1/coming-home/",
+              "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+              "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
             ],
             "confidence": "sourced",
             "hint": "Effectue cette préparation si elle est proposée avant la mission suivante. Le caractère définitivement manquable n'est pas établi par la liste principale consultée.",
-            "solution": "Rends-toi au salon The Chop lorsque son marqueur facultatif apparaît. Choisis ta coupe avant Coming Home. Aucun style particulier n'est établi comme nécessaire."
+            "solution": "Rends-toi au salon The Chop lorsque son marqueur facultatif apparaît. Choisis ta coupe avant Coming Home. Aucun style particulier n'est établi comme nécessaire. Les cinq préparatifs ensemble sont associés à un niveau initial de relation de trois cœurs sur quatre selon GTA6Walk."
           },
           {
             "id": "ch1-clothes",
@@ -777,11 +799,13 @@ window.LEONIDA_DATA = [
               "https://www.supersoluce.com/soluce/gta-vi/les-missions-optionnelles-du-chapitre-1?support=ps5",
               "https://atlasgta6.com/fr-FR/missions/coming-home",
               "https://grandsix.gg/fr/missions/feng-shui/",
-              "https://missiondex.com/fr/missions-principales/mission-coming-home/"
+              "https://missiondex.com/fr/missions-principales/mission-coming-home/",
+              "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+              "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
             ],
             "confidence": "sourced",
             "hint": "Effectue cette préparation si elle est proposée avant la mission suivante. Le caractère définitivement manquable n'est pas établi par la liste principale consultée.",
-            "solution": "Va au Manatee’s Rest et parle à l'amie de Lucia pour récupérer ses vêtements. Fais cette course avant Coming Home. Les guides orthographient différemment le prénom de cette amie ; le nom exact affiché en jeu reste à confirmer."
+            "solution": "Va au Manatee’s Rest et parle à l'amie de Lucia pour récupérer ses vêtements. Fais cette course avant Coming Home. Les guides orthographient différemment le prénom de cette amie ; le nom exact affiché en jeu reste à confirmer. Les cinq préparatifs ensemble sont associés à un niveau initial de relation de trois cœurs sur quatre selon GTA6Walk."
           },
           {
             "id": "ch1-clockout",
@@ -791,12 +815,13 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://vifieldguide.com/guides/optional-jobs/",
               "https://gtasixmissions.com/chapter-1-missions/",
-              "https://respawnerz.in/gta-6-chapter-1-optional-missions-guide"
+              "https://respawnerz.in/gta-6-chapter-1-optional-missions-guide",
+              "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi"
             ],
             "confidence": "sourced",
             "availability": "missable",
             "hint": "Si tu reçois une invitation facultative, réponds et donne-lui la priorité. Elle comporte une limite horaire en jeu.",
-            "solution": "Après Day Release, accepte l'appel quand il se présente et rejoins le lieu indiqué avant 16 h, heure du jeu. Deux guides indiquent cette échéance, sans confirmation directe du texte PS5 français."
+            "solution": "Après Day Release, accepte l'appel quand il se présente et rejoins le lieu indiqué avant 16 h, heure du jeu. Deux guides indiquent cette échéance, sans confirmation directe du texte PS5 français.\nPrécaution : Rejoins le marqueur avant 16 h en jeu selon le guide."
           },
           {
             "id": "ch1-deposit",
@@ -845,7 +870,7 @@ window.LEONIDA_DATA = [
           {
             "id": "ch1-mandy-cigar",
             "title": "Objet facultatif chez Mandy",
-            "detail": "Pendant Plomberie, ramasse au sol le cigare Macizo que Mandy jette. Il s'agit d'une récompense facultative ; l'unicité de cet objet n'est pas établie.",
+            "detail": "Pendant Plomberie, vérifie la boîte de cigares jetée par Mandy avant de quitter les lieux. Cette récupération est facultative ; la quantité exacte et l'unicité de l'objet ne sont pas établies.",
             "kind": "general",
             "confidence": "sourced",
             "sources": [
@@ -887,12 +912,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Appel après Down to Earth. Priorité avant Clear Skies pour conserver la meilleure option de vente ; disparition de la mission elle-même non établie.",
             "hint": "Traite les quatre zones dès l’appel.",
-            "solution": "Suis les marqueurs et rapporte les colis à un receleur disponible. Aucun effet chiffré sur l’alignement confirmé.",
+            "solution": "Suis les marqueurs et rapporte les colis à un receleur disponible. Aucun effet chiffré sur l’alignement confirmé.\nPrécaution : À faire avant Tourist Trap selon le guide ; privilégie une réalisation immédiate.",
             "sources": [
               "https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough/",
-              "https://www.gtabase.com/gta-6/missions/find-the-lost-drugs"
+              "https://www.gtabase.com/gta-6/missions/find-the-lost-drugs",
+              "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi"
             ],
-            "availability": "temporary"
+            "availability": "missable"
           },
           {
             "id": "ch1-kirk-start",
@@ -902,11 +928,13 @@ window.LEONIDA_DATA = [
             "confidence": "crosschecked",
             "detail": "Quête d'exploration disponible au chapitre 1.",
             "hint": "Cherche une annonce dans un bar de Hamlet, puis appelle le nouveau contact. Rendez-vous de nuit.",
-            "solution": "Lis l'affiche au bar Skeeter’s à Hamlet, appelle Kirk depuis les contacts et rejoins le marqueur près de Pelican River de nuit. Suis son enquête, inspecte les indices et utilise la lampe si nécessaire. La quête se poursuit dans le chapitre suivant ; inutile de la précipiter.",
+            "solution": "Lis l'affiche au bar Skeeter’s à Hamlet, appelle Kirk depuis les contacts et rejoins le marqueur près de Pelican River de nuit. Suis son enquête, inspecte les indices et utilise la lampe si nécessaire. La quête se poursuit dans le chapitre suivant ; inutile de la précipiter.\nCherche les affiches et lance la première rencontre de nuit.",
             "sources": [
               "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/",
               "https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/",
-              "https://www.gta6.fr/guide/soluce-search-for-the-skunk-ape.html"
+              "https://www.gta6.fr/guide/soluce-search-for-the-skunk-ape.html",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -921,6 +949,50 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/",
               "https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Rencontres spontanées — exploration libre",
+        "items": [
+          {
+            "id": "explore-freddie",
+            "title": "Une rencontre dans le nord de Leonard County",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "À découvrir lors de l’exploration libre, sans échéance établie.",
+            "hint": "Explore la région lorsque le jeu te permet d’y accéder.",
+            "solution": "Explore le domaine de Freddie au nord du lac. Après le premier contact, attends son invitation quelques jours et reviens. Jason ou Lucia.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "explore-scarlet",
+            "title": "Une rencontre à Grayson",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "À découvrir lors de l’exploration libre, sans échéance établie.",
+            "hint": "Explore la région lorsque le jeu te permet d’y accéder.",
+            "solution": "Accepte une lecture auprès de Scarlet sur la route principale, puis reviens après son message. Jason ou Lucia.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "explore-dodos",
+            "title": "Une rencontre près de l’aéroport",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "À découvrir lors de l’exploration libre, sans échéance établie.",
+            "hint": "Explore la région lorsque le jeu te permet d’y accéder.",
+            "solution": "Parle aux manifestants au sud de VCIA, accepte de laisser tes coordonnées puis attends le contact. La première mission permet un bonus Professionnel en neutralisant le premier garde sans le tuer. Poursuis les quatre étapes de la chaîne.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
             ]
           }
         ]
@@ -1144,7 +1216,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Vérifie les affaires laissées en garantie avant de partir.",
             "hint": "Vérifie les affaires laissées en garantie avant de partir.",
-            "solution": "Règle les 900 $ indiqués dans les guides auprès de Linda pour récupérer le collier si tu l'avais acheté au chapitre 1. Vérifie le montant affiché.",
+            "solution": "Si tu avais acheté le collier au chapitre 1, règle rapidement la note auprès de Linda pour le récupérer. Les guides signalent un montant initial de 900 $ susceptible d’augmenter. Vérifie le montant affiché.",
             "sources": [
               "https://www.powerpyx.com/gta-6-behind-on-payments-walkthrough/",
               "https://metaforge.app/gta-6/gta-6-chapter-2-missables-point-of-no-return"
@@ -1157,13 +1229,14 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Explore la réception.",
             "hint": "Explore la réception.",
-            "solution": "Lis Help Me Help You Help Me à la réception avant le départ. Wizard Wang est suivi dans une fiche distincte.",
+            "solution": "Lis Help Me Help You Help Me à la réception avant le départ. Wizard Wang est suivi dans une fiche distincte.\nPrécaution : Les emplacements ferment, mais les titres peuvent être retrouvés ailleurs.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-2-liste/",
               "https://warppipes.com/fr/gta-6/magazines-books-comics/mag-help-me-help-you-help-me",
               "https://gta6ops.com/collectibles/missable-collectibles/",
               "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
-              "https://www.gta6walk.com/activities/magazines-books-comics/"
+              "https://www.gta6walk.com/activities/magazines-books-comics/",
+              "https://www.gta6walk.com/collectibles/missables/"
             ]
           },
           {
@@ -1189,12 +1262,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte la cuisine commune.",
             "hint": "Inspecte la cuisine commune.",
-            "solution": "Inspecte le réfrigérateur de la cuisine pour Victor Maravilla. La carte des sanitaires est suivie séparément. Ces emplacements ferment au départ, sans bloquer le 100 %.",
+            "solution": "Inspecte le réfrigérateur de la cuisine pour Victor Maravilla. La carte des sanitaires est suivie séparément. Ces emplacements ferment au départ, sans bloquer le 100 %.\nPrécaution : Deux emplacements de cartes au motel deviennent inaccessibles après le chapitre 2 ; aucune autre localisation n'est documentée pour ces cartes.",
             "sources": [
               "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
               "https://www.gta6walk.com/collectibles/missables/",
               "https://gta6ops.com/collectibles/missable-collectibles/"
-            ]
+            ],
+            "availability": "missable"
           },
           {
             "id": "c2-vicki",
@@ -1231,11 +1305,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Observe les habitants du parking.",
             "hint": "Observe les habitants du parking.",
-            "solution": "Cherche Wyman près de son véhicule au motel. Aide-le si l'interaction apparaît ; l'échéance exacte de cette rencontre est incertaine.",
+            "solution": "Cherche Wyman près de son véhicule au motel. Aide-le si l'interaction apparaît ; l'échéance exacte de cette rencontre est incertaine.\nPrécaution : Termine cette rencontre avant Checking Out selon le guide.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-2-liste/",
-              "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
-            ]
+              "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
+              "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi"
+            ],
+            "availability": "missable"
           },
           {
             "id": "c2-defuse",
@@ -1244,10 +1320,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Privilégie deux réponses d'apaisement.",
             "hint": "Privilégie deux réponses d'apaisement.",
-            "solution": "Choisis Defuse deux fois (libellé français exact non vérifié). Plusieurs guides signalent un gain de réputation Professionnel et l'absence de confrontation. Aucun effet précis sur la fin n'est démontré.",
+            "solution": "Choisis deux fois l’option d’apaisement : elle évite le conflit et favorise le profil Professionnel.",
             "sources": [
               "https://gtavifrance.com/en/mission/2-girl-s-trip.html",
-              "https://gtafieldguide.com/missions/chapter-2/girls-trip/"
+              "https://gtafieldguide.com/missions/chapter-2/girls-trip/",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ]
           },
           {
@@ -1306,7 +1383,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Examine les affiches au motel puis explore les environs du garage.",
             "hint": "Examine les affiches au motel puis explore les environs du garage.",
-            "solution": "Le numéro de signalement se trouve sur les affiches du motel. En face de chez Moses, explore le bâtiment et photographie les trois indices. Les cartes de la source montrent trois lieux à examiner à Port Gellhorn. La conclusion nécessite les deux personnages disponibles. Retourne au repère après le dernier appel. La possibilité de terminer plus tard n'est pas confirmée.",
+            "solution": "Le numéro de signalement se trouve sur les affiches du motel. En face de chez Moses, explore le bâtiment et photographie les trois indices. Les cartes de la source montrent trois lieux à examiner à Port Gellhorn. La conclusion nécessite les deux personnages disponibles. Retourne au repère après le dernier appel. Des joueurs signalent un blocage possible au chapitre 3 : termine cette enquête au chapitre 2 par prudence.",
             "sources": [
               "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-creepy-photos-missing-persons-side-mission-in-gta-6-chapter-2"
             ]
@@ -1393,11 +1470,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Découvre le Mud Club.",
             "hint": "Découvre le Mud Club.",
-            "solution": "Après Pause café, le contact de Wyman mène au Mud Club. Le guide français mentionne les tenues, la location de moto et la course. La série reste jouable plus tard.",
+            "solution": "Après Pause café, le contact de Wyman mène au Mud Club. Le guide français mentionne les tenues, la location de moto et la course. La série reste jouable plus tard.\nActivité facultative proposée avant la transition.",
             "sources": [
               "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
               "https://www.gta6walk.com/fr/soluce/chapitre-2/",
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
             ]
           },
           {
@@ -1407,10 +1485,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Attends l'invitation suivante.",
             "hint": "Attends l'invitation suivante.",
-            "solution": "Deuxième activité de Billy après la première course. L'arc se poursuit dans les chapitres suivants.",
+            "solution": "Deuxième activité de Billy après la première course. L'arc se poursuit dans les chapitres suivants.\nActivité facultative proposée avant la transition.",
             "sources": [
               "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/",
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
             ]
           },
           {
@@ -1420,7 +1499,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Consulte le nouveau marqueur.",
             "hint": "Consulte le nouveau marqueur.",
-            "solution": "L'activité figure parmi les propositions après Pause café. Les guides ne s'accordent pas sur son classement obligatoire ou facultatif. Suis le journal.",
+            "solution": "L'activité figure parmi les propositions après Pause café. Les guides ne s'accordent pas sur son classement obligatoire ou facultatif. Suis le journal.\nActivité facultative proposée avant la transition.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/"
@@ -1433,7 +1512,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Consulte le nouveau marqueur.",
             "hint": "Consulte le nouveau marqueur.",
-            "solution": "L'activité figure parmi les propositions après Pause café. Les guides ne s'accordent pas sur son classement obligatoire ou facultatif. Suis le journal.",
+            "solution": "L'activité figure parmi les propositions après Pause café. Les guides ne s'accordent pas sur son classement obligatoire ou facultatif. Suis le journal.\nActivité facultative proposée avant la transition.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/"
@@ -1446,7 +1525,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Consulte le nouveau marqueur.",
             "hint": "Consulte le nouveau marqueur.",
-            "solution": "L'activité figure parmi les propositions après Pause café. Les guides ne s'accordent pas sur son classement obligatoire ou facultatif. Suis le journal.",
+            "solution": "L'activité figure parmi les propositions après Pause café. Les guides ne s'accordent pas sur son classement obligatoire ou facultatif. Suis le journal.\nActivité facultative proposée avant la transition.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/"
@@ -1459,10 +1538,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Vérifie le montant demandé pour progresser.",
             "hint": "Vérifie le montant demandé pour progresser.",
-            "solution": "La transition exige au moins 15 000 $ et les missions principales requises. Le guide indique une récompense différée lors d'une mission ultérieure ; inutile de multiplier les activités si tu atteins le montant.",
+            "solution": "La transition exige au moins 15 000 $ et les missions principales requises. Le guide indique une récompense différée lors d'une mission ultérieure ; inutile de multiplier les activités si tu atteins le montant.\nLe guide indique un objectif de 15 000 $ et la réalisation des autres missions principales avant le déclenchement du départ. Privilégie les activités narratives proposées plutôt que les répétitions.",
             "sources": [
               "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
-              "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/"
+              "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-prepare-for-vice-city-walkthrough/"
             ]
           },
           {
@@ -1472,10 +1553,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Surveille les contacts lorsque Jason est disponible.",
             "hint": "Surveille les contacts lorsque Jason est disponible.",
-            "solution": "Cette rencontre est réservée à Jason. Les guides la situent au chapitre 2 ; aucune échéance définitive n'est documentée.",
+            "solution": "Cette rencontre est réservée à Jason. Les guides la situent au chapitre 2 ; aucune échéance définitive n'est documentée.\nLe premier contact se fait avec Jason.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -1497,10 +1579,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Reprends l'enquête déjà commencée si le contact revient.",
             "hint": "Reprends l'enquête déjà commencée si le contact revient.",
-            "solution": "La dernière mission de Kirk est réservée à Lucia et se déclenche de nuit. Elle est répertoriée comme disponible à partir du chapitre 2.",
+            "solution": "La dernière mission de Kirk est réservée à Lucia et se déclenche de nuit. Elle est répertoriée comme disponible à partir du chapitre 2.\nLa dernière rencontre se joue de nuit avec Lucia.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -1510,7 +1593,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Accepter la proposition permet de voir davantage de scènes.",
             "hint": "Accepter la proposition permet de voir davantage de scènes.",
-            "solution": "Selon PowerPyx, accepter d'aider donne une séquence et un achat de vêtements supplémentaires. Refuser raccourcit la mission. Le résultat principal est identique ; aucun bonus Professionnel n'est établi.",
+            "solution": "Selon PowerPyx, accepter d'aider donne une séquence et un achat de vêtements supplémentaires. Refuser raccourcit la mission. Le résultat principal est identique ; un guide rapporte des effets sur le profil et la relation, mais le gain exact de profil Professionnel reste à confirmer.",
             "sources": [
               "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/"
             ]
@@ -1572,7 +1655,7 @@ window.LEONIDA_DATA = [
             "title": "Partie de billard facultative",
             "detail": "Si tu en as envie, passe au Delights.",
             "hint": "Si tu en as envie, passe au Delights.",
-            "solution": "Une rencontre de billard est signalée au Delights. Des guides indiquent que le club rouvre plus tard ; aucune perte définitive n'est confirmée.",
+            "solution": "Une rencontre de billard est signalée au Delights. Les guides divergent sur la disponibilité ultérieure de cette rencontre : joue avant Checking Out par prudence.",
             "kind": "general",
             "sources": [
               "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
@@ -1599,7 +1682,7 @@ window.LEONIDA_DATA = [
             "title": "Équipement à vérifier avant de quitter la pièce",
             "detail": "Inspecte le lit avant de poursuivre.",
             "hint": "Inspecte le lit avant de poursuivre.",
-            "solution": "Inspecte le lit avant de quitter le motel ; variante exacte à confirmer.",
+            "solution": "Lorsque tu reprends le contrôle de Jason, vérifie le fusil sur le lit avant de quitter le motel. La perte définitive de cet équipement n’est pas établie.",
             "kind": "unique",
             "sources": [
               "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
@@ -2013,15 +2096,17 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte les objets et l’ordinateur dans la chambre.",
             "hint": "Inspecte les objets et l’ordinateur dans la chambre.",
-            "solution": "Sur le portable, sélectionne Muffins, Queen puis 15. Lis le message et utilise le code 92665 au garage indiqué. Termine avant la transition par précaution.",
+            "solution": "Sur le portable, sélectionne Muffins, Queen puis 15. Lis le message et utilise le code 92665 au garage indiqué. Termine avant la transition par précaution.\nPrécaution : Récupère le véhicule avant The Cartel Heist ; le garage ne serait plus accessible ensuite.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-laptop-password-aunties-place-la-perle/",
               "https://www.gamesradar.com/games/grand-theft-auto/gta-6-growler-pink-porsche/",
               "https://game-checklists.com/gta6/guides/missables/",
               "https://gta6ops.com/collectibles/missable-collectibles/",
               "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
-              "https://gtascoop.com/guides/gta-6-missables/"
-            ]
+              "https://gtascoop.com/guides/gta-6-missables/",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+            ],
+            "availability": "missable"
           },
           {
             "id": "c3-dealer-choice",
@@ -2030,10 +2115,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Privilégie une résolution calme.",
             "hint": "Privilégie une résolution calme.",
-            "solution": "Selon Vice Soluce, résoudre l'échange pacifiquement donne un bonus Professionnel. Le choix Pure est recommandé par un guide de choix ; incidence sur la fin non établie.",
+            "solution": "Privilégie une transaction sans violence. Le produit pur évite le conflit ; une concession sur le prix peut aussi permettre une issue pacifique. Les montants exacts divergent selon les guides.",
             "sources": [
               "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
-              "https://gta6fg.com/guides/choices/"
+              "https://gta6fg.com/guides/choices/",
+              "https://leonidata.com/blog/story-missions/gta-6-dealers-choice-walkthrough/",
+              "https://gtaculture.com/missions/gta-6-dealers-choice-mission"
             ]
           },
           {
@@ -2198,9 +2285,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Jason, réponds à l'invitation après la première course.",
             "hint": "Avec Jason, réponds à l'invitation après la première course.",
-            "solution": "Deuxième activité de Yago. Surveille les appels suivants : la troisième course est temporaire.",
+            "solution": "Deuxième activité de Yago. Surveille les appels suivants : la troisième course est temporaire.\nCette étape est réservée à Jason.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2223,7 +2312,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Vérifie le marqueur de l'autre personnage.",
             "hint": "Vérifie le marqueur de l'autre personnage.",
-            "solution": "PowerPyx distingue Meet Karim, réservé à Jason, de Crosstown Traffic, réservé à Lucia.",
+            "solution": "PowerPyx distingue Meet Karim, réservé à Jason, de Crosstown Traffic, réservé à Lucia.\nRencontre réservée à Jason selon le sommaire.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
             ]
@@ -2245,7 +2334,7 @@ window.LEONIDA_DATA = [
             "title": "Raul’s Next Job",
             "kind": "general",
             "confidence": "sourced",
-            "detail": "Surveille le prochain appel.",
+            "detail": "Après Credit Check, poursuis les autres activités en attendant le contact de Raul.",
             "hint": "Surveille le prochain appel.",
             "solution": "Tâche intermédiaire de l'histoire indiquée dans le sommaire de PowerPyx.",
             "sources": [
@@ -2260,7 +2349,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Dès que l'icône de sablier apparaît, donne la priorité à cette course.",
             "hint": "Dès que l'icône de sablier apparaît, donne la priorité à cette course.",
-            "solution": "Avec Jason, attends le message après Bumper to Bumper (plusieurs jours en jeu). Réponds dès le sablier. La durée exacte et l’effet d’alignement ne sont pas établis.",
+            "solution": "Avec Jason, attends le message après Bumper to Bumper (plusieurs jours en jeu). Réponds dès le sablier. La durée exacte et l’effet d’alignement ne sont pas établis.\nPrécaution : Accepte dès apparition du sablier ; durée exacte inconnue.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
@@ -2269,7 +2358,8 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
               "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
               "https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/",
-              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables"
+              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
+              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
             ],
             "availability": "missable"
           },
@@ -2278,9 +2368,9 @@ window.LEONIDA_DATA = [
             "title": "Heist Planning",
             "kind": "general",
             "confidence": "sourced",
-            "detail": "Consulte le nouveau marqueur de préparation.",
+            "detail": "Consulte le suivi des préparatifs dans le journal : cette étape n’a pas de marqueur propre.",
             "hint": "Consulte le nouveau marqueur de préparation.",
-            "solution": "Étape intermédiaire listée par les guides ; suis le journal.",
+            "solution": "Cette fiche suit les préparatifs et se valide automatiquement à leur achèvement ou au lancement de la mission suivante.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://gta6walk.com/walkthrough/errands-chapter-3/"
@@ -2320,11 +2410,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Décliner la proposition est compatible avec ton objectif de couple.",
             "hint": "Décliner la proposition est compatible avec ton objectif de couple.",
-            "solution": "Pour préserver la relation, refuse l’interaction facultative. VGC indique que la progression et les récompenses restent identiques. Aucun effet chiffré sur le profil criminel n’est établi.",
+            "solution": "Refuse de prolonger la séance lorsque le choix apparaît pour préserver la relation. Aucun bonus Professionnel spécifique n’est établi.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-word-participate-or-not/",
               "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
-              "https://www.videogameschronicle.com/guide/should-you-participate-in-the-safe-word-mission-in-gta-6/"
+              "https://www.videogameschronicle.com/guide/should-you-participate-in-the-safe-word-mission-in-gta-6/",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ]
           },
           {
@@ -2334,14 +2425,15 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Inspecte les objets accessibles avant de terminer.",
             "hint": "Inspecte les objets accessibles avant de terminer.",
-            "solution": "Ouvre le coffre d’entraînement facultatif avant de terminer la mission. Plusieurs guides signalent la variante Gil’s Kalinga .50 ; sa disponibilité ultérieure reste à vérifier.",
+            "solution": "Ouvre le coffre d’entraînement facultatif avant de terminer la mission. Plusieurs guides signalent la variante Gil’s Kalinga .50 ; sa disponibilité ultérieure reste à vérifier.\nPrécaution : Inspecte le coffre d'entraînement pendant Safe Word avant de quitter la mission.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://game-checklists.com/gta6/guides/missables/",
               "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
               "https://www.vicecitytracker.com/unique-weapons",
               "https://gta6gang.com/guides/gta6-missables.html"
-            ]
+            ],
+            "availability": "missable"
           },
           {
             "id": "c3-monty",
@@ -2350,13 +2442,15 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte le sol dans la pièce des photos avant de partir.",
             "hint": "Inspecte le sol dans la pièce des photos avant de partir.",
-            "solution": "Reviens dans la salle photo après le premier affrontement et récupère la variante au sol avant de poursuivre. Les guides divergent sur l’orthographe de son nom.",
+            "solution": "Les deux options permettent de terminer la mission ; aucun effet durable sur le profil n’est établi par le guide.\nPrécaution : Récupère l'objet pendant The Missing Link avant de terminer la mission.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-soluce-mission-the-missing-link/",
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://gta6ops.com/collectibles/missable-collectibles/",
               "https://www.vicecitytracker.com/unique-weapons",
-              "https://gta6wiki.eu/guides/gta-6-unique-weapon-locations/"
+              "https://gta6wiki.eu/guides/gta-6-unique-weapon-locations/",
+              "https://whofinished.com/en/guides/gta-6-choices",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
             ],
             "availability": "missable"
           },
@@ -2367,7 +2461,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Rejoins Billy en solo si son invitation apparaît.",
             "hint": "Rejoins Billy en solo si son invitation apparaît.",
-            "solution": "Troisième étape de Billy ; la série est poursuivable après ce chapitre selon PowerPyx.",
+            "solution": "Troisième étape de Billy ; la série est poursuivable après ce chapitre selon PowerPyx.\nCette rencontre est indiquée comme réservée à un personnage seul ; le guide ne précise pas lequel.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://www.gta6walk.com/fr/soluce/chapitre-3/"
@@ -2380,9 +2474,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Jason, surveille le prochain appel.",
             "hint": "Avec Jason, surveille le prochain appel.",
-            "solution": "Dernière activité de Yago répertoriée au chapitre 3. La course temporaire précédente est une occasion distincte.",
+            "solution": "Dernière activité de Yago répertoriée au chapitre 3. La course temporaire précédente est une occasion distincte.\nCette étape est réservée à Jason.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2392,11 +2488,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Choisis de travailler ensemble si le jeu le propose.",
             "hint": "Choisis de travailler ensemble si le jeu le propose.",
-            "solution": "Demander de l’aide améliore la relation sans bloquer la mission. Les ressources disponibles dépendent des préparatifs précédents, pas de ce choix.",
+            "solution": "Choisis de travailler à deux : cela accélère la préparation et améliore la relation.",
             "sources": [
               "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
               "https://gta6fg.com/guides/choices/",
-              "https://www.videogameschronicle.com//guide/gta-6-hidden-charges-ask-for-help-or-go-solo/"
+              "https://www.videogameschronicle.com//guide/gta-6-hidden-charges-ask-for-help-or-go-solo/",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ]
           },
           {
@@ -2406,11 +2503,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte la table de la première pièce avant de partir.",
             "hint": "Inspecte la table de la première pièce avant de partir.",
-            "solution": "Le sac rouge posé sur la table est signalé comme une récompense de 3 500 $. Les guides recommandent de le récupérer avant de quitter l'appartement.",
+            "solution": "Récupère le sac facultatif indiqué : un bonus Professionnel et une récompense de 3 500 $ sont rapportés par le guide. À confirmer en jeu.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://game-checklists.com/gta6/guides/missables/",
-              "https://gtavihub.pl/en/guides/chapter-3-choices/"
+              "https://gtavihub.pl/en/guides/chapter-3-choices/",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ]
           },
           {
@@ -2433,9 +2531,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Lucia, surveille les invitations de cette série.",
             "hint": "Avec Lucia, surveille les invitations de cette série.",
-            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.",
+            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.\nCette chaîne est réservée à Lucia.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2445,9 +2545,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Lucia, surveille les invitations de cette série.",
             "hint": "Avec Lucia, surveille les invitations de cette série.",
-            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.",
+            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.\nCette chaîne est réservée à Lucia.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2457,9 +2559,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Lucia, surveille les invitations de cette série.",
             "hint": "Avec Lucia, surveille les invitations de cette série.",
-            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.",
+            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.\nCette chaîne est réservée à Lucia.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2469,9 +2573,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Lucia, surveille les invitations de cette série.",
             "hint": "Avec Lucia, surveille les invitations de cette série.",
-            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.",
+            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.\nCette chaîne est réservée à Lucia.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2481,9 +2587,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Lucia, surveille les invitations de cette série.",
             "hint": "Avec Lucia, surveille les invitations de cette série.",
-            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.",
+            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.\nCette chaîne est réservée à Lucia.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -3003,11 +3111,13 @@ window.LEONIDA_DATA = [
             "title": "It’s A Date! — sortie de couple",
             "detail": "Accepte la sortie si elle apparaît.",
             "hint": "Accepte la sortie si elle apparaît.",
-            "solution": "Le rendez-vous est signalé au Courtyard Bar de Stockyard. Il augmente la relation ; aucune conséquence définitive du refus n'est établie.",
+            "solution": "Après Heavy Lifting, accepte le rendez-vous au Courtyard Bar de Stockyard. Prends un verre ensemble ; danser est facultatif. Le guide indique une amélioration de la relation, sans récompense financière. La classification principale ou facultative diverge.\nRendez-vous facultatif répertorié après Heavy Lifting.",
             "kind": "relation",
             "sources": [
               "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/",
-              "https://gtaexplained.com/gta-6-walkthrough-chapter-4/"
+              "https://gtaexplained.com/gta-6-walkthrough-chapter-4/",
+              "https://gta6-help.com/fr/gta-6/missions/its-a-date/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
             ],
             "confidence": "sourced"
           },
@@ -3029,7 +3139,7 @@ window.LEONIDA_DATA = [
             "title": "Bad Driver! — rencontre facultative",
             "detail": "Réponds à la demande rapidement, avant Power Play.",
             "hint": "Réponds à la demande rapidement, avant Power Play.",
-            "solution": "Disponible après Party Hard, à terminer avant Power Play. Les deux personnages peuvent participer. Aucun effet chiffré sur l’alignement confirmé.",
+            "solution": "Disponible après Party Hard, à terminer avant Power Play. Les deux personnages peuvent participer. Aucun effet chiffré sur l’alignement confirmé.\nPrécaution : Termine avant Power Play par prudence.",
             "kind": "urgent",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
@@ -3037,7 +3147,8 @@ window.LEONIDA_DATA = [
               "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
               "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
               "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
-              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables"
+              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
+              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
             ],
             "confidence": "crosschecked",
             "availability": "missable"
@@ -3047,11 +3158,12 @@ window.LEONIDA_DATA = [
             "title": "Choix facultatif — récompense",
             "detail": "Privilégie une résolution calme si tu souhaites découvrir la suite.",
             "hint": "Privilégie une résolution calme si tu souhaites découvrir la suite.",
-            "solution": "Épargner Felipe ouvre Collect Felipe’s Gift ; l'autre choix donne une récompense en argent signalée à 20 000 $. Aucun impact sur la meilleure fin n'est établi.",
+            "solution": "Épargner ouvre une interaction ultérieure et une récompense unique ; privilégie cette option pour découvrir davantage de contenu. Aucun bonus de profil précis n’est établi ici.",
             "kind": "story",
             "sources": [
               "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
-              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/"
+              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
+              "https://gta6walk.com/guides/choices-and-consequences/"
             ],
             "confidence": "sourced"
           },
@@ -3073,11 +3185,12 @@ window.LEONIDA_DATA = [
             "title": "Attend Eddie Acosta’s Party",
             "detail": "Présente-toi seul si l'invitation apparaît.",
             "hint": "Présente-toi seul si l'invitation apparaît.",
-            "solution": "La fête est signalée au Y Hotel ; le sommaire indique SOLO ONLY. Les conditions exactes de choix et leurs conséquences ne sont pas confirmées.",
+            "solution": "La fête est signalée au Y Hotel ; le sommaire indique SOLO ONLY. Les conditions exactes de choix et leurs conséquences ne sont pas confirmées.\nInvitation indiquée comme réservée à un personnage seul.",
             "kind": "relation",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
-              "https://gtaexplained.com/gta-6-walkthrough-chapter-4/"
+              "https://gtaexplained.com/gta-6-walkthrough-chapter-4/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
             ],
             "confidence": "sourced"
           },
@@ -3110,7 +3223,7 @@ window.LEONIDA_DATA = [
           {
             "id": "c4-call-nate",
             "title": "Call Nate",
-            "detail": "Consulte ton téléphone avec Lucia.",
+            "detail": "Après Amateur Hour, consulte le téléphone de Lucia. Tu peux appeler ou attendre le contact.",
             "hint": "Consulte ton téléphone avec Lucia.",
             "solution": "Étape courte indiquée au sommaire ; suis le journal.",
             "kind": "general",
@@ -3151,7 +3264,7 @@ window.LEONIDA_DATA = [
             "title": "This is a Free Call From… — invitation à durée limitée",
             "detail": "Avec Lucia, donne la priorité au sablier dès son apparition.",
             "hint": "Avec Lucia, donne la priorité au sablier dès son apparition.",
-            "solution": "Avec Lucia, circule près de Hamlet après Lawyer Up et réponds dès le sablier. Une apparition plus précoce est rapportée par d’autres guides ; durée exacte inconnue.",
+            "solution": "Avec Lucia, circule près de Hamlet après Lawyer Up et réponds dès le sablier. Une apparition plus précoce est rapportée par d’autres guides ; durée exacte inconnue.\nPrécaution : Accepte dès apparition du sablier avec Lucia ; durée exacte inconnue.",
             "kind": "urgent",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
@@ -3161,7 +3274,9 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
               "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
               "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
-              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables"
+              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
             ],
             "confidence": "check",
             "availability": "missable"
@@ -3266,12 +3381,14 @@ window.LEONIDA_DATA = [
             "title": "Pilot Pete — Passing the Torch",
             "detail": "Avec Jason, surveille l'appel après cette étape.",
             "hint": "Avec Jason, surveille l'appel après cette étape.",
-            "solution": "Le rendez-vous est situé à Sundown Private Airfield. Explore le hangar avant de poursuivre les objectifs. La série reste généralement disponible après l'histoire selon le sommaire.",
+            "solution": "Le rendez-vous est situé à Sundown Private Airfield. Explore le hangar avant de poursuivre les objectifs. La série reste généralement disponible après l'histoire selon le sommaire.\nCette chaîne est réservée à Jason.",
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/",
               "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ],
             "confidence": "sourced"
           },
@@ -3280,7 +3397,7 @@ window.LEONIDA_DATA = [
             "title": "Pilot Pete — équipement unique",
             "detail": "Inspecte l'arrière du hangar au premier rendez-vous.",
             "hint": "Inspecte l'arrière du hangar au premier rendez-vous.",
-            "solution": "Inspecte le hangar pendant la mission indiquée. La variante est signalée comme manquable par certains guides ; aucune seconde occasion n’est établie.",
+            "solution": "Inspecte le hangar pendant la mission indiquée. La variante est signalée comme manquable par certains guides ; aucune seconde occasion n’est établie.\nPrécaution : Inspecte l'arrière du hangar pendant Passing the Torch.",
             "kind": "unique",
             "sources": [
               "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/",
@@ -3297,11 +3414,13 @@ window.LEONIDA_DATA = [
             "title": "Pilot Pete — Backseat Pilot",
             "detail": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
             "hint": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
-            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.",
+            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.\nCette chaîne est réservée à Jason.",
             "kind": "general",
             "sources": [
               "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ],
             "confidence": "sourced"
           },
@@ -3310,11 +3429,13 @@ window.LEONIDA_DATA = [
             "title": "Pilot Pete — Pete’s Deliveries: Southpoint Airfield",
             "detail": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
             "hint": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
-            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.",
+            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.\nCette chaîne est réservée à Jason.",
             "kind": "general",
             "sources": [
               "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ],
             "confidence": "sourced"
           },
@@ -3323,11 +3444,13 @@ window.LEONIDA_DATA = [
             "title": "Pilot Pete — Pete’s Deliveries: Avery Allen & Co.",
             "detail": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
             "hint": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
-            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.",
+            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.\nCette chaîne est réservée à Jason.",
             "kind": "general",
             "sources": [
               "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ],
             "confidence": "sourced"
           },
@@ -3336,11 +3459,13 @@ window.LEONIDA_DATA = [
             "title": "Pilot Pete — Deliver Packages",
             "detail": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
             "hint": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
-            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.",
+            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.\nCette chaîne est réservée à Jason.",
             "kind": "general",
             "sources": [
               "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ],
             "confidence": "sourced"
           },
@@ -3515,10 +3640,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Accepte d'aider si tu souhaites vivre la séquence complète.",
             "hint": "Accepte d'aider si tu souhaites vivre la séquence complète.",
-            "solution": "Accepte d'aider Mattia et conduis-le à l'hôpital dans le délai affiché. Les guides signalent un bonus de profil supérieur au niveau Professionnel en cas d'arrivée à temps. Refuser écourte la mission. Aucun délai chiffré vérifié.",
+            "solution": "Accepte d’aider pour vivre la version longue de la mission et sa scène supplémentaire. Un effet Professionnel est rapporté mais reste incertain.",
             "sources": [
               "https://atlasgta6.com/fr-FR/missions/vc-baby",
-              "https://www.gta6.fr/guide/soluce-vc-baby.html"
+              "https://www.gta6.fr/guide/soluce-vc-baby.html",
+              "https://whofinished.com/en/guides/gta-6-choices",
+              "https://gta6walk.com/guides/choices-and-consequences/"
             ],
             "availability": "missable"
           },
@@ -3597,7 +3724,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vérifie l'objectif d'épargne avant de lancer le final.",
             "hint": "Vérifie l'objectif d'épargne avant de lancer le final.",
-            "solution": "Le seuil de 2 000 000 $ n’est pas requis pour lancer le final. Les conditions exactes de la variante recherchée restent distinctes et incertaines. Garde les honoraires disponibles.",
+            "solution": "Le seuil de 2 000 000 $ n’est pas requis pour lancer le final, mais PowerPyx le documente pour la variante recherchée. Garde les honoraires disponibles séparément.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
               "https://gta6gang.com/guides/gta6-endings.html",
@@ -3766,13 +3893,14 @@ window.LEONIDA_DATA = [
             "title": "Reprendre les contacts en attente",
             "detail": "Surveille les appels des personnages rencontrés auparavant.",
             "hint": "Surveille les appels des personnages rencontrés auparavant.",
-            "solution": "Les chaînes nécessaires aux trophées restent accessibles après l’histoire selon PowerPyx ; les activités temporaires sont à distinguer.",
+            "solution": "Les chaînes nécessaires aux trophées restent accessibles après l’histoire selon PowerPyx ; les activités temporaires sont à distinguer.\nLes contacts peuvent attendre plusieurs jours ou semaines en jeu avant de rappeler. Les chaînes non signalées comme manquables restent généralement disponibles après l’histoire.",
             "kind": "general",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
               "https://www.gtabase.com/fr/gta-6/missions-dinconnus/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -3831,12 +3959,13 @@ window.LEONIDA_DATA = [
             "title": "Nouveaux braquages de coffres",
             "detail": "Vérifie que la série de Yasmani est suffisamment avancée.",
             "hint": "Vérifie que la série de Yasmani est suffisamment avancée.",
-            "solution": "Les coffres bancaires sont débloqués après That’s Where The Money Is… au chapitre 4. Consulte les emplacements du guide de progression ; ces activités ne sont pas nécessaires pour profiter du monde libre.",
+            "solution": "Objectif du 100 % : 8/8 coffres. Vérifie le compteur en jeu.",
             "kind": "general",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
-              "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/"
+              "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           }
         ]
@@ -3888,9 +4017,9 @@ window.LEONIDA_DATA = [
           {
             "id": "post-tower",
             "title": "Curiosité au sommet d'une tour",
-            "detail": "Explore les points de vue élevés de Vice City.",
+            "detail": "Explore les points de vue élevés du sud de Vice-Dale County ; le lieu exact reste à confirmer.",
             "hint": "Explore les points de vue élevés de Vice City.",
-            "solution": "Un œuf caché sur une tour de Vice City est signalé par plusieurs guides. Le point d'accès exact n'est pas confirmé dans les extraits consultés.",
+            "solution": "Un guide situe cette scène sur une tour du sud de Vice-Dale County. L'emplacement précis et le point d'accès restent à confirmer.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
@@ -3947,7 +4076,7 @@ window.LEONIDA_DATA = [
             "title": "Véhicule remarquable — Thrax",
             "detail": "Consulte les demandes de véhicules et les résidences de Starfish Island.",
             "hint": "Consulte les demandes de véhicules et les résidences de Starfish Island.",
-            "solution": "Un guide situe des variantes du Thrax dans la demande de Randy sur Dalton Island et à une résidence de Starfish Island. Ne suppose pas que les deux variantes ou occasions sont interchangeables.",
+            "solution": "Distingue le véhicule à livrer pour Randy de la variante conservable de Starfish Island. Plusieurs guides décrivent une piste facultative de dix tags No Flusher à Vice Beach ; suis-la si tu souhaites découvrir cette histoire cachée.",
             "kind": "unique",
             "confidence": "check",
             "sources": [
@@ -4002,7 +4131,7 @@ window.LEONIDA_DATA = [
             "title": "Lectures et magazines",
             "detail": "Explore les échanges de livres et commerces accessibles.",
             "hint": "Explore les échanges de livres et commerces accessibles.",
-            "solution": "30 lectures sur 34, échanges de livres compris, pour le 100 %.",
+            "solution": "Objectif du 100 % : 30/34 lectures distinctes, échanges compris. Vérifie le compteur en jeu.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
@@ -4010,7 +4139,8 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           },
           {
@@ -4018,14 +4148,15 @@ window.LEONIDA_DATA = [
             "title": "Cartes à collectionner",
             "detail": "Choisis un ensemble à rechercher.",
             "hint": "Choisis un ensemble à rechercher.",
-            "solution": "15 ensembles complets sur 18 pour le 100 % ; 3 pour le trophée dédié.",
+            "solution": "Objectif du 100 % : 15/18 ensembles complets. Vérifie le compteur en jeu.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           },
           {
@@ -4033,7 +4164,7 @@ window.LEONIDA_DATA = [
             "title": "Repères WAiNK",
             "detail": "Explore les curiosités, sculptures et monuments.",
             "hint": "Explore les curiosités, sculptures et monuments.",
-            "solution": "100 scans WAiNK pour le 100 %. Le total publié varie selon les guides.",
+            "solution": "Objectif du 100 % : 100 lieux. Vérifie le compteur en jeu.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
@@ -4041,7 +4172,8 @@ window.LEONIDA_DATA = [
               "https://www.gtabase.com/gta-6/map/",
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           },
           {
@@ -4049,14 +4181,15 @@ window.LEONIDA_DATA = [
             "title": "Playlists cachées",
             "detail": "Observe les affiches susceptibles d'être scannées.",
             "hint": "Observe les affiches susceptibles d'être scannées.",
-            "solution": "2 playlists uniques sur 2 pour le 100 %.",
+            "solution": "Objectif du 100 % : 2/2 playlists. Vérifie le compteur en jeu.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations",
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           },
           {
@@ -4064,7 +4197,7 @@ window.LEONIDA_DATA = [
             "title": "Épaves et trésors sous-marins",
             "detail": "Poursuis les sites de plongée de Kenton et explore librement.",
             "hint": "Poursuis les sites de plongée de Kenton et explore librement.",
-            "solution": "33 découvertes sous-marines sur 33 pour le 100 %.",
+            "solution": "Objectif du 100 % : 33/33 découvertes. Vérifie le compteur en jeu.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
@@ -4072,7 +4205,8 @@ window.LEONIDA_DATA = [
               "https://www.gtabase.com/gta-6/map/",
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           },
           {
@@ -4111,7 +4245,7 @@ window.LEONIDA_DATA = [
             "title": "Sorties en couple",
             "detail": "Reprends les interactions communes proposées en exploration libre.",
             "hint": "Reprends les interactions communes proposées en exploration libre.",
-            "solution": "Consulte les activités et invitations encore proposées aux deux personnages. Ne suppose pas que les rendez-vous narratifs uniques sont rejouables.",
+            "solution": "Prends régulièrement ton partenaire avec toi dès que le jeu le permet : promenades, trajets et sorties peuvent déclencher des conversations inédites sur leur passé. Ne suppose pas que les rendez-vous narratifs uniques sont rejouables.",
             "kind": "relation",
             "confidence": "sourced",
             "sources": [
@@ -4137,7 +4271,7 @@ window.LEONIDA_DATA = [
             "title": "Golf, billard et mini-golf",
             "detail": "Choisis une activité de détente.",
             "hint": "Choisis une activité de détente.",
-            "solution": "Le menu Aide recense trois mini-golfs et deux parcours de golf. Le billard est notamment proposé au Rusty Anchor. Les putts et le billard entraînent le Focus.",
+            "solution": "Pour le 100 % officiel : bats 5 adversaires distincts au billard et joue sur 2 sites de mini-golf. Le golf classique n’est pas un critère distinct.",
             "kind": "general",
             "confidence": "crosschecked",
             "sources": [
@@ -4145,7 +4279,9 @@ window.LEONIDA_DATA = [
               "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
               "https://allthings.how/gta-6-activities-list/",
               "https://allthings.how/gta-6-how-to-level-up-focus/",
-              "https://gtaguide.fr/articles/gta-6-ameliorations-permanentes-sante-focus-endurance-quetes/"
+              "https://gtaguide.fr/articles/gta-6-ameliorations-permanentes-sante-focus-endurance-quetes/",
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           },
           {
@@ -4168,14 +4304,15 @@ window.LEONIDA_DATA = [
             "title": "Jeux d'arcade et défis",
             "detail": "Découvre les mini-jeux sans objectif de performance imposé.",
             "hint": "Découvre les mini-jeux sans objectif de performance imposé.",
-            "solution": "Jouer aux quatre jeux vidéo recensés pour le 100 %.",
+            "solution": "Objectif du 100 % : 4/4 jeux. Vérifie le compteur en jeu.",
             "kind": "general",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://www.powerpyx.com/gta-6-all-challenges-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           },
           {
@@ -4206,9 +4343,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 100/125 flamants. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-meditation",
@@ -4219,9 +4357,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 15/18 méditations. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-styles",
@@ -4232,9 +4371,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 70/79 styles. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-stunts",
@@ -4245,9 +4385,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 300/397 cascades. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-drones",
@@ -4258,9 +4399,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 42/42 épreuves. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-basket",
@@ -4271,9 +4413,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 90/100 paniers. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-races",
@@ -4284,9 +4427,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 30/40 courses gagnées. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-challenges",
@@ -4297,9 +4441,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 70/80 défis. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-shooting",
@@ -4310,9 +4455,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 42/42 médailles d’or. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-kenton",
@@ -4323,9 +4469,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 5/7 ensembles. Vérifie le compteur en jeu."
           },
           {
             "id": "post-target-bret",
@@ -4336,9 +4483,10 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://team-mate.net/en/gta6/database/collectibles/",
-              "https://www.gta6walk.com/collectibles/"
+              "https://www.gta6walk.com/collectibles/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+            "solution": "Objectif du 100 % : 15/15 contrats. Vérifie le compteur en jeu."
           }
         ]
       },
@@ -4385,9 +4533,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "confidence": "sourced",
             "sources": [
-              "https://allthings.how/gta-6-activities-list/"
+              "https://allthings.how/gta-6-activities-list/",
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte Pause > Aide > Exploration > Activités pour les règles et les lieux disponibles."
+            "solution": "Pour le 100 % officiel : gagne 30 courses distinctes et obtiens 10 médailles d’or dans les défis de course."
           }
         ]
       }

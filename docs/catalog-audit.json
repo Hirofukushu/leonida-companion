@@ -1,130 +1,312 @@
 {
   "date": "2026-11-29",
-  "scope": "Current pass only. Pending means not verified in this pass, not necessarily incorrect.",
+  "scope": "Partial reviews only; no entry is certified fully verified. Mission index comparison does not validate detailed claims.",
   "entries": [
     {
       "id": "prologue-sauvegarde",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Separate manual saves recommended; earliest availability not established."
     },
     {
       "id": "route-gear-up",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-just-scratch",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-lab-fees",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-unwanted",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-pipework",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-arnold",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-island",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-feng",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-coming",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-buck",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-clean",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-earth",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-clear",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-building",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "route-release",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending. VGC confirms optional couple interactions during mission.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-swamped",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-dongone",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-recalibration",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-tourist",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-home",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-discharge",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "brian-spare",
-      "status": "pending"
+      "status": "targeted-review",
+      "scope": "Direct walkthrough comparison; no full factual certification.",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
+        "https://www.planetgta6.com/en/guides/hey-arnold/"
+      ],
+      "finding": "Both choices complete the mission; PowerPyx reports identical story outcome for Arnold. Criminal profile effect and ending prerequisites remain unverified."
     },
     {
       "id": "gone-fishing",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough/",
+        "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Starts after prologue; house unlock supported. Guides differ on exact endpoint."
     },
     {
       "id": "ashes",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtaguides.org/gta-6/interactive-map/guides/chapter-1-missables/",
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Bedside location corroborated; exact furniture differs."
     },
     {
       "id": "lethal",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Dining table reported; independent confirmation pending."
     },
     {
       "id": "orca",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Window sideboard reported; independent confirmation pending."
     },
     {
       "id": "offhook",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtaguides.org/gta-6/interactive-map/guides/chapter-1-missables/",
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Storage room below house corroborated."
     },
     {
       "id": "bodycopy",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Balcony table reported; independent confirmation pending."
     },
     {
       "id": "shirley-rum",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+      ],
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "shirley-scoot",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi",
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+      ],
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "down-meditate",
@@ -138,322 +320,804 @@
     },
     {
       "id": "cal-bar",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gta.guide/gta-6/guides/walkthrough",
+        "https://gtaguides.org/gta-6/interactive-map/guides/chapter-1-missables/",
+        "https://www.gta6walk.com/walkthrough/errands-chapter-1/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Invitation after Day Release; guides recommend before meeting Brian in Swamped. Later availability not established."
     },
     {
       "id": "lucia-glasses",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gta.guide/gta-6/guides/walkthrough",
+        "https://vicecitymedialab.com/en/guides/gta-6-chapter-1-missions-and-missables",
+        "https://www.reddit.com/r/Trophies/comments/1y3kzz6/grand_theft_auto_vi_spoilerfree_chapter_1/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Middle deck couple near stairs corroborated by guide and player report."
     },
     {
       "id": "donnie-glasses",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://allthings.how/gta-6-don-gone-walkthrough/",
+        "https://grandtheft.gg/missions/don-gone/",
+        "https://gta.guide/gta-6/missions/don-gone"
+      ],
+      "scope": "Targeted walkthrough review; not full certification.",
+      "finding": "Screenshot-backed pickup in trailer bathroom; omission in another walkthrough is not contradiction."
     },
     {
       "id": "donnie-revolver",
       "status": "targeted-review",
       "sources": [
-        "https://www.gta6walk.com/collectibles/missables/",
-        "https://completegta6.com/weapons/gta-6-unique-weapons-free-locations/"
+        "https://www.gta6walk.com/collectibles/missables/"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "ch1-profile",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-criminal-profile-explained/",
+          "https://www.gtabase.com/fr/articles/gta-6/profil-criminel-de-gta-6-explique-du-professionnel-au-psychopathe"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://allthings.how/gta-6-non-lethal-takedowns/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-criminal-profile-honor-system-explained/"
+      ],
+      "finding": "Separate profiles and nonlethal focus gains supported by game UI and reviewer play; numerical thresholds unknown.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "ch1-save",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gta.guide/gta-6/guides/walkthrough",
+        "https://gtaguides.org/gta-6/interactive-map/guides/chapter-1-missables/",
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Separate manual save before Tourist Trap; earlier save before Recalibration prudent."
     },
     {
       "id": "ch1-shirley-check",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gta.guide/gta-6/guides/walkthrough",
+        "https://gtaguides.org/gta-6/interactive-map/guides/chapter-1-missables/",
+        "https://www.gta6walk.com/walkthrough/errands-chapter-1/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Both errands before Tourist Trap; second about one in-game day later."
     },
     {
       "id": "ch1-donnie-bag",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://grandtheft.gg/missions/don-gone/",
+        "https://gta.guide/gta-6/missions/don-gone"
+      ],
+      "scope": "Targeted walkthrough review; not full certification.",
+      "finding": "Bag and six belongings corroborated."
     },
     {
       "id": "ch1-donnie-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://grandtheft.gg/missions/don-gone/",
+        "https://allthings.how/gta-6-don-gone-walkthrough/"
+      ],
+      "scope": "Targeted walkthrough review; not full certification.",
+      "finding": "Avoiding fight reported by GrandTheft.gg; other walkthrough describes combat. Profile and ending effects unverified."
     },
     {
       "id": "ch1-lostdrugs",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gta.guide/gta-6/guides/walkthrough",
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "After Don Gone; guides report deadline Tourist Trap; later availability remains unconfirmed."
     },
     {
       "id": "ch1-kenton",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "ch1-cal-fishing",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest index membership only; exact trigger and consequences pending."
     },
     {
       "id": "new-scan",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "Official completion threshold only; other claims pending."
     },
     {
       "id": "new-animals",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "Official completion threshold only; other claims pending."
     },
     {
       "id": "ch1-groceries",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+        "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
+      ],
+      "scope": "Existence and placement before Coming Home corroborated; individual price and precise effects pending."
     },
     {
       "id": "ch1-flowers",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+        "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
+      ],
+      "scope": "Existence and placement before Coming Home corroborated; individual price and precise effects pending."
     },
     {
       "id": "ch1-necklace",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+        "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
+      ],
+      "scope": "Existence and placement before Coming Home corroborated; individual price and precise effects pending."
     },
     {
       "id": "ch1-haircut",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+        "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
+      ],
+      "scope": "Existence and placement before Coming Home corroborated; individual price and precise effects pending."
     },
     {
       "id": "ch1-clothes",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+        "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
+      ],
+      "scope": "Existence and placement before Coming Home corroborated; individual price and precise effects pending."
     },
     {
       "id": "ch1-clockout",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi"
+      ],
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "ch1-deposit",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gta6walk.com/walkthrough/errands-chapter-1/",
+        "https://gta.guide/gta-6/guides/walkthrough"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Deposit task follows Buck Me; exact ordering relative to Down to Earth not established."
     },
     {
       "id": "ch1-savefuture",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gta6walk.com/walkthrough/errands-chapter-1/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Follows deposit per guide; no ending threshold established."
     },
     {
       "id": "ch1-fishing-cash",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough/",
+        "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Optional trailer cash corroborated; professional reputation and missability reported by PowerPyx."
     },
     {
       "id": "ch1-mandy-cigar",
-      "status": "pending"
+      "status": "targeted-review",
+      "scope": "Direct walkthrough comparison; no full factual certification.",
+      "sources": [
+        "https://grandtheft.gg/missions/pipework/",
+        "https://gta6chapters.wiki/missions/pipework",
+        "https://www.vice-atlas.com/briefings/gta6-pipework-walkthrough/"
+      ],
+      "finding": "Optional cigar pickup corroborated; sources disagree on exact pickup location and quantity. Vice Atlas explicitly relies on PowerPyx for missability. Permanent loss and item uniqueness not established."
     },
     {
       "id": "ch1-transition-finances",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gta.guide/gta-6/guides/walkthrough",
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Carried cash lost at transition; family savings retained; $5000 is advice, not mandatory."
     },
     {
       "id": "ch1-find-lost-drugs",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi"
+      ],
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "ch1-kirk-start",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "ch1-kirk-effigies",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c2-bag",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-care",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c2-moved",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-girls",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-moses",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-supplier",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c2-ambulance",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-slam",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-driver",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-breakfast",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-coffee",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-afternoon",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-checkout",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-rent-intro",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c2-rent",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://game-checklists.com/gta6/guides/missables/",
+        "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Necklace recovery conditional on prior purchase; price can increase, pay early."
     },
     {
       "id": "motel-mags",
       "status": "targeted-review",
       "sources": [
-        "https://www.gta6walk.com/activities/magazines-books-comics/",
-        "https://gta6ops.com/collectibles/missable-collectibles/"
+        "https://www.gta6walk.com/collectibles/missables/"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c2-wizard",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-missables/",
+        "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Cafeteria copy lost with motel; alternative copies reported."
     },
     {
       "id": "motel-cards",
       "status": "targeted-review",
       "sources": [
-        "https://www.gta6walk.com/collectibles/missables/",
-        "https://gta6ops.com/collectibles/missable-collectibles/"
+        "https://www.gta6walk.com/collectibles/missables/"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c2-vicki",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtanswers.com/guides/missables/",
+        "https://game-checklists.com/gta6/guides/missables/",
+        "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Location corroborated; permanent loss disputed."
     },
     {
       "id": "c2-bryson",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtanswers.com/guides/missables/",
+        "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Laundry location corroborated; later alternative reported."
     },
     {
       "id": "c2-wyman",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi"
+      ],
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c2-defuse",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://whofinished.com/en/guides/gta-6-choices"
+      ],
+      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
     },
     {
       "id": "c2-gun",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.youtube.com/watch?v=7ntQkk94so8",
+        "https://leonidawikis.com/en/guides/missables"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Optional mission shown in indexed video description and listed as expiring in guide; complete before chapter transition."
     },
     {
       "id": "c2-look",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.youtube.com/watch?v=7ntQkk94so8",
+        "https://leonidawikis.com/en/guides/missables"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Optional mission shown in indexed video description and listed as expiring in guide; complete before chapter transition."
     },
     {
       "id": "c2-howlook",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.youtube.com/watch?v=7ntQkk94so8",
+        "https://leonidawikis.com/en/guides/missables"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Optional mission shown in indexed video description and listed as expiring in guide; complete before chapter transition."
     },
     {
       "id": "c2-moses-sales",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/",
+        "https://www.gta6walk.com/walkthrough/moses/"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "After Girls' Trip, registration and sale of untracked vehicles unlocked; second guide cites gameplay footage and PowerPyx."
     },
     {
       "id": "c2-photos",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-creepy-photos-missing-persons-side-mission-in-gta-6-chapter-2"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.gamebrief.net/gta-6/gta-6-missables-time-sensitive-missions",
+        "https://gtasix.org/en/walkthrough/missables-chapter-2/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Reported chapter 3 soft-lock; finish in chapter 2 as precaution, not confirmed universal bug."
     },
     {
       "id": "c2-kyle1",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c2-kyle2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c2-dunk",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://vifieldguide.com/walkthrough/chapter-2/",
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Dunk activities introduced in chapter 2; exact trigger not verified."
     },
     {
       "id": "c2-garage",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gtafieldguide.com/missions/chapter-2/daily-driver/",
+        "https://www.youtube.com/watch?v=pUxlD-8gp94"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "Garage and real estate app after Daily Driver; video index confirms mission, not reward."
     },
     {
       "id": "c2-moses-jobs",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c2-moses-gift",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c2-billy1",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c2-billy2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c2-avery",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c2-bowling",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c2-impound",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c2-budget",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.powerpyx.com/gta-6-prepare-for-vice-city-walkthrough/"
+      ],
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c2-bret",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "c2-hunt",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Bret chain listed; first mission Jason only."
     },
     {
       "id": "c2-kirk",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "c2-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.gta6.fr/guide/soluce-afternoon-delight.html",
+        "https://questcompendium.com/guides/grand-theft-auto-vi/afternoon-delight-checking-out/"
+      ],
+      "finding": "Accepting adds a scene and clothing stop; French guide reports relationship/profile effects, exact profile gain not corroborated.",
+      "scope": "Search excerpts inspected; no full certification."
     },
     {
       "id": "ch2-side",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
+        "https://game-checklists.com/gta6/guides/missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Prioritize motel items and Wyman; permanent loss of all side missions not established."
     },
     {
       "id": "ch2-save",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtanswers.com/guides/missables/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://vifieldguide.com/walkthrough/chapter-2/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Save before Checking Out; motel access lost."
     },
     {
       "id": "c2-wyman-classics",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-transgressor-locations/",
+          "https://gta6univers.com/guides/voitures-classiques-wyman-gta-6-emplacements"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://gtasix.org/en/walkthrough/missables-chapter-2/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Prioritize initial parking encounter; edition-specific later task deadline only reported, not confirmed."
     },
     {
       "id": "c2-kelly-map",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://www.gtavl.com/news/gta-6-chapter-2-missables/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.gtavl.com/news/gta-6-chapter-2-missables/"
+      ],
+      "finding": "Map opposite Linda's desk reveals local shops and activities; source attributes IGN, independent confirmation pending.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c2-pool",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+          "https://gta.exputer.com/gta-6/guides/pool-opponents/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.gamebrief.net/gta-6/gta-6-missables-time-sensitive-missions",
+        "https://gta.guide/gta-6/guides/missables-chapters-2-5"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Sources disagree on permanent availability; recommend before Checking Out."
     },
     {
       "id": "c2-bowling-extra",
@@ -465,482 +1129,1281 @@
     },
     {
       "id": "c2-checkout-equipment",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 3,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
+          "https://game-checklists.com/gta6/guides/missables/",
+          "https://www.gta6walk.com/walkthrough/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/",
+        "https://game-checklists.com/gta6/guides/missables/"
+      ],
+      "finding": "Shotgun on bed after regaining Jason; permanent loss not established.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c2-outfitters",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
+      ],
+      "finding": "Single guide reports Darknite Drifter $2400; no confirmed deadline.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c3-welcome",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-dealer",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-antique",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-mia",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-tyrone",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-boobie",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-heders",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-jewelry",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c3-car",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-billing",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-impressions",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-traffic",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-credit",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-keys",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-ride",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-bank",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-security",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-slipping",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c3-property",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-safe",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-missing",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-cooties",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-charges",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-bricked",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-estate",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-heist",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "apartment-books",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-missables/",
+        "https://www.vifieldguide.com/guides/missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Temporary apartment copy; alternatives reported."
     },
     {
       "id": "c3-book2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-missables/",
+        "https://www.vifieldguide.com/guides/missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Temporary apartment copy; alternatives reported."
     },
     {
       "id": "vanessa-car",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/collectibles/missable-collectibles/"
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c3-dealer-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://leonidata.com/blog/story-missions/gta-6-dealers-choice-walkthrough/",
+        "https://gtaculture.com/missions/gta-6-dealers-choice-mission"
+      ],
+      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
     },
     {
       "id": "c3-halifax-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://gtascoop.com/guides/gta-6-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Choice affects follow-up availability; exact watch reward not verified in this pass."
     },
     {
       "id": "c3-halifax-follow",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://gtascoop.com/guides/gta-6-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Follow-up before chapter end corroborated."
     },
     {
       "id": "c3-wheels",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-yago-start",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-lorena1",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-drive",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-kyle",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-tool",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.jeuxvideo.com/news/2116745/chapitre-3-gta-6-liste-des-missions-comment-toutes-les-finir.htm",
+          "https://atlasgta6.com/missions/meet-the-heders"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://atlasgta6.com/missions/meet-the-heders",
+        "https://heisthomie.com/guides/missions/meet-the-heders",
+        "https://gta6interactivemap.app/missions/meet-the-heders/"
+      ],
+      "finding": "Cut-off tool unlock corroborated; shared underlying walkthroughs possible.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c3-richardson",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-donovan",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-casa",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-sell",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-yago2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "c3-lorena2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-karim",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c3-randy",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-nextjob",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+          "https://gta6walk.com/walkthrough/errands-chapter-3/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "scope": "Direct search excerpts reviewed; source independence not established.",
+      "sources": [
+        "https://www.gta6walk.com/walkthrough/errands-chapter-3/",
+        "https://padcodes.com/gta-6/guides/story/chapter-3-walkthrough/"
+      ],
+      "finding": "Waiting task after Credit Check; about one game day reported, not guaranteed."
     },
     {
       "id": "yago-race",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+      ],
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c3-planning",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+          "https://gta6walk.com/walkthrough/errands-chapter-3/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "scope": "Direct search excerpts reviewed; source independence not established.",
+      "sources": [
+        "https://gtafieldguide.com/missions/chapter-3/heist-planning/",
+        "https://atlasgta6.com/missions/heist-planning",
+        "https://www.gta6walk.com/walkthrough/errands-chapter-3/"
+      ],
+      "finding": "Tracker, not playable mission; no marker; completion timing differs by guide."
     },
     {
       "id": "c3-cargo",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 3,
+        "sources": [
+          "https://atlasgta6.com/missions/company-property",
+          "https://www.allthingsgta.com/missions/company-property/",
+          "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.gta6walk.com/walkthrough/company-property/",
+        "https://www.planetgta6.com/en/guides/company-property/"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "Saved cargo affects later charges; all cargo Professional bonus reported by first source; sources overlap."
     },
     {
       "id": "c3-safe-practice",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.leonidapayouts.com/missables/chapter-3/",
+          "https://www.gtabase.com/gta-6/missions/safe-word"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://gta-hub.eu/en/gta6/news/gta-6-missables-mission-only-items-weapons-cars"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Unique reward reported; second source cites Vice, independent confirmation pending."
     },
     {
       "id": "c3-safe-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://whofinished.com/en/guides/gta-6-choices"
+      ],
+      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
     },
     {
       "id": "c3-gil",
       "status": "targeted-review",
       "sources": [
-        "https://www.vicecitytracker.com/unique-weapons",
-        "https://gta6gang.com/guides/gta6-missables.html"
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c3-monty",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/collectibles/missable-collectibles/",
-        "https://www.vicecitytracker.com/unique-weapons",
-        "https://gta6wiki.eu/guides/gta-6-unique-weapon-locations/"
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c3-billy",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c3-yago-end",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "c3-charges-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://whofinished.com/en/guides/gta-6-choices"
+      ],
+      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
     },
     {
       "id": "c3-redbag",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://whofinished.com/en/guides/gta-6-choices"
+      ],
+      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
     },
     {
       "id": "ch3-save",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://gtascoop.com/guides/gta-6-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Save before heist and earlier unique opportunities."
     },
     {
       "id": "c3-andy1",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "c3-andy2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "c3-andy3",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "c3-andy4",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "c3-andy5",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "c3-atm",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest index membership only; exact trigger and consequences pending."
     },
     {
       "id": "c3-payday",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest index membership only; exact trigger and consequences pending."
     },
     {
       "id": "c3-van",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest index membership only; exact trigger and consequences pending."
     },
     {
       "id": "c3-tyrone1",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-tyrone2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c3-dunk",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gta6hintbook.com/missions/dunks-robbery-tips/"
+      ],
+      "finding": "Tips under map robberies in chapter 3; source aggregates other guides.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c4-ocean",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-life",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-pool",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c4-cars",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-lawyer",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-heavy",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-party",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-photo",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-gainz",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-blood",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c4-baggage",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-watch",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-amateur",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-cash",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-dirty",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-babysitting",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-evidence",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-child",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-power",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-surveillance",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-delivery",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-team",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-catered",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-headliners",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-heist",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-loose",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c4-sunset",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-zero",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-old-home",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-missables/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Apartment access lost at move; garage reward before heist advised."
     },
     {
       "id": "c4-freecar",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/",
+          "https://atlasgta6.com/fr-FR/missions/chapter-4"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gta-top.com/en/guides/gta-6-walkthrough/chapter-4",
+        "https://www.youtube.com/watch?v=qYBCLhD0eH0"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Concierge sequence corroborated; guide reports two cars, exact allocation not verified."
     },
     {
       "id": "c4-date",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c4-fee",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "felipe",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+      ],
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c4-felipe-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6walk.com/guides/choices-and-consequences/"
+      ],
+      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
     },
     {
       "id": "c4-felipe-gift",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
+          "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
+        "https://gta.guide/gta-6/guides/missables-chapters-2-5"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Spare to unlock gift; complete initial mission before Power Play; gift deadline unverified."
     },
     {
       "id": "c4-eddie",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c4-nate-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://gtahubmap.com/fr/guides/missables/",
+          "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://heistatlas.com/en/database/missions/making-gainz/"
+      ],
+      "finding": "Source attributes lasting physique change to PowerPyx and exact rating to Gamers Heroes; not independent.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c4-remote",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://gta6pocket.com/en/magazines-books-comics/",
+          "https://game-checklists.com/gta6/magazines-books-comics-checklist/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify alternate locations and permanent availability.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://heistatlas.com/en/database/missions/making-gainz/"
+      ],
+      "finding": "Trauma room magazine accessible chapter 4; exact furniture not checked.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c4-call-nate",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+          "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gtaexplained.com/gta-6-walkthrough-chapter-4/",
+        "https://www.gta6walk.com/walkthrough/errands-chapter-4/",
+        "https://www.youtube.com/watch?v=qYBCLhD0eH0"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Lucia after Amateur Hour; call or wait about a day; video chapter index corroborates sequence, not timing."
     },
     {
       "id": "c4-nate-wait",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+          "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gtaexplained.com/gta-6-walkthrough-chapter-4/",
+        "https://www.gta6walk.com/walkthrough/errands-chapter-4/",
+        "https://www.youtube.com/watch?v=qYBCLhD0eH0"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "After Dirty Work, wait for contact before Power Play."
     },
     {
       "id": "c4-rafa",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+          "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gtaexplained.com/gta-6-walkthrough-chapter-4/",
+        "https://www.youtube.com/watch?v=qYBCLhD0eH0",
+        "https://gta6wiki.live/gta-6-walkthrough-chapter-4-part-2"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Jason story notification; exact trigger uncertain, video index places before Child’s Play."
     },
     {
       "id": "c4-shayna",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+      ],
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c4-shayna-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
+          "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
+        "https://gta6central.fr/en/guides/gta-6-soluce-this-is-a-free-call-from"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Time-limited Lucia encounter after Lawyer Up near Hamlet; peaceful dialogue possible; precise profile gain unverified; second guide may derive from first."
     },
     {
       "id": "c4-plans",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c4-heist-item",
@@ -954,275 +2417,983 @@
     },
     {
       "id": "c4-money",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c4-valentina",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "ch4-save",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Save before Starting From Zero; exact Sunset trigger not verified."
     },
     {
       "id": "c4-relation",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-endings-guide",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Relationship matters for ending variants; no chapter-four specific threshold verified."
     },
     {
       "id": "c4-pete1",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "pete-gun",
       "status": "targeted-review",
       "sources": [
-        "https://www.vicecitytracker.com/unique-weapons"
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c4-pete2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "c4-pete3",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "c4-pete4",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "c4-pete5",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "c4-billy4",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c4-billy5",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "c5-bird",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c5-liberties",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c5-doggie",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c5-baby",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c5-savage",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c5-abe",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c5-custody",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c5-road",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c5-stealth",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/",
+          "https://gta6walk.com/walkthrough/bird-in-the-hand/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gtaexplained.com/gta-6-walkthrough-chapter-5/",
+        "https://gta6gang.com/guides/gta6-chapter-5-walkthrough.html"
+      ],
+      "finding": "Professional bonus for unseen hatch approach; likely common PowerPyx source.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c5-baby-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://whofinished.com/en/guides/gta-6-choices",
+        "https://gta6walk.com/guides/choices-and-consequences/"
+      ],
+      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
     },
     {
       "id": "c5-unfinished",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c5-fee",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "final-prof-jason",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 3,
+        "sources": [
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+          "https://gta6gang.com/guides/gta6-endings.html",
+          "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-endings-guide",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Professional recommended for desired variant; exact per-character thresholds unverified."
     },
     {
       "id": "final-prof-lucia",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+          "https://gta6gang.com/guides/gta6-endings.html"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-endings-guide",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Professional recommended; exact per-character thresholds unverified."
     },
     {
       "id": "final-relationship",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 3,
+        "sources": [
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+          "https://gta6gang.com/guides/gta6-endings.html",
+          "https://gta6.house/library/items/family-savings"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-endings-guide",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Maximum relationship recommended for desired variant."
     },
     {
       "id": "final-savings",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 5,
+        "sources": [
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+          "https://gta6gang.com/guides/gta6-endings.html",
+          "https://gta6.evergamer.com/what-happens-to-your-money-in-each-ending",
+          "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5",
+          "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-endings-guide",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Two million family savings criterion for specific desired variant, not general story completion."
     },
     {
       "id": "c5-balance",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 4,
+        "sources": [
+          "https://www.gta6.fr/guide/soluce-pay-abes-fee-chapitre-5.html",
+          "https://gta6central.fr/guides/gta-6-conseils-chapitre-5",
+          "https://gta6.evergamer.com/what-happens-to-your-money-in-each-ending",
+          "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gtaexplained.com/gta-6-walkthrough-chapter-5/",
+        "https://gta6.house/library/items/family-savings"
+      ],
+      "finding": "Finale loss outside savings reported by one walkthrough; irreversible savings supported by game screenshot.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c5-income",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://geekslands.fr/gta-6-chapitre-5-choses-a-faire/",
+          "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-5-liste/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gtaculture.com/guides/gta-6-mission-list",
+        "https://gtaexplained.com/gta-6-walkthrough-chapter-5/"
+      ],
+      "finding": "Fee and savings preparation supported; specific income route not checked, keep provisional.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "final-save",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Separate saves before Protective Custody and The End of the Road."
     },
     {
       "id": "c5-choice1",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 3,
+        "sources": [
+          "https://gta6gang.com/guides/gta6-endings.html",
+          "https://www.gtabase.com/fr/gta-6/missions/chapitre-5-fin",
+          "https://atlasgta6.com/fr-FR/missions/protective-custody"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-endings-guide",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "First decision determines route; keep details behind spoiler gate."
     },
     {
       "id": "c5-choice2",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 3,
+        "sources": [
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings-end-of-the-road-swim-for-it-no-surrender/",
+          "https://gta6gang.com/guides/gta6-endings.html"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-endings-guide",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Final prompt depends on route and preparation; exact French labels unverified."
     },
     {
       "id": "c5-free-roam",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 3,
+        "sources": [
+          "https://www.theverge.com/entertainment/1043362/grand-theft-auto-6-ending",
+          "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough",
+          "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-5-liste/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/missables-chapters-2-5",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Returns to pre-finale exploration; not general replay."
     },
     {
       "id": "epilogue-check",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://dotesports.com/gta/guides/gta-6-free-roam-after-story",
+          "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/missables-chapters-2-5",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Pre-finale exploration resumes."
     },
     {
       "id": "epilogue-save",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Keep separate earlier and current saves."
     },
     {
       "id": "epilogue-missables",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "No general mission replay; earlier save required."
     },
     {
       "id": "epilogue-final",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://dotesports.com/gta/guides/gta-6-free-roam-after-story",
+          "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/missables-chapters-2-5",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Direct search-result evidence reviewed; not full certification.",
+      "finding": "Finale accessible again; general replay not available."
     },
     {
       "id": "post-strangers",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gta6walk.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
     },
     {
       "id": "post-merle",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "post-papa",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "post-missing",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
     },
     {
       "id": "post-events",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://www.gtabase.com/fr/gta-6/carte/?feature=random-event"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/",
+        "https://openleonida.com/guides/gta-vi-activities-side-content/"
+      ],
+      "finding": "Dynamic encounters documented; map counts change.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "post-vaults",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "8/8 coffres"
     },
     {
       "id": "post-ufo",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 4,
+        "sources": [
+          "https://gtaguide.fr/articles/gta-6-creatures-mysterieuses-liste-ou-les-trouver/",
+          "https://gameta.gg/gta6/guides/easter-eggs/",
+          "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+          "https://gtaguide.fr/articles/gta-6-ameliorations-permanentes-sante-focus-endurance-quetes/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/gta-6-easter-eggs",
+        "https://gtaguide.fr/articles/gta-6-creatures-mysterieuses-liste-ou-les-trouver/"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Hidden chain near Starlet Motel with stat reward reported; precise triggers not checked."
     },
     {
       "id": "post-skunk",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://cutscenewire.com/games/gta-6/secrets/gta-6-easter-eggs-and-secrets-list/",
+          "https://www.pcgamer.com/games/grand-theft-auto/gta-6-bigfoot-location-skunk-ape/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/gta-6-easter-eggs",
+        "https://gtaguide.fr/articles/gta-6-creatures-mysterieuses-liste-ou-les-trouver/"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Distinguish free observation at Cottonmouth Lake from quest at Skeeter’s Bar."
     },
     {
       "id": "post-bunker",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://cutscenewire.com/games/gta-6/secrets/gta-6-easter-eggs-and-secrets-list/",
+          "https://gtaguide.fr/articles/gta-6-creatures-mysterieuses-liste-ou-les-trouver/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gtaguide.fr/articles/gta-6-creatures-mysterieuses-liste-ou-les-trouver/"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Hamlet bunker creature reported; access details not checked."
     },
     {
       "id": "post-tower",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://gta6bunker.com/easter-eggs/",
+          "https://maxwanted.com/gta-6-easter-eggs/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify alternate locations and permanent availability.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/gta-6-easter-eggs"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Tower scene in southern Vice-Dale County reported; previous Vice City location not corroborated."
     },
     {
       "id": "post-easter",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://cutscenewire.com/games/gta-6/secrets/gta-6-easter-eggs-and-secrets-list/",
+          "https://team-mate.net/en/gta6/guides/secret-places/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/gta-6-easter-eggs",
+        "https://gtaguide.fr/articles/gta-6-creatures-mysterieuses-liste-ou-les-trouver/"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Multiple hidden narrative chains listed; individual rewards and unlocks not fully audited."
     },
     {
       "id": "post-wyman",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.gta6walk.com/fr/guides/voitures-secretes-emplacements/",
+          "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.gta-companion.com/guides/hidden-cars",
+        "https://gtaexplained.com/gta-6-rare-cars/"
+      ],
+      "finding": "Ultimate Edition, chapter 2 strand; first garage location disputed.",
+      "scope": "Search excerpts inspected; no full certification."
     },
     {
       "id": "post-penumbra",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.gta6walk.com/fr/guides/voitures-secretes-emplacements/",
+          "https://cutscenewire.com/games/gta-6/secrets/gta-6-easter-eggs-and-secrets-list/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/gta-6-easter-eggs"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Vespucci Island green sports car reported; exact model and persistence not corroborated."
     },
     {
       "id": "post-thrax",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+        "https://gtasixzone.com/gta-6-rare-cars/",
+        "https://www.gtalab.gg/en/guides/vehicles"
+      ],
+      "finding": "Separate delivery target and keepable variant; No Flusher trail reported.",
+      "scope": "Search excerpts inspected; no full certification."
     },
     {
       "id": "post-ridgway",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://gtaguide.fr/articles/gta-6-vehicules-insolites-fun-ou-trouver-hydroglisseur-helico/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://openleonida.com/guides/gta-vi-rare-cars-locations/",
+        "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+      ],
+      "finding": "Secret bunker/hangar associated with Russo trail; exact access not verified.",
+      "scope": "Search excerpts inspected; no full certification."
     },
     {
       "id": "post-standouts",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.gtabase.com/fr/gta-6/carte/?feature=standout-vehicle",
+          "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify alternate locations and permanent availability.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+        "https://www.gta-companion.com/guides/hidden-cars"
+      ],
+      "finding": "280 variants reported; separate from base-model scans; individual availability not audited.",
+      "scope": "Search excerpts inspected; no full certification."
     },
     {
       "id": "epilogue-collections",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
+          "https://www.gtabase.com/gta-6/map/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify alternate locations and permanent availability.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://vicecityplaybook.com/guides/collectibles-and-activities/",
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "Around 3000 database entries reported; official completion subset only; not exhaustive item audit."
     },
     {
       "id": "post-books",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "30/34 lectures distinctes, échanges compris"
     },
     {
       "id": "post-cards",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "15/18 ensembles complets"
     },
     {
       "id": "post-waink",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "100 lieux"
     },
     {
       "id": "post-playlists",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "2/2 playlists"
     },
     {
       "id": "post-diving",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "33/33 découvertes"
     },
     {
       "id": "post-bottles",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.gtabase.com/gta-6/map/",
+          "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify alternate locations and permanent availability.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/"
+      ],
+      "finding": "Both categories present; counts change across map snapshots.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "post-watches",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.gtabase.com/gta-6/map/",
+          "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify alternate locations and permanent availability.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://vicecityplaybook.com/guides/collectibles-and-activities/"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "34 luxury watches reported from PowerPyx database; individual availability not verified."
     },
     {
       "id": "post-couple",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/",
+          "https://www.gtabase.com/fr/gta-6/missions-secondaires/"
+        ],
+        "priority": "high",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6s-best-lore-drops-happen-when-youre-chilling-with-your-partner-so-stop-leaving-them-at-home-all-the-time/",
+        "https://gta6land.com/fr/fonctionnalites/quality-time-activities"
+      ],
+      "finding": "Reviewer reports unique lore in ordinary outings; activities strengthen relationship.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "post-water",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 2,
+        "sources": [
+          "https://www.gtabase.com/fr/gta-6/missions-secondaires/",
+          "https://www.gtabase.com/gta-6/map/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://gta6tuto.com/wiki/activities/leisure-activities",
+        "https://heistatlas.com/en/guide/activities/"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "Fishing, kayaking and scuba listed; exact unlocks not verified."
     },
     {
       "id": "post-sports",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "Official completion threshold only; other claims pending."
     },
     {
       "id": "post-fitness",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 4,
+        "sources": [
+          "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+          "https://www.gtabase.com/fr/gta-6/missions-secondaires/",
+          "https://allthings.how/gta-6-how-to-level-up-focus/",
+          "https://gtaguide.fr/articles/gta-6-ameliorations-permanentes-sante-focus-endurance-quetes/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://allthings.how/gta-6-non-lethal-takedowns/",
+        "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+      ],
+      "finding": "Focus and strength training supported by game UI and walkthrough.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "post-arcade",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "4/4 jeux"
     },
     {
       "id": "epilogue-trophies",
@@ -1235,63 +3406,207 @@
     },
     {
       "id": "post-target-flamingos",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "100/125 flamants"
     },
     {
       "id": "post-target-meditation",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "15/18 méditations"
     },
     {
       "id": "post-target-styles",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "70/79 styles"
     },
     {
       "id": "post-target-stunts",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "300/397 cascades"
     },
     {
       "id": "post-target-drones",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "42/42 épreuves"
     },
     {
       "id": "post-target-basket",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "90/100 paniers"
     },
     {
       "id": "post-target-races",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "30/40 courses gagnées"
     },
     {
       "id": "post-target-challenges",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "70/80 défis"
     },
     {
       "id": "post-target-shooting",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "42/42 médailles d’or"
     },
     {
       "id": "post-target-kenton",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "5/7 ensembles"
     },
     {
       "id": "post-target-bret",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "100% quota cross-checked; other claims pending",
+      "finding": "15/15 contrats"
     },
     {
       "id": "post-activity-basejump",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://allthings.how/gta-6-activities-list/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "25 base jumps listed; no need to complete all for narrative goal."
     },
     {
       "id": "post-activity-flight",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://allthings.how/gta-6-activities-list/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "202 under-bridge and 40 knife flights listed; exact locations not audited."
     },
     {
       "id": "post-activity-nightlife",
-      "status": "pending"
+      "status": "targeted-review",
+      "inventoryReview": {
+        "status": "triaged",
+        "sourceCount": 1,
+        "sources": [
+          "https://allthings.how/gta-6-activities-list/"
+        ],
+        "priority": "normal",
+        "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
+        "note": "Existing references inventoried only; no external source verification performed in this pass."
+      },
+      "sources": [
+        "https://www.gtabase.com/gta-6/side-missions/",
+        "https://openleonida.com/guides/gta-vi-activities-side-content/"
+      ],
+      "finding": "Dancing and nightlife listed; exact unlocks not checked.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "post-activity-race-rating",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+        "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+      ],
+      "scope": "Official completion threshold only; other claims pending."
+    },
+    {
+      "id": "explore-freddie",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Initial encounter and first quest verified in walkthrough; earliest practical access and later stages pending."
+    },
+    {
+      "id": "explore-scarlet",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Initial encounter and first quest verified in walkthrough; earliest practical access and later stages pending."
+    },
+    {
+      "id": "explore-dodos",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Initial encounter and first quest verified in walkthrough; earliest practical access and later stages pending."
     }
   ]
 }

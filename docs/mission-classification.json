@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-29",
+  "sources": [
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+    "https://www.powerpyx.com/gta-6-prepare-for-vice-city-walkthrough/",
+    "https://gta6wiki.eu/missions/",
+    "https://trackervi.com/walkthrough/"
+  ],
+  "finding": "Counts differ because short tasks and calls are included in some indexes. Secondary indexes explicitly derive from PowerPyx.",
+  "policy": "Preserve all IDs and optional narrative steps; do not claim official mission count or change story denominator until classification audited.",
+  "directlyInspected": [
+    "c2-budget",
+    "c2-billy1",
+    "c2-billy2",
+    "c2-avery",
+    "c2-bowling",
+    "c2-impound",
+    "c3-karim",
+    "c3-billy",
+    "c4-eddie",
+    "c4-date"
+  ]
+}
