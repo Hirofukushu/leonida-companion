@@ -991,9 +991,102 @@ window.LEONIDA_DATA = [
             "hint": "Explore la région lorsque le jeu te permet d’y accéder.",
             "solution": "Parle aux manifestants au sud de VCIA, accepte de laisser tes coordonnées puis attends le contact. La première mission permet un bonus Professionnel en neutralisant le premier garde sans le tuer. Les deux premières missions peuvent être réalisées dans les deux ordres, puis viennent Twin Flames et Dodo Rise. La dernière nécessite Lucia. Les guides divergent sur le personnage requis pour Twin Flames.",
             "sources": [
-            "https://gta6walk.com/guides/strangers-and-freaks/",
+              "https://gta6walk.com/guides/strangers-and-freaks/",
               "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "explore-merle-start",
+            "title": "Une affiche inhabituelle",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suite facultative à découvrir en exploration libre, sans échéance établie.",
+            "hint": "Consulte les messages et repères disponibles.",
+            "solution": "Scanne une affiche No Flushers avec WAiNK, notamment à Corsair Key ou Watson Bay. Suis le message reçu. La quête peut commencer au chapitre 1.",
+            "sources": [
+              "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-final-flush-hidden-side-mission-in-gta-6-and-get-a-permanent-stamina-increase",
+              "https://gta6.house/guides/gta-6-strangers-and-freaks-missions-guide"
+            ]
+          },
+          {
+            "id": "explore-freddie-return",
+            "title": "Retour auprès d’un contact du nord",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suite facultative à découvrir en exploration libre, sans échéance établie.",
+            "hint": "Consulte les messages et repères disponibles.",
+            "solution": "Après la première rencontre et son invitation, termine Retest Freddie’s Defenses. Les guides signalent une récompense et le déblocage d’un phénomène météo.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6-life.com/en/guides/retest-freddies-defenses-walkthrough/"
+            ]
+          },
+          {
+            "id": "explore-scarlet-return",
+            "title": "Deuxième rendez-vous à Grayson",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suite facultative à découvrir en exploration libre, sans échéance établie.",
+            "hint": "Consulte les messages et repères disponibles.",
+            "solution": "Attends le message après la première lecture, puis retourne voir Scarlet pour Scarlet Sun.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6.house/guides/gta-6-strangers-and-freaks-missions-guide"
+            ]
+          },
+          {
+            "id": "explore-dodos-chimp",
+            "title": "Première intervention facultative A",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suite facultative à découvrir en exploration libre, sans échéance établie.",
+            "hint": "Consulte les messages et repères disponibles.",
+            "solution": "Bring Out the Chimp et Sisters of the Sea peuvent être faites dans les deux ordres.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
+            ]
+          },
+          {
+            "id": "explore-dodos-orca",
+            "title": "Première intervention facultative B",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suite facultative à découvrir en exploration libre, sans échéance établie.",
+            "hint": "Consulte les messages et repères disponibles.",
+            "solution": "Sisters of the Sea et Bring Out the Chimp peuvent être faites dans les deux ordres.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
+            ]
+          },
+          {
+            "id": "explore-dodos-twin",
+            "title": "Suite de la rencontre près de l’aéroport",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suite facultative à découvrir en exploration libre, sans échéance établie.",
+            "hint": "Consulte les messages et repères disponibles.",
+            "solution": "Après les deux premières missions, poursuis Twin Flames. Privilégie Lucia : les sources divergent sur l’admissibilité de Jason.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/",
+              "https://gta6.house/guides/gta-6-strangers-and-freaks-missions-guide"
+            ]
+          },
+          {
+            "id": "explore-dodos-finale",
+            "title": "Dernier rendez-vous de cette chaîne",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Suite facultative à découvrir en exploration libre, sans échéance établie.",
+            "hint": "Consulte les messages et repères disponibles.",
+            "solution": "Après Twin Flames, termine Dodo Rise avec Lucia.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/",
+              "https://gta6.house/guides/gta-6-strangers-and-freaks-missions-guide"
             ]
           }
         ]
@@ -1386,7 +1479,7 @@ window.LEONIDA_DATA = [
             "hint": "Examine les affiches au motel puis explore les environs du garage.",
             "solution": "Le numéro de signalement se trouve sur les affiches du motel. En face de chez Moses, explore le bâtiment et photographie les trois indices. Les cartes de la source montrent trois lieux à examiner à Port Gellhorn. La conclusion propose deux parcours selon que tu viens seul ou accompagné ; les deux sont documentés. Pour découvrir une séquence de coopération, viens avec ton partenaire. Retourne au repère après le dernier appel. Des joueurs signalent un blocage possible au chapitre 3 : termine cette enquête au chapitre 2 par prudence.",
             "sources": [
-            "https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations/",
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations/",
               "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-creepy-photos-missing-persons-side-mission-in-gta-6-chapter-2"
             ]
           },
@@ -3914,7 +4007,7 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "confidence": "sourced",
             "sources": [
-            "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-final-flush-hidden-side-mission-in-gta-6-and-get-a-permanent-stamina-increase",
+              "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-final-flush-hidden-side-mission-in-gta-6-and-get-a-permanent-stamina-increase",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
               "https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/"
             ]
