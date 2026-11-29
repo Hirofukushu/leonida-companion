@@ -379,9 +379,11 @@ window.LEONIDA_DATA = [
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations"
+              "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations",
+              "https://gtaaddict.com/gta-6/missions/missable/"
             ],
-            "availability": "recoverable"
+            "availability": "recoverable",
+            "solution": "Sur la table près du lit de Jason."
           },
           {
             "id": "lethal",
@@ -390,9 +392,11 @@ window.LEONIDA_DATA = [
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations"
+              "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations",
+              "https://gtaaddict.com/gta-6/missions/missable/"
             ],
-            "availability": "recoverable"
+            "availability": "recoverable",
+            "solution": "Sur la table du salon."
           },
           {
             "id": "orca",
@@ -401,9 +405,11 @@ window.LEONIDA_DATA = [
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations"
+              "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations",
+              "https://gtaaddict.com/gta-6/missions/missable/"
             ],
-            "availability": "recoverable"
+            "availability": "recoverable",
+            "solution": "Près de la fenêtre est du salon."
           },
           {
             "id": "offhook",
@@ -412,9 +418,11 @@ window.LEONIDA_DATA = [
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations"
+              "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations",
+              "https://gta6ops.com/collectibles/missable-collectibles/"
             ],
-            "availability": "recoverable"
+            "availability": "recoverable",
+            "solution": "Dans la remise sous la maison ; un autre exemplaire est signalé ailleurs."
           },
           {
             "id": "bodycopy",
@@ -423,9 +431,11 @@ window.LEONIDA_DATA = [
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations"
+              "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations",
+              "https://gta6ops.com/collectibles/missable-collectibles/"
             ],
-            "availability": "recoverable"
+            "availability": "recoverable",
+            "solution": "Sur la terrasse arrière près du matériel de sport ; un autre exemplaire est signalé ailleurs."
           }
         ]
       },
@@ -485,10 +495,11 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://gta-top.com/en/gta-6/missables",
               "https://www.gta6walk.com/fr/soluce/chapitre-1/",
-              "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide"
+              "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide",
+              "https://www.gta6walk.com/walkthrough/"
             ],
             "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé.",
-            "solution": "Un guide situe la sortie au début de Bourbier, avant d’atteindre la marina. Fenêtre non confirmée : privilégie la première invitation disponible."
+            "solution": "Réponds dès le message de Cal ; plusieurs guides situent la limite au début de Swamped. Ne présume pas d’une seconde chance."
           }
         ]
       },
@@ -502,10 +513,11 @@ window.LEONIDA_DATA = [
             "kind": "unique",
             "confidence": "check",
             "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé.",
-            "solution": "Deux guides situent cet accessoire sur le pont intermédiaire du yacht, près du couple à proximité de la descente. Vérifie sur place ; disponibilité ultérieure non confirmée.",
+            "solution": "Parle au couple près de l’escalier du pont intermédiaire ; range l’accessoire dans la garde-robe si obtenu.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-1-liste/",
-              "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide"
+              "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide",
+              "https://allgtaworld.com/guides/gta-6-missables"
             ]
           },
           {
@@ -518,11 +530,12 @@ window.LEONIDA_DATA = [
               "https://leonipedia.com/fr/guides/missables/",
               "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/",
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-1-liste/",
-              "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide"
+              "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide",
+              "https://allgtaworld.com/guides/gta-6-missables"
             ],
             "safeTitle": "Accessoire facultatif à vérifier",
             "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé.",
-            "solution": "Un guide situe les lunettes dans la salle de bains de la caravane. Inspecte cette pièce avant de partir ; emplacement précis non confirmé."
+            "solution": "Inspecte l’étagère de la salle de bains et range l’accessoire dans la garde-robe si obtenu."
           },
           {
             "id": "donnie-revolver",
@@ -1183,10 +1196,11 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Explore la laverie.",
             "hint": "Explore la laverie.",
-            "solution": "Cherche au-dessus d'une machine à laver. Les sources divergent sur le caractère manquable.",
+            "solution": "Inspecte la laverie avant Checking Out ; la localisation exacte reste à confirmer.",
             "sources": [
               "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
-              "https://oggo.gg/guides/gta-6-chapter-2-walkthrough-missions-missables-point-of-no-return"
+              "https://oggo.gg/guides/gta-6-chapter-2-walkthrough-missions-missables-point-of-no-return",
+              "https://gta6ops.com/collectibles/missable-collectibles/"
             ]
           },
           {
@@ -1561,11 +1575,12 @@ window.LEONIDA_DATA = [
             "title": "Équipement à vérifier avant de quitter la pièce",
             "detail": "Inspecte le lit avant de poursuivre.",
             "hint": "Inspecte le lit avant de poursuivre.",
-            "solution": "PowerPyx confirme un équipement sur le lit ; d'autres guides divergent sur son modèle et son unicité. Récupère-le si le jeu le propose.",
+            "solution": "Inspecte le lit avant de quitter le motel ; variante exacte à confirmer.",
             "kind": "unique",
             "sources": [
               "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
-              "https://game-checklists.com/gta6/guides/missables/"
+              "https://game-checklists.com/gta6/guides/missables/",
+              "https://www.gta6walk.com/walkthrough/"
             ],
             "confidence": "check"
           },
@@ -1944,10 +1959,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte la salle de bains.",
             "hint": "Inspecte la salle de bains.",
-            "solution": "Le guide français situe cette lecture dans la salle de bains. L'accès au logement peut disparaître ; pas de preuve que le titre soit exclusif.",
+            "solution": "Lis le livre près de la baignoire avant de quitter le logement.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
-              "https://gtahubmap.com/fr/guides/missables/"
+              "https://gtahubmap.com/fr/guides/missables/",
+              "https://gta6ops.com/collectibles/missable-collectibles/"
             ]
           },
           {
@@ -1957,10 +1973,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte la table du salon.",
             "hint": "Inspecte la table du salon.",
-            "solution": "Le guide français situe cette lecture sur la table du salon. La possibilité d'en trouver un autre exemplaire reste à confirmer.",
+            "solution": "Lis le livre près du téléviseur avant de quitter le logement.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
-              "https://gtahubmap.com/fr/guides/missables/"
+              "https://gtahubmap.com/fr/guides/missables/",
+              "https://gta6ops.com/collectibles/missable-collectibles/"
             ]
           },
           {
@@ -1970,11 +1987,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte les objets et l’ordinateur dans la chambre.",
             "hint": "Inspecte les objets et l’ordinateur dans la chambre.",
-            "solution": "Le portable de Vanessa fournit le code 92665 pour le garage de Del Rio Boulevard à La Perle. Les guides PC Gamer et GamesRadar documentent cette piste et la Pfister Growler rose. À faire avant le changement de logement ; le blocage exact du clavier après le chapitre reste discuté.",
+            "solution": "Consulte le portable : Muffins, Queen, 15, puis le message. Le code de garage signalé est 92665. Fais-le avant le braquage.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-laptop-password-aunties-place-la-perle/",
               "https://www.gamesradar.com/games/grand-theft-auto/gta-6-growler-pink-porsche/",
-              "https://game-checklists.com/gta6/guides/missables/"
+              "https://game-checklists.com/gta6/guides/missables/",
+              "https://gta6ops.com/collectibles/missable-collectibles/"
             ]
           },
           {
@@ -2212,11 +2230,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Dès que l'icône de sablier apparaît, donne la priorité à cette course.",
             "hint": "Dès que l'icône de sablier apparaît, donne la priorité à cette course.",
-            "solution": "Après Bumper to Bumper, Yago propose une course temporaire. Fais-la dès l'appel ; ne te fie pas à une durée précise non confirmée. PowerPyx la classe explicitement comme manquable.",
+            "solution": "Réponds dès l’apparition du sablier ; la durée exacte n’est pas établie.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
-              "https://game-checklists.com/gta6/guides/missables/"
+              "https://game-checklists.com/gta6/guides/missables/",
+              "https://gta6vcity.com/en/guides/gta6-missable-missions/"
             ],
             "availability": "missable"
           },
@@ -2280,10 +2299,11 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Inspecte les objets accessibles avant de terminer.",
             "hint": "Inspecte les objets accessibles avant de terminer.",
-            "solution": "Les guides de ratables signalent le Kalinga .50 de Gil pendant cette mission ; emplacement exact non confirmé dans les extraits consultés.",
+            "solution": "Inspecte le coffre d’entraînement pendant Safe Word ; vérifie la variante dans ton inventaire.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
-              "https://game-checklists.com/gta6/guides/missables/"
+              "https://game-checklists.com/gta6/guides/missables/",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
             ]
           },
           {
@@ -2293,10 +2313,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte le sol dans la pièce des photos avant de partir.",
             "hint": "Inspecte le sol dans la pièce des photos avant de partir.",
-            "solution": "Le guide français situe le pistolet de Monty au sol dans cette pièce. Les sources divergent sur le numéro exact du modèle ; récupère l'objet identifié par le jeu avant de terminer la mission.",
+            "solution": "Inspecte le sol de la salle photo pendant The Missing Link avant de poursuivre.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-soluce-mission-the-missing-link/",
-              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/"
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
+              "https://gta6ops.com/collectibles/missable-collectibles/"
             ],
             "availability": "missable"
           },
@@ -2968,12 +2989,13 @@ window.LEONIDA_DATA = [
             "title": "Bad Driver! — rencontre facultative",
             "detail": "Réponds à la demande rapidement, avant Power Play.",
             "hint": "Réponds à la demande rapidement, avant Power Play.",
-            "solution": "Andrea indique un bar de Millport, dans le comté de Lummox. Plusieurs guides signalent que la mission disparaît au lancement de Power Play. Le choix de dialogue est traité séparément au niveau 3.",
+            "solution": "Priorité après Party Hard et avant Power Play selon le guide ; échéance à confirmer dans le jeu.",
             "kind": "urgent",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
               "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
-              "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+              "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
             ],
             "confidence": "sourced",
             "availability": "missable"
@@ -3087,12 +3109,13 @@ window.LEONIDA_DATA = [
             "title": "This is a Free Call From… — invitation à durée limitée",
             "detail": "Avec Lucia, donne la priorité au sablier dès son apparition.",
             "hint": "Avec Lucia, donne la priorité au sablier dès son apparition.",
-            "solution": "Le marqueur Pick Up Shayna est signalé près de Hamlet. Réponds dès que l'appel apparaît et suis le journal. Le délai précis n'est pas confirmé.",
+            "solution": "Réponds dès le sablier avec Lucia. Certains guides signalent une apparition dès le chapitre 3.",
             "kind": "urgent",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
-              "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+              "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+              "https://gta6vcity.com/en/guides/gta6-missable-missions/"
             ],
             "confidence": "sourced",
             "availability": "missable"
@@ -3207,12 +3230,13 @@ window.LEONIDA_DATA = [
             "title": "Pilot Pete — équipement unique",
             "detail": "Inspecte l'arrière du hangar au premier rendez-vous.",
             "hint": "Inspecte l'arrière du hangar au premier rendez-vous.",
-            "solution": "Les guides concordent sur un équipement unique posé sur une table derrière la porte rouge. Récupère-le avant de quitter le hangar.",
+            "solution": "Inspecte la pièce arrière du hangar pendant Passing the Torch.",
             "kind": "unique",
             "sources": [
               "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/",
               "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
-              "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/"
+              "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
             ],
             "confidence": "sourced",
             "availability": "missable"
@@ -3563,11 +3587,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Crée un emplacement manuel séparé avant d'accepter de poursuivre.",
             "hint": "Crée un emplacement manuel séparé avant d'accepter de poursuivre.",
-            "solution": "Conserve la sauvegarde réalisée avant Meet Abe, idéalement avant les transferts irréversibles. Choisis Postpone si tu souhaites encore améliorer les critères. Le retour après générique permet de reprendre l'exploration, mais ne remplace pas une sauvegarde de précaution.",
+            "solution": "Conserve un emplacement distinct avant Protective Custody et avant The End of the Road.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/",
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-5-liste/",
-              "https://www.theverge.com/entertainment/1043362/grand-theft-auto-6-ending"
+              "https://www.theverge.com/entertainment/1043362/grand-theft-auto-6-ending",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
             ]
           },
           {
@@ -3655,12 +3680,13 @@ window.LEONIDA_DATA = [
             "title": "Vérifier les occasions manquées",
             "detail": "Consulte les anciennes fiches marquées définitivement manquables.",
             "hint": "Consulte les anciennes fiches marquées définitivement manquables.",
-            "solution": "Une invitation temporaire, un objet unique dans un lieu fermé ou une interaction de chapitre ne revient pas nécessairement. Ne considère pas la liste du 100 % comme une preuve de disponibilité de chaque récompense.",
+            "solution": "Les missions passées ne sont pas rejouables directement ; recharge une sauvegarde antérieure pour les occasions perdues.",
             "kind": "urgent",
             "confidence": "sourced",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
-              "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/"
+              "https://www.gta6walk.com/fr/guides/apres-la-fin-post-game/",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
             ]
           },
           {
@@ -3686,12 +3712,13 @@ window.LEONIDA_DATA = [
             "title": "Reprendre les contacts en attente",
             "detail": "Surveille les appels des personnages rencontrés auparavant.",
             "hint": "Surveille les appels des personnages rencontrés auparavant.",
-            "solution": "Les séries peuvent demander plusieurs jours, voire semaines en jeu. Compare les marqueurs avec les fiches des anciens chapitres ; les séries reprises ne signifient pas que chaque invitation temporaire revient.",
+            "solution": "Les chaînes nécessaires aux trophées restent accessibles après l’histoire selon PowerPyx ; les activités temporaires sont à distinguer.",
             "kind": "general",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://www.gtabase.com/fr/gta-6/missions-dinconnus/"
+              "https://www.gtabase.com/fr/gta-6/missions-dinconnus/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
             ]
           },
           {
@@ -4079,11 +4106,12 @@ window.LEONIDA_DATA = [
             "title": "Progression officielle (facultatif)",
             "detail": "Consulte les objectifs du jeu seulement si tu en as envie.",
             "hint": "Consulte les objectifs du jeu seulement si tu en as envie.",
-            "solution": "Le guide conserve cette ancienne case pour compatibilité. La liste officielle du 100 % ne représente pas toutes les découvertes possibles et n'est pas un objectif imposé.",
+            "solution": "Les objets perdus ne bloquent pas nécessairement le 100 % : les seuils de collection sont inférieurs aux totaux disponibles.",
             "kind": "general",
             "confidence": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://gta6ops.com/collectibles/missable-collectibles/"
             ]
           }
         ]
