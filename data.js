@@ -3946,12 +3946,15 @@ window.LEONIDA_DATA = [
             "title": "Lectures et magazines",
             "detail": "Explore les échanges de livres et commerces accessibles.",
             "hint": "Explore les échanges de livres et commerces accessibles.",
-            "solution": "La carte GTABase distingue échanges de livres, bandes dessinées, magazines et magazines de style. Vérifie les fiches antérieures pour les exemplaires liés à un logement.",
+            "solution": "30 lectures sur 34, échanges de livres compris, pour le 100 %.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
               "https://www.gtabase.com/gta-6/map/",
-              "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+              "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
             ]
           },
           {
@@ -3959,12 +3962,14 @@ window.LEONIDA_DATA = [
             "title": "Cartes à collectionner",
             "detail": "Choisis un ensemble à rechercher.",
             "hint": "Choisis un ensemble à rechercher.",
-            "solution": "PowerPyx recense 18 ensembles, totalisant 480 cartes distinctes. Les emplacements sont regroupés par ensemble dans le guide ; aucun besoin de tout obtenir pour ce carnet.",
+            "solution": "15 ensembles complets sur 18 pour le 100 % ; 3 pour le trophée dédié.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
-              "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/"
+              "https://www.powerpyx.com/gta-6-collectible-guide-progress-database/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
             ]
           },
           {
@@ -3972,12 +3977,15 @@ window.LEONIDA_DATA = [
             "title": "Repères WAiNK",
             "detail": "Explore les curiosités, sculptures et monuments.",
             "hint": "Explore les curiosités, sculptures et monuments.",
-            "solution": "Les points WAiNK se trouvent notamment en extérieur. Le guide dédié les classe par catégorie et fournit des emplacements ; utilise le scanner et la carte selon les indications du jeu.",
+            "solution": "100 scans WAiNK pour le 100 %. Le total publié varie selon les guides.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-waink-scan-locations/",
-              "https://www.gtabase.com/gta-6/map/"
+              "https://www.gtabase.com/gta-6/map/",
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
             ]
           },
           {
@@ -3985,11 +3993,14 @@ window.LEONIDA_DATA = [
             "title": "Playlists cachées",
             "detail": "Observe les affiches susceptibles d'être scannées.",
             "hint": "Observe les affiches susceptibles d'être scannées.",
-            "solution": "PowerPyx décrit deux playlists uniques obtenues via cinq éléments. Le guide précise que le suivi individuel des affiches nécessite parfois de retourner sur place.",
+            "solution": "2 playlists uniques sur 2 pour le 100 %.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations"
+              "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations",
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
             ]
           },
           {
@@ -3997,12 +4008,15 @@ window.LEONIDA_DATA = [
             "title": "Épaves et trésors sous-marins",
             "detail": "Poursuis les sites de plongée de Kenton et explore librement.",
             "hint": "Poursuis les sites de plongée de Kenton et explore librement.",
-            "solution": "La carte GTABase distingue trésors, épaves et découvertes sous-marines. La fiche Search the Dive Sites donne accès aux positions des sites de Kenton.",
+            "solution": "33 découvertes sous-marines sur 33 pour le 100 %.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
               "https://www.gtabase.com/gta-6/strangers/search-the-dive-sites",
-              "https://www.gtabase.com/gta-6/map/"
+              "https://www.gtabase.com/gta-6/map/",
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
             ]
           },
           {
@@ -4093,12 +4107,14 @@ window.LEONIDA_DATA = [
             "title": "Jeux d'arcade et défis",
             "detail": "Découvre les mini-jeux sans objectif de performance imposé.",
             "hint": "Découvre les mini-jeux sans objectif de performance imposé.",
-            "solution": "Les guides répertorient quatre jeux d'arcade et des défis variés. Le guide des défis peut servir à sélectionner ceux qui t'intéressent.",
+            "solution": "Jouer aux quatre jeux vidéo recensés pour le 100 %.",
             "kind": "general",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
-              "https://www.powerpyx.com/gta-6-all-challenges-guide/"
+              "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
             ]
           },
           {
@@ -4113,6 +4129,154 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
               "https://gta6ops.com/collectibles/missable-collectibles/"
             ]
+          }
+        ]
+      },
+      {
+        "title": "Objectifs complémentaires du 100 %",
+        "items": [
+          {
+            "id": "post-target-flamingos",
+            "title": "Flamants — collection",
+            "detail": "100 sur 125 pour le 100 %.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
+            ],
+            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+          },
+          {
+            "id": "post-target-meditation",
+            "title": "Méditations",
+            "detail": "15 sur 18 pour le 100 %.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
+            ],
+            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+          },
+          {
+            "id": "post-target-styles",
+            "title": "Styles vestimentaires et accessoires",
+            "detail": "70 sur 79 pour le 100 %.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
+            ],
+            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+          },
+          {
+            "id": "post-target-stunts",
+            "title": "Cascades",
+            "detail": "300 sur 397 pour le 100 %.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
+            ],
+            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+          },
+          {
+            "id": "post-target-drones",
+            "title": "Épreuves de drones",
+            "detail": "42 épreuves pour le 100 %.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
+            ],
+            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+          },
+          {
+            "id": "post-target-basket",
+            "title": "Basketball",
+            "detail": "90 paniers sur 100 pour le 100 %.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
+            ],
+            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+          },
+          {
+            "id": "post-target-races",
+            "title": "Courses",
+            "detail": "30 victoires sur 40 pour le 100 %.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
+            ],
+            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+          },
+          {
+            "id": "post-target-challenges",
+            "title": "Défis",
+            "detail": "70 sur 80 pour le 100 %.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
+            ],
+            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+          },
+          {
+            "id": "post-target-shooting",
+            "title": "Stand de tir",
+            "detail": "42 médailles d’or pour le 100 %.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
+            ],
+            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+          },
+          {
+            "id": "post-target-kenton",
+            "title": "Trésors de Kenton",
+            "detail": "5 ensembles sur 7 pour la ligne dédiée ; les découvertes sous-marines ont leur propre objectif.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
+            ],
+            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
+          },
+          {
+            "id": "post-target-bret",
+            "title": "Contrats de chasse de Bret",
+            "detail": "15 sur 15 pour le 100 %.",
+            "kind": "collect",
+            "confidence": "sourced",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://team-mate.net/en/gta6/database/collectibles/",
+              "https://www.gta6walk.com/collectibles/"
+            ],
+            "solution": "Consulte le compteur correspondant dans le menu Progression du jeu et les guides liés. Coche cette fiche lorsque le seuil indiqué est atteint."
           }
         ]
       }
