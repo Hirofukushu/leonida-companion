@@ -306,9 +306,10 @@
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
         "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/",
         "https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/",
-        "https://goleonida.com/guides/missables"
+        "https://goleonida.com/guides/missables",
+        "https://allgtaworld.com/guides/gta-6-missables"
       ],
-      "scope": "2026-11-29: targeted comparison of retrieved excerpts from https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/, https://goleonida.com/guides/missables; source independence and exact gameplay not certified. Earlier URLs retained as leads.",
+      "scope": "2026-11-29: ALLGTA World attributes an order-dependent store closure to IGN; precaution only.",
       "finding": "Termine la demande pendant le chapitre 1, avant Tourist Trap par prudence."
     },
     {
@@ -343,12 +344,13 @@
       "id": "cal-bar",
       "status": "targeted-review",
       "sources": [
-        "https://gta.guide/gta-6/guides/walkthrough",
-        "https://gtaguides.org/gta-6/interactive-map/guides/chapter-1-missables/",
-        "https://www.gta6walk.com/walkthrough/errands-chapter-1/"
+        "https://www.gtabase.com/gta-6/missions/ring-the-bell",
+        "https://heistbook.com/missions/ring-the-bell/",
+        "https://game-checklists.com/gta6/guides/missables/",
+        "https://allgtaworld.com/guides/gta-6-missables"
       ],
-      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
-      "finding": "Invitation after Day Release; guides recommend before meeting Brian in Swamped. Later availability not established."
+      "scope": "2026-11-29: ALLGTA World reports early Swamped window; exact cutoff not independently verified.",
+      "finding": "Accepte de raccompagner Cal et termine le trajet. Refuser les boissons est possible. Aucun effet précis sur le profil criminel n’est établi. Les guides divergent sur le 100 % et la dernière occasion."
     },
     {
       "id": "lucia-glasses",
@@ -535,10 +537,16 @@
       "id": "ch1-clothes",
       "status": "targeted-review",
       "sources": [
+        "https://www.supersoluce.com/soluce/gta-vi/les-missions-optionnelles-du-chapitre-1?support=ps5",
+        "https://atlasgta6.com/fr-FR/missions/coming-home",
+        "https://grandsix.gg/fr/missions/feng-shui/",
+        "https://missiondex.com/fr/missions-principales/mission-coming-home/",
         "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
-        "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
+        "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/",
+        "https://www.gta6walk.com/collectibles/missables/"
       ],
-      "scope": "Existence and placement before Coming Home corroborated; individual price and precise effects pending."
+      "scope": "2026-11-29: GTA6Walk explicitly lists the errand as time-limited.",
+      "finding": "Va au Manatee’s Rest et parle à l'amie de Lucia pour récupérer ses vêtements. Fais cette course avant Coming Home. Les guides orthographient différemment le prénom de cette amie ; le nom exact affiché en jeu reste à confirmer. Les cinq préparatifs ensemble sont associés à un niveau initial de relation de trois cœurs sur quatre selon GTA6Walk."
     },
     {
       "id": "ch1-clockout",
@@ -771,12 +779,13 @@
       "id": "c2-rent",
       "status": "targeted-review",
       "sources": [
-        "https://game-checklists.com/gta6/guides/missables/",
-        "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
-        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+        "https://www.powerpyx.com/gta-6-behind-on-payments-walkthrough/",
+        "https://metaforge.app/gta-6/gta-6-chapter-2-missables-point-of-no-return",
+        "https://www.vyceframes.com/en/guides/missables",
+        "https://heistplaybook.com/guides/gta-6-missables/"
       ],
-      "scope": "Current index or targeted missable review only; no full certification.",
-      "finding": "Necklace recovery conditional on prior purchase; price can increase, pay early."
+      "scope": "2026-11-29: multiple summaries cite VICE; no independent confirmation.",
+      "finding": "Si le collier a été acheté au chapitre 1, règle la note auprès de Linda avec Lucia pour le récupérer. Le montant initial rapporté est de 900 $ ; vérifie le montant affiché."
     },
     {
       "id": "motel-mags",
@@ -1158,9 +1167,11 @@
       "id": "c2-bowling-extra",
       "status": "targeted-review",
       "sources": [
+        "https://gtahubmap.com/en/guides/missables/",
         "https://nextlevelguides.app/gta-6/missables/"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "2026-11-29: GTA Hub attributes repeat availability to PowerPyx.",
+      "finding": "Inspecte la zone de billard et la pièce latérale pour les objets facultatifs. Le guide rapporte que l’activité peut revenir au chapitre 3 après un délai ; ne la considère pas comme définitivement perdue."
     },
     {
       "id": "c2-checkout-equipment",
@@ -1519,10 +1530,12 @@
         "https://gta6fg.com/guides/choices/",
         "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
         "https://gtascoop.com/guides/gta-6-missables/",
-        "https://www.gamebrief.net/gta-6/gta-6-missables-time-sensitive-missions"
+        "https://www.gamebrief.net/gta-6/gta-6-missables-time-sensitive-missions",
+        "https://www.vyceframes.com/en/guides/missables",
+        "https://heistplaybook.com/guides/gta-6-missables/"
       ],
-      "scope": "2026-11-29: targeted comparison of retrieved excerpts from https://www.gamebrief.net/gta-6/gta-6-missables-time-sensitive-missions; source independence and exact gameplay not certified. Earlier URLs retained as leads.",
-      "finding": "Si tu as refusé la proposition initiale, rappelle le personnage avant la fin du chapitre par prudence. Le guide rapporte un risque de perdre la suite ; confirmation indépendante encore nécessaire."
+      "scope": "2026-11-29: two summaries cite VICE; not independent.",
+      "finding": "Si tu conserves l’objet et refuses la proposition initiale, rappelle Halifax avant la transition. VICE est cité pour le risque de perdre la suite ; délai exact inconnu."
     },
     {
       "id": "c3-wheels",
@@ -1808,9 +1821,14 @@
       "id": "c3-redbag",
       "status": "targeted-review",
       "sources": [
-        "https://whofinished.com/en/guides/gta-6-choices"
+        "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
+        "https://game-checklists.com/gta6/guides/missables/",
+        "https://gtavihub.pl/en/guides/chapter-3-choices/",
+        "https://whofinished.com/en/guides/gta-6-choices",
+        "https://www.vyceframes.com/en/guides/missables"
       ],
-      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
+      "scope": "2026-11-29: Vyceframes attributes amount to Beebom and VICE.",
+      "finding": "Pendant Bricked Up, examine le sac dans la première pièce avant de partir. Une somme de 3 500 $ est rapportée ; ne présume pas un bonus de profil garanti."
     },
     {
       "id": "ch3-save",
@@ -1952,11 +1970,13 @@
       "id": "c4-pool",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+        "https://vicesoluce.fr/actus/gta-6-chapitre-4-toutes-les-missions-soluce",
+        "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-4-et-ordre-des-missions/",
+        "https://gta6ops.com/collectibles/missable-collectibles/"
       ],
-      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
-      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
+      "scope": "2026-11-29: GTA6Ops cites PowerPyx for balcony trigger.",
+      "finding": "Le rendez-vous peut être lancé sur le balcon sans marqueur séparé. Si le dialogue manque, aucune méthode de récupération n’est vérifiée."
     },
     {
       "id": "c4-cars",
@@ -2459,11 +2479,14 @@
       "id": "c4-heist-item",
       "status": "targeted-review",
       "sources": [
+        "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
+        "https://gtahubmap.com/fr/guides/missables/",
         "https://gta6ops.com/collectibles/missable-collectibles/",
         "https://www.vicecitytracker.com/unique-weapons",
         "https://gta6wiki.eu/guides/gta-6-unique-weapon-locations/"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "2026-11-29: GTA6Ops identifies variant and pickup timing.",
+      "finding": "Pendant VCIA Takedown, inspecte le sol près d’Andrea avant de monter dans le véhicule. La variante LMG-6 de Francisco est rapportée ; récupération ultérieure non établie."
     },
     {
       "id": "c4-money",
@@ -3986,9 +4009,10 @@
       "status": "targeted-review",
       "sources": [
         "https://theleonida.com/activities/random-events",
-        "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters"
+        "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters",
+        "https://allgtaworld.com/guides/gta-6-missables"
       ],
-      "scope": "Search excerpts retrieved 2026-11-29; source independence not established; display chapter not unlock; no gameplay test.",
+      "scope": "2026-11-29: order trap reported via IGN; no exclusive trigger established.",
       "finding": "Un perroquet indique une cache. Explore les environs du générateur. Ce lieu fixe n’est pas nécessairement un événement aléatoire."
     },
     {
@@ -4164,12 +4188,12 @@
     },
     {
       "id": "enc-rusty-drunk",
-      "status": "targeted-review",
+      "status": "pending-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
       "finding": "Un client demande de l'aide pour rentrer."
     },
     {
@@ -4177,29 +4201,30 @@
       "status": "targeted-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
-        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://gtarocks.com/en/random-events"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
-      "finding": "Une interaction facultative est rapportée à plusieurs endroits."
+      "scope": "2026-11-29: GTA Rocks locates the gang-tip encounter in La Perle, not Keys.",
+      "finding": "Un passant demande une cigarette et peut indiquer une planque. Déclenchement non garanti."
     },
     {
       "id": "enc-kolt-ambush",
-      "status": "targeted-review",
+      "status": "pending-review",
       "sources": [
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
         "https://www.districtvi.games/fr/map/c/random-events"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
       "finding": "Une embuscade peut survenir après le déblocage des opérations adverses."
     },
     {
       "id": "enc-atv-rally",
-      "status": "targeted-review",
+      "status": "pending-review",
       "sources": [
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
         "https://www.districtvi.games/fr/map/c/random-events"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
       "finding": "Un défi facultatif avec mise de 500 $ est rapporté."
     },
     {
@@ -4207,69 +4232,73 @@
       "status": "targeted-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
-        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
-      "finding": "Caleb demande un trajet ; écoute ses indications."
+      "scope": "2026-11-29: GTA6Ops and Tracker excerpts support encounter; exact trigger uncertain.",
+      "finding": "Un conducteur de tracteur demande de l’aide pour livrer sa remorque. Suis les choix affichés ; une casquette Stanley Engines est rapportée. Le chapitre 2 avec Lucia est indiqué par un guide."
     },
     {
       "id": "enc-harper-dog",
       "status": "targeted-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
-        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://www.districtvi.games/fr/map/c/random-events"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
-      "finding": "Harper demande de l'aide pour retrouver son chien."
+      "scope": "2026-11-29: GTA6Ops and GTA Scoop describe same encounter; exact unlock unknown.",
+      "finding": "Accompagne Harper jusqu’au garage si tu acceptes de l’aider. Suis les indications pour retrouver son chien ; les récompenses et le chapitre précis varient selon les comptes rendus."
     },
     {
       "id": "enc-farm-wife",
-      "status": "targeted-review",
+      "status": "pending-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
       "finding": "Une femme sollicite ton aide ; suis les choix affichés."
     },
     {
       "id": "enc-beach-grappler",
-      "status": "targeted-review",
+      "status": "pending-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
       "finding": "Un défi de lutte est rapporté, avec une récompense de 1 000 $."
     },
     {
       "id": "enc-bikini-robbery",
-      "status": "targeted-review",
+      "status": "pending-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
       "finding": "Deux personnes ont besoin d'aide pour sortir."
     },
     {
       "id": "enc-sewer-voice",
-      "status": "targeted-review",
+      "status": "pending-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
       "finding": "Une conversation peut se poursuivre à un autre endroit."
     },
     {
       "id": "enc-ai-ceo",
-      "status": "targeted-review",
+      "status": "pending-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
       "finding": "Un ancien dirigeant parle de sa vie ; aucune récompense établie."
     },
     {
@@ -4279,37 +4308,37 @@
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
-      "finding": "Trois médailles d'or dans une épreuve sont rapportées comme condition."
+      "scope": "2026-11-29: GTA6Ops explicitly reports trigger.",
+      "finding": "Si Jackson t’aborde, écoute sa proposition de trajet. Le seuil exact et le chapitre restent à confirmer."
     },
     {
       "id": "enc-kitty-tail",
-      "status": "targeted-review",
+      "status": "pending-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
       "finding": "Une autre manière de découvrir un laboratoire est rapportée."
     },
     {
       "id": "enc-prepper",
-      "status": "targeted-review",
+      "status": "pending-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
       "finding": "Un occupant propose des défis facultatifs."
     },
     {
       "id": "enc-barn",
-      "status": "targeted-review",
+      "status": "pending-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
       "finding": "Une personne retenue demande de l'aide."
     },
     {
@@ -4317,30 +4346,52 @@
       "status": "targeted-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
-        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters",
+        "https://gtarocks.com/en/random-events"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
-      "finding": "Une apparition est rapportée ; conditions précises incertaines."
+      "scope": "2026-11-29: Tracker and GTA Rocks place it in Lummox County; exact conditions uncertain.",
+      "finding": "Une apparition nocturne est rapportée sur cette route. Les heures et conditions exactes ne sont pas garanties."
     },
     {
       "id": "enc-self-driving",
-      "status": "targeted-review",
+      "status": "pending-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
       "finding": "Le système antivol peut prendre le contrôle du véhicule."
     },
     {
       "id": "enc-atm-request",
-      "status": "targeted-review",
+      "status": "pending-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
       "finding": "Une personne demande de l'argent après un retrait."
+    },
+    {
+      "id": "ch1-floor-stash",
+      "status": "targeted-review",
+      "sources": [
+        "https://heistplaybook.com/guides/gta-6-missables/",
+        "https://www.vyceframes.com/en/guides/missables",
+        "https://gta-top.com/en/gta-6/missables"
+      ],
+      "scope": "2026-11-29: published guide excerpts; no gameplay validation.",
+      "finding": "Récupère l’argent de la cache avant Tourist Trap. Les guides signalent que cette réserve ne sera plus accessible ensuite. Utilise ou place les fonds selon tes besoins."
+    },
+    {
+      "id": "c2-free-registration",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtahubmap.com/en/guides/missables/"
+      ],
+      "scope": "2026-11-29: published guide excerpts; no gameplay validation.",
+      "finding": "Le premier enregistrement gratuit auprès de Moses est rapporté par GTA Hub, qui cite GTABase. Vérifie le prix affiché avant de confirmer."
     }
   ]
 }
