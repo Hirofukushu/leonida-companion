@@ -1023,6 +1023,12 @@ window.LEONIDA_TIMELINE = {
           "timing": "after",
           "category": "side",
           "placement": "indicative"
+        },
+        "enc-sahara-delivery": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "general",
+          "placement": "indicative"
         }
       },
       "notes": "Ordre indicatif selon PowerPyx ; certaines missions simultanées. Les 38 entrées du sommaire sont représentées par des missions ou des sous-objectifs. Les activités ouvertes sans déclencheur précis sont rattachées à titre de repère."
