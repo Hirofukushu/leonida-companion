@@ -3,7 +3,7 @@ test('startup, navigation and reload preserve a working interface',async({page})
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('./');
  await expect(page.locator('#main')).not.toBeEmpty();
- await expect(page.locator('#app-version')).toHaveText('v0.9.0');
+ await expect(page.locator('#app-version')).toHaveText('v1.0.0-rc.1');
  await page.locator('.sidebar > nav > button[data-view="chapitres"]').click();
  await expect(page.locator('.sidebar > nav > button[data-view="chapitres"]')).toHaveClass(/active/);
  await expect(page.locator('#main')).not.toBeEmpty();
@@ -122,4 +122,16 @@ test('passive companion supports two-step progression without exposing future mi
  await expect(page.locator('.mission-detail')).toBeVisible();
  await page.reload();
  await expect(page.locator('.passive-panel')).toHaveCount(0);
+});
+
+test('stage recommendations respect after-mission gating and retain expiring opportunities',async({page})=>{
+ await page.goto('./');
+ const seed=async(done)=>{await page.evaluate(done=>{const k='leonida-companion-state-v1';const s=JSON.parse(localStorage.getItem(k)||'{}');s.chapter='1';s.progressChapter='1';s.currentMission={'1':'route-recalibration'};s.checked=done?{'route-recalibration':true}:{};localStorage.setItem(k,JSON.stringify(s));},done);await page.reload();await page.locator('[data-dashboard-resume]').click();};
+ await seed(false);
+ await expect(page.locator('.mission-briefing')).not.toContainText('Vérifier la réserve du domicile');
+ await seed(true);
+ await expect(page.locator('.mission-briefing')).toContainText('Vérifier la réserve du domicile');
+ await page.locator('[data-passive-toggle]').click();
+ await expect(page.locator('.passive-panel')).toContainText('Vérifier la réserve du domicile');
+ await expect(page.locator('.passive-panel [data-task]')).toHaveCount(0);
 });
