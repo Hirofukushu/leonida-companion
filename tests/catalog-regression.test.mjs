@@ -14,3 +14,5 @@ test('v0346 IDs retained',()=>{for(const id of ["prologue-sauvegarde","route-gea
 test('new exploration entries are epilogue only',()=>{for(const i of all.filter(i=>i.id.startsWith('post-activity-')))assert.ok(chapters.at(-1).groups.some(g=>g.items.includes(i)),i.id)});
 
 test('audited early activity timing',()=>{const l=w.LEONIDA_TIMELINE.links;assert.equal(l['ch1-cal-fishing'].mission,'route-feng');assert.equal(l['cal-bar'].mission,'route-swamped');assert.equal(l['cal-bar'].reminderUntil,'route-tourist');assert.equal(all.find(i=>i.id==='cal-bar').confidence,'check');assert.equal(all.find(i=>i.id==='ch1-cal-fishing').confidence,'check')});
+
+test('audited chapter four activity windows',()=>{const l=w.LEONIDA_TIMELINE.chapters['4'].links;assert.equal(l['c4-shayna'].mission,'c4-lawyer');assert.equal(l['felipe'].reminderUntil,'c4-power');assert.equal(all.find(i=>i.id==='c4-shayna').confidence,'check');assert.equal(all.find(i=>i.id==='felipe').availability,'missable')});

@@ -1152,10 +1152,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Explore la réception.",
             "hint": "Explore la réception.",
-            "solution": "Lis le magazine posé à la réception. Cet emplacement risque de disparaître ; l'existence d'un autre exemplaire n'est pas établie.",
+            "solution": "Lis les deux exemplaires à la réception et à la cafétéria avant le départ. Des exemplaires alternatifs existent selon PowerPyx.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-2-liste/",
-              "https://warppipes.com/fr/gta-6/magazines-books-comics/mag-help-me-help-you-help-me"
+              "https://warppipes.com/fr/gta-6/magazines-books-comics/mag-help-me-help-you-help-me",
+              "https://gta6ops.com/collectibles/missable-collectibles/",
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
             ]
           },
           {
@@ -1165,11 +1167,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Explore la cafétéria.",
             "hint": "Explore la cafétéria.",
-            "solution": "Cherche sur la table ou près de la radio. Le titre varie selon les guides (Children of Wizard Wang). Des joueurs rapportent un autre emplacement, donc le caractère définitivement manquable reste incertain.",
+            "solution": "Lis l’exemplaire sur le comptoir de la cafétéria avant le départ. La fermeture du motel ne bloque pas le 100 %.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-2-liste/",
               "https://www.gta-companion.com/collectibles/magazines-books-comics/wizard-wang",
-              "https://game-checklists.com/gta6/guides/missables/"
+              "https://game-checklists.com/gta6/guides/missables/",
+              "https://gta6ops.com/collectibles/missable-collectibles/",
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
             ]
           },
           {
@@ -1179,10 +1183,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte la cuisine commune.",
             "hint": "Inspecte la cuisine commune.",
-            "solution": "La carte est sur le réfrigérateur. Le guide signale le risque de perdre l'accès à cet exemplaire.",
+            "solution": "Inspecte le réfrigérateur et les sanitaires du bureau avant le départ. Deux cartes sont signalées sans autre emplacement confirmé ; la troisième fait l’objet de divergences. Le 100 % reste possible.",
             "sources": [
               "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
-              "https://www.gta6walk.com/collectibles/missables/"
+              "https://www.gta6walk.com/collectibles/missables/",
+              "https://gta6ops.com/collectibles/missable-collectibles/"
             ]
           },
           {
@@ -1205,11 +1210,12 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Explore la laverie.",
             "hint": "Explore la laverie.",
-            "solution": "Inspecte la laverie avant Checking Out ; la localisation exacte reste à confirmer.",
+            "solution": "Inspecte le dessus de la machine à laver. La présence est rapportée par plusieurs guides, mais la perte définitive de cette carte n’est pas établie.",
             "sources": [
               "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
               "https://oggo.gg/guides/gta-6-chapter-2-walkthrough-missions-missables-point-of-no-return",
-              "https://gta6ops.com/collectibles/missable-collectibles/"
+              "https://gta6ops.com/collectibles/missable-collectibles/",
+              "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
             ]
           },
           {
@@ -1510,10 +1516,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Vérifie tes rappels avant de partir.",
             "hint": "Vérifie tes rappels avant de partir.",
-            "solution": "Priorise les objets et interactions du motel. Les séries de Kyle, Moses, Billy et Bret sont généralement poursuivables plus tard ; n'impose pas de tout finir.",
+            "solution": "Priorise les cartes et lectures du motel avant Checking Out. Les chaînes nécessaires aux trophées restent disponibles après l’histoire ; aucune mission secondaire du chapitre 2 n’est confirmée définitivement perdue dans les sources consultées.",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+              "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
+              "https://www.gta6walk.com/collectibles/missables/",
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
             ]
           },
           {
@@ -1968,11 +1976,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte la salle de bains.",
             "hint": "Inspecte la salle de bains.",
-            "solution": "Lis le livre près de la baignoire avant de quitter le logement.",
+            "solution": "Lis le livre près de la baignoire avant de quitter le logement. La copie du logement est temporaire ; d’autres exemplaires sont signalés.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://gtahubmap.com/fr/guides/missables/",
-              "https://gta6ops.com/collectibles/missable-collectibles/"
+              "https://gta6ops.com/collectibles/missable-collectibles/",
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
             ]
           },
           {
@@ -1982,11 +1991,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte la table du salon.",
             "hint": "Inspecte la table du salon.",
-            "solution": "Lis le livre près du téléviseur avant de quitter le logement.",
+            "solution": "Lis le livre près du téléviseur avant de quitter le logement. La copie du logement est temporaire ; d’autres exemplaires sont signalés.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://gtahubmap.com/fr/guides/missables/",
-              "https://gta6ops.com/collectibles/missable-collectibles/"
+              "https://gta6ops.com/collectibles/missable-collectibles/",
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
             ]
           },
           {
@@ -1996,12 +2006,14 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte les objets et l’ordinateur dans la chambre.",
             "hint": "Inspecte les objets et l’ordinateur dans la chambre.",
-            "solution": "Consulte le portable : Muffins, Queen, 15, puis le message. Le code de garage signalé est 92665. Fais-le avant le braquage.",
+            "solution": "Termine la récupération avant The Cartel Heist. Les guides signalent que le code peut cesser de fonctionner au chapitre suivant.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-laptop-password-aunties-place-la-perle/",
               "https://www.gamesradar.com/games/grand-theft-auto/gta-6-growler-pink-porsche/",
               "https://game-checklists.com/gta6/guides/missables/",
-              "https://gta6ops.com/collectibles/missable-collectibles/"
+              "https://gta6ops.com/collectibles/missable-collectibles/",
+              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
+              "https://gtascoop.com/guides/gta-6-missables/"
             ]
           },
           {
@@ -2038,11 +2050,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Surveille les appels ; si tu as refusé, reprends contact avant de quitter le chapitre.",
             "hint": "Surveille les appels ; si tu as refusé, reprends contact avant de quitter le chapitre.",
-            "solution": "Les parties 2 et 3 peuvent disparaître si tu n'as pas repris contact. Les guides signalent des récompenses dont un véhicule '32 Hustler dans un conteneur. Consulte les sources au moment de la quête ; ordre de déblocage exact non établi.",
+            "solution": "Si tu as refusé l’offre initiale, rappelle Halifax avant la fin du chapitre. Les parties suivantes et leur récompense risquent sinon de disparaître. Aucun effet d’alignement confirmé.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://game-checklists.com/gta6/guides/missables/",
-              "https://gta6fg.com/guides/choices/"
+              "https://gta6fg.com/guides/choices/",
+              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
+              "https://gtascoop.com/guides/gta-6-missables/"
             ]
           },
           {
@@ -2239,14 +2253,16 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Dès que l'icône de sablier apparaît, donne la priorité à cette course.",
             "hint": "Dès que l'icône de sablier apparaît, donne la priorité à cette course.",
-            "solution": "Priorité dès le sablier. La durée exacte et l’effet sur le profil criminel ne sont pas établis. Ne considère pas la fin du chapitre comme une garantie de disponibilité.",
+            "solution": "Avec Jason, attends le message après Bumper to Bumper (plusieurs jours en jeu). Réponds dès le sablier. La durée exacte et l’effet d’alignement ne sont pas établis.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://game-checklists.com/gta6/guides/missables/",
               "https://gta6vcity.com/en/guides/gta6-missable-missions/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions"
+              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
+              "https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/",
+              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables"
             ],
             "availability": "missable"
           },
@@ -3002,15 +3018,17 @@ window.LEONIDA_DATA = [
             "title": "Bad Driver! — rencontre facultative",
             "detail": "Réponds à la demande rapidement, avant Power Play.",
             "hint": "Réponds à la demande rapidement, avant Power Play.",
-            "solution": "Priorité après Party Hard et avant Power Play selon le guide ; échéance à confirmer dans le jeu.",
+            "solution": "Disponible après Party Hard, à terminer avant Power Play. Les deux personnages peuvent participer. Aucun effet chiffré sur l’alignement confirmé.",
             "kind": "urgent",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
               "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
               "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
-              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
+              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables"
             ],
-            "confidence": "sourced",
+            "confidence": "crosschecked",
             "availability": "missable"
           },
           {
@@ -3122,7 +3140,7 @@ window.LEONIDA_DATA = [
             "title": "This is a Free Call From… — invitation à durée limitée",
             "detail": "Avec Lucia, donne la priorité au sablier dès son apparition.",
             "hint": "Avec Lucia, donne la priorité au sablier dès son apparition.",
-            "solution": "Priorité dès le sablier. La durée exacte et l’effet sur le profil criminel ne sont pas établis. Ne considère pas la fin du chapitre comme une garantie de disponibilité.",
+            "solution": "Avec Lucia, circule près de Hamlet après Lawyer Up et réponds dès le sablier. Une apparition plus précoce est rapportée par d’autres guides ; durée exacte inconnue.",
             "kind": "urgent",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
@@ -3130,9 +3148,11 @@ window.LEONIDA_DATA = [
               "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
               "https://gta6vcity.com/en/guides/gta6-missable-missions/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions"
+              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
+              "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
+              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables"
             ],
-            "confidence": "sourced",
+            "confidence": "check",
             "availability": "missable"
           },
           {
@@ -3140,10 +3160,11 @@ window.LEONIDA_DATA = [
             "title": "Choix de dialogue facultatif",
             "detail": "Privilégie la désescalade.",
             "hint": "Privilégie la désescalade.",
-            "solution": "Le guide indique une option Not worth it ; l'autre option entraîne une issue violente. L'effet exact sur le profil et la fin n'est pas établi.",
+            "solution": "Privilégie les options de dialogue et de désescalade proposées. Le guide confirme leur disponibilité, pas un gain précis de profil.",
             "kind": "story",
             "sources": [
-              "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/"
+              "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
+              "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/"
             ],
             "confidence": "sourced"
           },
@@ -3506,10 +3527,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Garde la somme demandée sur ton compte courant, séparément de ton épargne.",
             "hint": "Garde la somme demandée sur ton compte courant, séparément de ton épargne.",
-            "solution": "Prévois 150 000 $ sur le compte courant BuckMe pour Pay Abe’s Fee. Ne verse pas cette somme dans Family Savings : les dépôts sont irréversibles. Le paiement est nécessaire à la progression.",
+            "solution": "Règle les 150 000 $ via BuckMe avant de poursuivre. Ne transfère pas la somme nécessaire dans l’épargne irréversible.",
             "sources": [
               "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5",
-              "https://www.gta6.fr/guide/soluce-pay-abes-fee-chapitre-5.html"
+              "https://www.gta6.fr/guide/soluce-pay-abes-fee-chapitre-5.html",
+              "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/"
             ]
           },
           {
@@ -3557,15 +3579,16 @@ window.LEONIDA_DATA = [
             "id": "final-savings",
             "title": "Épargne familiale",
             "kind": "urgent",
-            "confidence": "sourced",
+            "confidence": "check",
             "detail": "Vérifie l'objectif d'épargne avant de lancer le final.",
             "hint": "Vérifie l'objectif d'épargne avant de lancer le final.",
-            "solution": "Les guides PC Gamer et GTABase retiennent 2 000 000 $ de Family Savings pour la variante la plus favorable au couple. Ce montant seul ne suffit pas ; d'autres seuils sont rapportés. Garde en plus les 150 000 $ d'honoraires au compte courant tant qu'ils restent dus.",
+            "solution": "Le seuil de 2 000 000 $ n’est pas requis pour lancer le final. Les conditions exactes de la variante recherchée restent distinctes et incertaines. Garde les honoraires disponibles.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
               "https://gta6gang.com/guides/gta6-endings.html",
               "https://gta6.evergamer.com/what-happens-to-your-money-in-each-ending",
-              "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5"
+              "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5",
+              "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/"
             ]
           },
           {
@@ -3575,11 +3598,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Une fois les honoraires réglés, vérifie le solde de ton compte courant.",
             "hint": "Une fois les honoraires réglés, vérifie le solde de ton compte courant.",
-            "solution": "Avant Proceed, transfère le surplus disponible vers Family Savings si cela correspond à ton objectif. Les guides signalent une perte des fonds courants lors du final ; les conditions exactes de récupération après le générique divergent. Garde une sauvegarde séparée avant les transferts.",
+            "solution": "Après paiement des honoraires, conserve une sauvegarde séparée avant de transférer le surplus vers Family Savings. PowerPyx signale la perte du solde courant au lancement du final.",
             "sources": [
               "https://www.gta6.fr/guide/soluce-pay-abes-fee-chapitre-5.html",
               "https://gta6central.fr/guides/gta-6-conseils-chapitre-5",
-              "https://gta6.evergamer.com/what-happens-to-your-money-in-each-ending"
+              "https://gta6.evergamer.com/what-happens-to-your-money-in-each-ending",
+              "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/"
             ]
           },
           {
