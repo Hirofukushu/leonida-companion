@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "scope": "Partial reviews only; no entry is certified fully verified. Mission index comparison does not validate detailed claims. Prior review labels are historical editorial records, not proof of independently retrieved sources. Only explicitly documented rechecks below have fresh retrieval evidence.",
+  "scope": "Historical editorial review records and candidate source links; independent retrieval and claim-level verification are not established for this inventory. No entry is certified fully verified.",
   "entries": [
     {
       "id": "prologue-sauvegarde",
@@ -136,7 +136,7 @@
         "https://whofinished.com/en/guides/gta-6-choices",
         "https://www.gta6walk.com/guides/choices-and-consequences/"
       ],
-      "scope": "2026-11-29: PowerPyx walkthrough retrieved directly; GTA Update and Vice Atlas attribute alignment advice to PowerPyx, so counted as one underlying source.",
+      "scope": "Editorial review only; independent retrieval not established in the available evidence. Treat as provisional.",
       "finding": "Non-lethal resolution supports Professional according to PowerPyx; no numerical effect established."
     },
     {
@@ -357,7 +357,8 @@
         "https://gta6.evergamer.com/missables",
         "https://www.vicecitytracker.com/missables"
       ],
-      "scope": "2026-11-29: retrieved two secondary summaries; both report loss of access, disagreeing trophy reports do not affect adventure priority."
+      "scope": "Editorial review only; independent retrieval not established in the available evidence. Treat as provisional.",
+      "finding": "Availability to verify in game."
     },
     {
       "id": "cal-bar",
@@ -4562,7 +4563,7 @@
         "https://gtaready.com/explainers/gta-6-missable-content",
         "https://www.vicecitytracker.com/missions/tourist-trap"
       ],
-      "scope": "2026-11-29: retrieved GTAR eady and Vice City Tracker reports; both cite other guides, precise recovery conditions uncertain.",
+      "scope": "Editorial review only; independent retrieval not established in the available evidence. Treat as provisional.",
       "finding": "Reports agree on risk of losing access to the stash; prudent to inspect before transition."
     },
     {
