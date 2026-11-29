@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "scope": "Current pass only. Pending means not verified in this pass, not necessarily incorrect.",
+  "scope": "Partial reviews only; no entry is certified fully verified. Mission index comparison does not validate detailed claims.",
   "entries": [
     {
       "id": "prologue-sauvegarde",
@@ -8,87 +8,213 @@
     },
     {
       "id": "route-gear-up",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-just-scratch",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-lab-fees",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-unwanted",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-pipework",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-arnold",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-island",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-feng",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-coming",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-buck",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-clean",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-earth",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-clear",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-building",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "route-release",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-swamped",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-dongone",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-recalibration",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-tourist",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-home",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "route-discharge",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "brian-spare",
@@ -255,55 +381,133 @@
     },
     {
       "id": "c2-bag",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-care",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c2-moved",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-girls",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-moses",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-supplier",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c2-ambulance",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-slam",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-driver",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-breakfast",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-coffee",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-afternoon",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-checkout",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c2-rent-intro",
@@ -473,107 +677,263 @@
     },
     {
       "id": "c3-welcome",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-dealer",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-antique",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-mia",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-tyrone",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-boobie",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-heders",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-jewelry",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c3-car",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-billing",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-impressions",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-traffic",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-credit",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-keys",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-ride",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-bank",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-security",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-slipping",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c3-property",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-safe",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-missing",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-cooties",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-charges",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-bricked",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-estate",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c3-heist",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "apartment-books",
@@ -768,115 +1128,283 @@
     },
     {
       "id": "c4-ocean",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-life",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-pool",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c4-cars",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-lawyer",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-heavy",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-party",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-photo",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-gainz",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-blood",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c4-baggage",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-watch",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-amateur",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-cash",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-dirty",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-babysitting",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-evidence",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-child",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-power",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-surveillance",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-delivery",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-team",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-catered",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-headliners",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-heist",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-loose",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c4-sunset",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-zero",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c4-old-home",
@@ -1006,35 +1534,83 @@
     },
     {
       "id": "c5-bird",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c5-liberties",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c5-doggie",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c5-baby",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c5-savage",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c5-abe",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Listed in PowerPyx but absent from PC Gamer's main mission list; classification unresolved."
     },
     {
       "id": "c5-custody",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c5-road",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+      ],
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
       "id": "c5-stealth",
