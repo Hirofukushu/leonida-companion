@@ -284,11 +284,13 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/",
-              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
+              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
+              "https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/",
+              "https://goleonida.com/guides/missables"
             ],
             "confidence": "sourced",
             "hint": "Par prudence, termine les activités temporaires et crée une sauvegarde séparée avant cette étape.",
-            "solution": "Les guides divergent sur le début exact du verrouillage de l’exploration. Anticipe les préparatifs plutôt que de compter sur une dernière fenêtre."
+            "solution": "Avant cette mission, protège l’argent que tu veux conserver et garde une sauvegarde séparée. Termine les découvertes de la maison avant la transition ; ne compte pas sur une dernière fenêtre."
           },
           {
             "id": "route-tourist",
@@ -455,11 +457,13 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
               "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
-              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/",
+              "https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/",
+              "https://goleonida.com/guides/missables"
             ],
             "availability": "missable",
             "hint": "Activité temporaire : à privilégier dès son apparition.",
-            "solution": "Effectue le service demandé par Shirley. PowerPyx indique un gain de concentration et de réputation Professionnel. Non requis pour les 100 %.\nPrécaution : Termine cette demande dès son apparition, avant Tourist Trap."
+            "solution": "Termine la demande pendant le chapitre 1, avant Tourist Trap par prudence."
           },
           {
             "id": "shirley-scoot",
@@ -475,11 +479,13 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
               "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
               "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi",
-              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/",
+              "https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/",
+              "https://goleonida.com/guides/missables"
             ],
             "availability": "missable",
             "hint": "PowerPyx indique une nouvelle interaction environ un jour après le premier service ; ce délai est indicatif.",
-            "solution": "Si la conversation avec Peggy est encore en cours, effectue une autre activité puis reviens. Lorsque la demande est disponible, récupère le scooter de Peggy et conduis-le à l'intérieur de l'espace indiqué chez Shirley pour valider la livraison. Échéance : avant Tourist Trap. Le délai de déblocage exact reste inconnu.\nPrécaution : Surveille la seconde demande environ un jour après la première ; termine-la avant Tourist Trap."
+            "solution": "Reviens voir Shirley après sa première demande et termine cette rencontre avant Tourist Trap par prudence."
           },
           {
             "id": "down-meditate",
@@ -560,12 +566,15 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/",
               "https://www.actugaming.net/soluce-bye-bye-don-gta-6-834724/",
               "https://www.gta6walk.com/collectibles/missables/",
-              "https://completegta6.com/weapons/gta-6-unique-weapons-free-locations/"
+              "https://completegta6.com/weapons/gta-6-unique-weapons-free-locations/",
+              "https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://goleonida.com/guides/missables"
             ],
             "availability": "missable",
             "safeTitle": "Équipement unique à récupérer",
             "hint": "Inspecte le coffre du véhicule avant de terminer l'objectif.",
-            "solution": "Inspecte le coffre du véhicule avant sa destruction. La variante est définitivement manquable selon les guides concordants ; elle n’est pas requise pour le 100 %.\nPrécaution : Ouvre le coffre avant de détruire le véhicule."
+            "solution": "Inspecte le coffre pendant la mission, avant de te séparer du véhicule. Une sauvegarde antérieure à la mission est la précaution utile."
           }
         ]
       },
@@ -875,10 +884,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/",
-              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-1-liste/"
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-1-liste/",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://goleonida.com/guides/missables"
             ],
             "hint": "Inspecte le sol avant de quitter la propriété.",
-            "solution": "Récupère la boîte de cigares Macizo jetée au sol. Le guide français indique trois cigares et un bonus de concentration contre un peu de vie. Unicité non établie."
+            "solution": "Vérifie la boîte jetée au sol avant de quitter les lieux ; quantité et caractère unique non confirmés."
           }
         ]
       },
@@ -1439,11 +1450,14 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Sauvegarde et termine les découvertes locales avant de lancer cette étape.",
             "hint": "Sauvegarde et termine les découvertes locales avant de lancer cette étape.",
-            "solution": "Le guide indique que le point de non-retour est l'interaction avec la porte de salle de bains dans la chambre, une fois les conditions de progression réunies.",
+            "solution": "Lorsque le départ est proposé, termine les visites et garde une sauvegarde séparée avant l’interaction de départ dans la chambre.",
             "sources": [
               "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm"
+              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm",
+              "https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://gta6ops.com/collectibles/missable-collectibles/"
             ]
           }
         ]
@@ -2400,13 +2414,14 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Surveille les appels ; si tu as refusé, reprends contact avant de quitter le chapitre.",
             "hint": "Surveille les appels ; si tu as refusé, reprends contact avant de quitter le chapitre.",
-            "solution": "Si tu as refusé l’offre initiale, rappelle Halifax avant la fin du chapitre. Les parties suivantes et leur récompense risquent sinon de disparaître. Aucun effet d’alignement confirmé.",
+            "solution": "Si tu as refusé la proposition initiale, rappelle le personnage avant la fin du chapitre par prudence. Le guide rapporte un risque de perdre la suite ; confirmation indépendante encore nécessaire.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://game-checklists.com/gta6/guides/missables/",
               "https://gta6fg.com/guides/choices/",
               "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
-              "https://gtascoop.com/guides/gta-6-missables/"
+              "https://gtascoop.com/guides/gta-6-missables/",
+              "https://www.gamebrief.net/gta-6/gta-6-missables-time-sensitive-missions"
             ]
           },
           {
@@ -3761,7 +3776,7 @@ window.LEONIDA_DATA = [
             "title": "Bad Driver! — rencontre facultative",
             "detail": "Réponds à la demande rapidement, avant Power Play.",
             "hint": "Réponds à la demande rapidement, avant Power Play.",
-            "solution": "Disponible après Party Hard, à terminer avant Power Play. Les deux personnages peuvent participer. Aucun effet chiffré sur l’alignement confirmé.\nPrécaution : Termine avant Power Play par prudence.",
+            "solution": "Termine la rencontre avant Power Play, par prudence. Les guides concordent sur cette échéance ; aucun effet chiffré sur l’alignement confirmé.",
             "kind": "urgent",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
@@ -3770,7 +3785,8 @@ window.LEONIDA_DATA = [
               "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
               "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
               "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
-              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/",
+              "https://goleonida.com/guides/missables"
             ],
             "confidence": "crosschecked",
             "availability": "missable"
@@ -4216,11 +4232,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Ne commence pas tant que tes préparatifs ne sont pas terminés.",
             "hint": "Ne commence pas tant que tes préparatifs ne sont pas terminés.",
-            "solution": "Au rendez-vous Meet Abe, sélectionne Postpone si tu n'es pas prêt. Proceed enclenche la séquence finale. Consulte les fiches de choix seulement lorsque le jeu les présente.",
+            "solution": "Garde une sauvegarde séparée avant le rendez-vous. Si le jeu propose de reporter la décision, choisis cette option tant que tes préparatifs ne sont pas terminés.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/",
-              "https://www.gtabase.com/fr/gta-6/missions/chapitre-5-fin"
+              "https://www.gtabase.com/fr/gta-6/missions/chapitre-5-fin",
+              "https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
             ]
           },
           {
