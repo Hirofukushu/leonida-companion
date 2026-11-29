@@ -696,33 +696,50 @@
       "id": "c2-billy1",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
       ],
-      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c2-billy2",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
       ],
-      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c2-avery",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c2-bowling",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c2-impound",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c2-budget",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.powerpyx.com/gta-6-prepare-for-vice-city-walkthrough/"
+      ],
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c2-bret",
@@ -1142,7 +1159,11 @@
     },
     {
       "id": "c3-karim",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c3-randy",
@@ -1204,9 +1225,9 @@
       "id": "c3-billy",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
       ],
-      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c3-yago-end",
@@ -1618,9 +1639,9 @@
       "id": "c4-date",
       "status": "targeted-review",
       "sources": [
-        "https://gta6-help.com/fr/gta-6/missions/its-a-date/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
       ],
-      "scope": "Date location, prerequisite and relationship reward; classification disputed."
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c4-fee",
@@ -1651,9 +1672,9 @@
       "id": "c4-eddie",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
       ],
-      "scope": "Quest index membership only; exact trigger and consequences pending."
+      "scope": "Directly inspected PowerPyx index, 2026-11-29; optional status or character restriction only. Other claims unverified."
     },
     {
       "id": "c4-nate-choice",

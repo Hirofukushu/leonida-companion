@@ -1470,11 +1470,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Découvre le Mud Club.",
             "hint": "Découvre le Mud Club.",
-            "solution": "Après Pause café, le contact de Wyman mène au Mud Club. Le guide français mentionne les tenues, la location de moto et la course. La série reste jouable plus tard.",
+            "solution": "Après Pause café, le contact de Wyman mène au Mud Club. Le guide français mentionne les tenues, la location de moto et la course. La série reste jouable plus tard.\nActivité facultative proposée avant la transition.",
             "sources": [
               "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
               "https://www.gta6walk.com/fr/soluce/chapitre-2/",
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
             ]
           },
           {
@@ -1484,10 +1485,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Attends l'invitation suivante.",
             "hint": "Attends l'invitation suivante.",
-            "solution": "Deuxième activité de Billy après la première course. L'arc se poursuit dans les chapitres suivants.",
+            "solution": "Deuxième activité de Billy après la première course. L'arc se poursuit dans les chapitres suivants.\nActivité facultative proposée avant la transition.",
             "sources": [
               "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/",
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
             ]
           },
           {
@@ -1497,7 +1499,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Consulte le nouveau marqueur.",
             "hint": "Consulte le nouveau marqueur.",
-            "solution": "L'activité figure parmi les propositions après Pause café. Les guides ne s'accordent pas sur son classement obligatoire ou facultatif. Suis le journal.",
+            "solution": "L'activité figure parmi les propositions après Pause café. Les guides ne s'accordent pas sur son classement obligatoire ou facultatif. Suis le journal.\nActivité facultative proposée avant la transition.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/"
@@ -1510,7 +1512,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Consulte le nouveau marqueur.",
             "hint": "Consulte le nouveau marqueur.",
-            "solution": "L'activité figure parmi les propositions après Pause café. Les guides ne s'accordent pas sur son classement obligatoire ou facultatif. Suis le journal.",
+            "solution": "L'activité figure parmi les propositions après Pause café. Les guides ne s'accordent pas sur son classement obligatoire ou facultatif. Suis le journal.\nActivité facultative proposée avant la transition.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/"
@@ -1523,7 +1525,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Consulte le nouveau marqueur.",
             "hint": "Consulte le nouveau marqueur.",
-            "solution": "L'activité figure parmi les propositions après Pause café. Les guides ne s'accordent pas sur son classement obligatoire ou facultatif. Suis le journal.",
+            "solution": "L'activité figure parmi les propositions après Pause café. Les guides ne s'accordent pas sur son classement obligatoire ou facultatif. Suis le journal.\nActivité facultative proposée avant la transition.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/"
@@ -1536,10 +1538,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Vérifie le montant demandé pour progresser.",
             "hint": "Vérifie le montant demandé pour progresser.",
-            "solution": "La transition exige au moins 15 000 $ et les missions principales requises. Le guide indique une récompense différée lors d'une mission ultérieure ; inutile de multiplier les activités si tu atteins le montant.",
+            "solution": "La transition exige au moins 15 000 $ et les missions principales requises. Le guide indique une récompense différée lors d'une mission ultérieure ; inutile de multiplier les activités si tu atteins le montant.\nLe guide indique un objectif de 15 000 $ et la réalisation des autres missions principales avant le déclenchement du départ. Privilégie les activités narratives proposées plutôt que les répétitions.",
             "sources": [
               "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
-              "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/"
+              "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-prepare-for-vice-city-walkthrough/"
             ]
           },
           {
@@ -2308,7 +2312,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Vérifie le marqueur de l'autre personnage.",
             "hint": "Vérifie le marqueur de l'autre personnage.",
-            "solution": "PowerPyx distingue Meet Karim, réservé à Jason, de Crosstown Traffic, réservé à Lucia.",
+            "solution": "PowerPyx distingue Meet Karim, réservé à Jason, de Crosstown Traffic, réservé à Lucia.\nRencontre réservée à Jason selon le sommaire.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
             ]
@@ -2457,7 +2461,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Rejoins Billy en solo si son invitation apparaît.",
             "hint": "Rejoins Billy en solo si son invitation apparaît.",
-            "solution": "Troisième étape de Billy ; la série est poursuivable après ce chapitre selon PowerPyx.",
+            "solution": "Troisième étape de Billy ; la série est poursuivable après ce chapitre selon PowerPyx.\nCette rencontre est indiquée comme réservée à un personnage seul ; le guide ne précise pas lequel.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://www.gta6walk.com/fr/soluce/chapitre-3/"
@@ -3107,12 +3111,13 @@ window.LEONIDA_DATA = [
             "title": "It’s A Date! — sortie de couple",
             "detail": "Accepte la sortie si elle apparaît.",
             "hint": "Accepte la sortie si elle apparaît.",
-            "solution": "Après Heavy Lifting, accepte le rendez-vous au Courtyard Bar de Stockyard. Prends un verre ensemble ; danser est facultatif. Le guide indique une amélioration de la relation, sans récompense financière. La classification principale ou facultative diverge.",
+            "solution": "Après Heavy Lifting, accepte le rendez-vous au Courtyard Bar de Stockyard. Prends un verre ensemble ; danser est facultatif. Le guide indique une amélioration de la relation, sans récompense financière. La classification principale ou facultative diverge.\nRendez-vous facultatif répertorié après Heavy Lifting.",
             "kind": "relation",
             "sources": [
               "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/",
               "https://gtaexplained.com/gta-6-walkthrough-chapter-4/",
-              "https://gta6-help.com/fr/gta-6/missions/its-a-date/"
+              "https://gta6-help.com/fr/gta-6/missions/its-a-date/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
             ],
             "confidence": "sourced"
           },
@@ -3180,11 +3185,12 @@ window.LEONIDA_DATA = [
             "title": "Attend Eddie Acosta’s Party",
             "detail": "Présente-toi seul si l'invitation apparaît.",
             "hint": "Présente-toi seul si l'invitation apparaît.",
-            "solution": "La fête est signalée au Y Hotel ; le sommaire indique SOLO ONLY. Les conditions exactes de choix et leurs conséquences ne sont pas confirmées.",
+            "solution": "La fête est signalée au Y Hotel ; le sommaire indique SOLO ONLY. Les conditions exactes de choix et leurs conséquences ne sont pas confirmées.\nInvitation indiquée comme réservée à un personnage seul.",
             "kind": "relation",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
-              "https://gtaexplained.com/gta-6-walkthrough-chapter-4/"
+              "https://gtaexplained.com/gta-6-walkthrough-chapter-4/",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
             ],
             "confidence": "sourced"
           },
