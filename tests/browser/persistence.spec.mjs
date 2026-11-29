@@ -34,7 +34,7 @@ test.describe('offline cache',()=>{
  await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller),{timeout:20000}).toBe(true);
  const chromium=browserName==='chromium';
  if(chromium) await context.setOffline(true);else expect((await request.post('/__test/outage/on')).status()).toBe(204);
- try{if(!chromium) expect((await request.get('/?origin-probe=1')).status()).toBe(503);await page.reload();await expect(page.locator('#main')).not.toBeEmpty();await settings(page).click();await expect(page.locator('#text-size')).toHaveValue('large');await expect(page.locator('#app-version')).toHaveText('v0.5.10');}finally{if(chromium) await context.setOffline(false);else expect((await request.post('/__test/outage/off')).status()).toBe(204);}
+ try{if(!chromium) expect((await request.get('/?origin-probe=1')).status()).toBe(503);await page.reload();await expect(page.locator('#main')).not.toBeEmpty();await settings(page).click();await expect(page.locator('#text-size')).toHaveValue('large');await expect(page.locator('#app-version')).toHaveText('v0.5.11');}finally{if(chromium) await context.setOffline(false);else expect((await request.post('/__test/outage/off')).status()).toBe(204);}
  });
 });
 
@@ -184,4 +184,63 @@ test('vigilance hides completed alerts and restores unchecked alerts',async({pag
  await page.evaluate(k=>{const s=JSON.parse(localStorage.getItem(k));delete s.checked['ch1-save'];localStorage.setItem(k,JSON.stringify(s));},key);
  await page.reload();await nav.click();
  await expect(alert).toBeVisible();
+});
+
+const duoTab=async(page,view)=>{
+ await page.locator('.sidebar > nav > button[data-view="duo"]').click();
+ await page.locator('.duo-tabs [data-view="'+view+'"]').click();
+};
+const storedDuo=page=>page.evaluate(k=>JSON.parse(localStorage.getItem(k)),key);
+test('independent character profiles persist, deduplicate and undo',async({page})=>{
+ await page.goto('./');await duoTab(page,'profils');
+ const save=id=>page.locator('[data-profile-save="'+id+'"]').click();
+ await page.locator('#profile-jason').selectOption('Professionnel');await save('jason');
+ await save('jason');
+ await page.locator('#profile-lucia').selectOption('Endurci');await save('lucia');
+ await page.locator('#profile-jason').selectOption('Violent');await save('jason');
+ await page.reload();await duoTab(page,'profils');
+ await expect(page.locator('#profile-jason')).toHaveValue('Violent');
+ await expect(page.locator('#profile-lucia')).toHaveValue('Endurci');
+ expect((await storedDuo(page)).profiles.jason.map(e=>e.label)).toEqual(['Professionnel','Violent']);
+ await page.locator('[data-toggle="profile-history-jason"]').click();
+ page.once('dialog',d=>d.accept());await page.locator('[data-profile-undo="jason"]').click();
+ await expect(page.locator('#profile-jason')).toHaveValue('Professionnel');
+ expect((await storedDuo(page)).profiles.lucia.map(e=>e.label)).toEqual(['Endurci']);
+});
+test('relationship observations persist and update personal vigilance',async({page})=>{
+ await page.goto('./');await duoTab(page,'couple');
+ const save=page.locator('[data-relationship-save]');
+ await page.locator('#relationship-level').selectOption('2');await save.click();
+ await page.locator('#relationship-level').selectOption('4');await save.click();await save.click();
+ await page.reload();await duoTab(page,'couple');
+ await expect(page.locator('#relationship-level')).toHaveValue('4');
+ await expect(page.locator('.relation-copy')).toContainText('Objectif déclaré atteint');
+ expect((await storedDuo(page)).relationship.map(e=>e.level)).toEqual(['2','4']);
+ await page.locator('.sidebar > nav > button[data-view="alertes"]').click();
+ await expect(page.getByText('Relation · niveau à vérifier',{exact:true})).toHaveCount(0);
+ await duoTab(page,'couple');await page.locator('[data-toggle="relationship-history"]').click();
+ page.once('dialog',d=>d.accept());await page.locator('[data-relationship-undo]').click();
+ await expect(page.locator('#relationship-level')).toHaveValue('2');
+ await page.locator('.sidebar > nav > button[data-view="alertes"]').click();
+ await expect(page.getByText('Relation · niveau à vérifier',{exact:true})).toBeVisible();
+});
+test('financial observations validate, persist and support goal removal and undo',async({page})=>{
+ await page.goto('./');await duoTab(page,'finances');
+ const available=page.locator('#finance-available'),savings=page.locator('#finance-savings'),goal=page.locator('#finance-goal'),save=page.locator('[data-finance-save]');
+ await available.fill('100');await savings.fill('');await save.click();
+ await available.fill('-5');await save.click();
+ expect((await storedDuo(page)).finances.history.map(e=>[e.available,e.savings])).toEqual([[100,null]]);
+ await available.fill('200');await savings.fill('50');await save.click();await save.click();
+ await goal.fill('75');await page.locator('[data-finance-goal]').click();
+ await page.reload();await duoTab(page,'finances');
+ await expect(available).toHaveValue('200');await expect(savings).toHaveValue('50');await expect(goal).toHaveValue('75');
+ expect((await storedDuo(page)).finances.history.map(e=>[e.available,e.savings])).toEqual([[100,null],[200,50]]);
+ await page.locator('[data-toggle="finance-history"]').click();
+ page.once('dialog',d=>d.accept());await page.locator('[data-finance-undo]').click();
+ await expect(available).toHaveValue('100');await expect(savings).toHaveValue('');
+ page.once('dialog',d=>d.accept());await page.locator('[data-finance-clear-goal]').click();
+ await expect(goal).toHaveValue('');
+ await page.reload();await duoTab(page,'finances');
+ await expect(available).toHaveValue('100');await expect(goal).toHaveValue('');
+ expect((await storedDuo(page)).finances.goal).toBeNull();
 });
