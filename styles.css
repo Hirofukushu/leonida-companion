@@ -259,3 +259,5 @@ html{scroll-padding-bottom:calc(140px + env(safe-area-inset-bottom,0px))}
 .finance-balance{padding:16px}
 }
 @media(max-width:620px){.relation-hero{grid-template-columns:1fr;gap:12px}.character-copy{width:60%}}
+
+.dashboard-progress .story-progress{margin-bottom:10px;flex-wrap:wrap}.dashboard-progress .story-progress strong{white-space:normal}
