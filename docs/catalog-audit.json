@@ -187,11 +187,17 @@
       "id": "route-recalibration",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.vice-atlas.com/briefings/gta6-recalibration-walkthrough/",
+        "https://gta6wiki.eu/missions/recalibration/",
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+        "https://www.gtabase.com/fr/gta-6/missions/",
+        "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/",
+        "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
+        "https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/",
+        "https://goleonida.com/guides/missables"
       ],
-      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
-      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
+      "scope": "2026-11-29: targeted comparison of retrieved excerpts from https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/, https://goleonida.com/guides/missables; source independence and exact gameplay not certified. Earlier URLs retained as leads.",
+      "finding": "Avant cette mission, protège l’argent que tu veux conserver et garde une sauvegarde séparée. Termine les découvertes de la maison avant la transition ; ne compte pas sur une dernière fenêtre."
     },
     {
       "id": "route-tourist",
@@ -294,19 +300,34 @@
       "id": "shirley-rum",
       "status": "targeted-review",
       "sources": [
+        "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
-        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/",
+        "https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/",
+        "https://goleonida.com/guides/missables"
       ],
-      "scope": "Availability or loss risk only; other claims pending."
+      "scope": "2026-11-29: targeted comparison of retrieved excerpts from https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/, https://goleonida.com/guides/missables; source independence and exact gameplay not certified. Earlier URLs retained as leads.",
+      "finding": "Termine la demande pendant le chapitre 1, avant Tourist Trap par prudence."
     },
     {
       "id": "shirley-scoot",
       "status": "targeted-review",
       "sources": [
+        "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/",
+        "https://www.gta6walk.com/fr/soluce/get-shirleys-rum-scooter-soluce/",
+        "https://gta6solutions.com/fr/wiki/soluce/recuperer-scooter-shirley/",
+        "https://gtavifrance.com/mission/1-get-shirley-s-rum.html",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
         "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi",
-        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/",
+        "https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/",
+        "https://goleonida.com/guides/missables"
       ],
-      "scope": "Availability or loss risk only; other claims pending."
+      "scope": "2026-11-29: targeted comparison of retrieved excerpts from https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/, https://goleonida.com/guides/missables; source independence and exact gameplay not certified. Earlier URLs retained as leads.",
+      "finding": "Reviens voir Shirley après sa première demande et termine cette rencontre avant Tourist Trap par prudence."
     },
     {
       "id": "down-meditate",
@@ -355,9 +376,16 @@
       "id": "donnie-revolver",
       "status": "targeted-review",
       "sources": [
-        "https://www.gta6walk.com/collectibles/missables/"
+        "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/",
+        "https://www.actugaming.net/soluce-bye-bye-don-gta-6-834724/",
+        "https://www.gta6walk.com/collectibles/missables/",
+        "https://completegta6.com/weapons/gta-6-unique-weapons-free-locations/",
+        "https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://goleonida.com/guides/missables"
       ],
-      "scope": "Availability or loss risk only; other claims pending."
+      "scope": "2026-11-29: targeted comparison of retrieved excerpts from https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/, https://www.vice.com/en/article/gta-6-replay-missions-missables/, https://goleonida.com/guides/missables; source independence and exact gameplay not certified. Earlier URLs retained as leads.",
+      "finding": "Inspecte le coffre pendant la mission, avant de te séparer du véhicule. Une sauvegarde antérieure à la mission est la précaution utile."
     },
     {
       "id": "ch1-profile",
@@ -552,13 +580,14 @@
     {
       "id": "ch1-mandy-cigar",
       "status": "targeted-review",
-      "scope": "Direct walkthrough comparison; no full factual certification.",
+      "scope": "2026-11-29: targeted comparison of retrieved excerpts from https://www.vice.com/en/article/gta-6-replay-missions-missables/, https://goleonida.com/guides/missables; source independence and exact gameplay not certified. Earlier URLs retained as leads.",
       "sources": [
-        "https://grandtheft.gg/missions/pipework/",
-        "https://gta6chapters.wiki/missions/pipework",
-        "https://www.vice-atlas.com/briefings/gta6-pipework-walkthrough/"
+        "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/",
+        "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-1-liste/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://goleonida.com/guides/missables"
       ],
-      "finding": "Optional cigar pickup corroborated; sources disagree on exact pickup location and quantity. Vice Atlas explicitly relies on PowerPyx for missability. Permanent loss and item uniqueness not established."
+      "finding": "Vérifie la boîte jetée au sol avant de quitter les lieux ; quantité et caractère unique non confirmés."
     },
     {
       "id": "ch1-transition-finances",
@@ -719,11 +748,15 @@
       "id": "c2-checkout",
       "status": "targeted-review",
       "sources": [
+        "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm",
+        "https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://gta6ops.com/collectibles/missable-collectibles/"
       ],
-      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
-      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
+      "scope": "2026-11-29: targeted comparison of retrieved excerpts from https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/, https://www.vice.com/en/article/gta-6-replay-missions-missables/, https://gta6ops.com/collectibles/missable-collectibles/; source independence and exact gameplay not certified. Earlier URLs retained as leads.",
+      "finding": "Lorsque le départ est proposé, termine les visites et garde une sauvegarde séparée avant l’interaction de départ dans la chambre."
     },
     {
       "id": "c2-rent-intro",
@@ -1481,11 +1514,15 @@
       "id": "c3-halifax-follow",
       "status": "targeted-review",
       "sources": [
-        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
-        "https://gtascoop.com/guides/gta-6-missables/"
+        "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
+        "https://game-checklists.com/gta6/guides/missables/",
+        "https://gta6fg.com/guides/choices/",
+        "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
+        "https://gtascoop.com/guides/gta-6-missables/",
+        "https://www.gamebrief.net/gta-6/gta-6-missables-time-sensitive-missions"
       ],
-      "scope": "Current index or targeted missable review only; no full certification.",
-      "finding": "Follow-up before chapter end corroborated."
+      "scope": "2026-11-29: targeted comparison of retrieved excerpts from https://www.gamebrief.net/gta-6/gta-6-missables-time-sensitive-missions; source independence and exact gameplay not certified. Earlier URLs retained as leads.",
+      "finding": "Si tu as refusé la proposition initiale, rappelle le personnage avant la fin du chapitre par prudence. Le guide rapporte un risque de perdre la suite ; confirmation indépendante encore nécessaire."
     },
     {
       "id": "c3-wheels",
@@ -2223,10 +2260,17 @@
       "id": "felipe",
       "status": "targeted-review",
       "sources": [
+        "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
+        "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
+        "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
         "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
-        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+        "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
+        "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/",
+        "https://goleonida.com/guides/missables"
       ],
-      "scope": "Availability or loss risk only; other claims pending."
+      "scope": "2026-11-29: targeted comparison of retrieved excerpts from https://www.vice.com/en/article/gta-6-replay-missions-missables/, https://goleonida.com/guides/missables; source independence and exact gameplay not certified. Earlier URLs retained as leads.",
+      "finding": "Termine la rencontre avant Power Play, par prudence. Les guides concordent sur cette échéance ; aucun effet chiffré sur l’alignement confirmé."
     },
     {
       "id": "c4-felipe-choice",
@@ -2601,11 +2645,14 @@
       "id": "c5-custody",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-protective-custody-choice-proceed-or-postpone-meet-abe/",
+        "https://www.gtabase.com/fr/gta-6/missions/chapitre-5-fin",
+        "https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
       ],
-      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
-      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
+      "scope": "2026-11-29: targeted comparison of retrieved excerpts from https://paamu.com/en/games/grand-theft-auto-vi/guides/missable-missions/, https://www.vice.com/en/article/gta-6-replay-missions-missables/; source independence and exact gameplay not certified. Earlier URLs retained as leads.",
+      "finding": "Garde une sauvegarde séparée avant le rendez-vous. Si le jeu propose de reporter la décision, choisis cette option tant que tes préparatifs ne sont pas terminés."
     },
     {
       "id": "c5-road",
