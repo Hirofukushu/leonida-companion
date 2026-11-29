@@ -2124,7 +2124,7 @@
     },
     {
       "id": "c4-freecar",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2135,7 +2135,13 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gta-top.com/en/guides/gta-6-walkthrough/chapter-4",
+        "https://www.youtube.com/watch?v=qYBCLhD0eH0"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Concierge sequence corroborated; guide reports two cars, exact allocation not verified."
     },
     {
       "id": "c4-date",
@@ -2233,7 +2239,7 @@
     },
     {
       "id": "c4-call-nate",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2244,11 +2250,18 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gtaexplained.com/gta-6-walkthrough-chapter-4/",
+        "https://www.gta6walk.com/walkthrough/errands-chapter-4/",
+        "https://www.youtube.com/watch?v=qYBCLhD0eH0"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Lucia after Amateur Hour; call or wait about a day; video chapter index corroborates sequence, not timing."
     },
     {
       "id": "c4-nate-wait",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2259,11 +2272,18 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gtaexplained.com/gta-6-walkthrough-chapter-4/",
+        "https://www.gta6walk.com/walkthrough/errands-chapter-4/",
+        "https://www.youtube.com/watch?v=qYBCLhD0eH0"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "After Dirty Work, wait for contact before Power Play."
     },
     {
       "id": "c4-rafa",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2274,7 +2294,14 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gtaexplained.com/gta-6-walkthrough-chapter-4/",
+        "https://www.youtube.com/watch?v=qYBCLhD0eH0",
+        "https://gta6wiki.live/gta-6-walkthrough-chapter-4-part-2"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Jason story notification; exact trigger uncertain, video index places before Child’s Play."
     },
     {
       "id": "c4-shayna",
@@ -2287,7 +2314,7 @@
     },
     {
       "id": "c4-shayna-choice",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2298,7 +2325,13 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
+        "https://gta6central.fr/en/guides/gta-6-soluce-this-is-a-free-call-from"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Time-limited Lucia encounter after Lawyer Up near Hamlet; peaceful dialogue possible; precise profile gain unverified; second guide may derive from first."
     },
     {
       "id": "c4-plans",
@@ -2874,7 +2907,7 @@
     },
     {
       "id": "post-ufo",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 4,
@@ -2887,11 +2920,17 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/gta-6-easter-eggs",
+        "https://gtaguide.fr/articles/gta-6-creatures-mysterieuses-liste-ou-les-trouver/"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Hidden chain near Starlet Motel with stat reward reported; precise triggers not checked."
     },
     {
       "id": "post-skunk",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2902,11 +2941,17 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/gta-6-easter-eggs",
+        "https://gtaguide.fr/articles/gta-6-creatures-mysterieuses-liste-ou-les-trouver/"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Distinguish free observation at Cottonmouth Lake from quest at Skeeter’s Bar."
     },
     {
       "id": "post-bunker",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2917,11 +2962,16 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gtaguide.fr/articles/gta-6-creatures-mysterieuses-liste-ou-les-trouver/"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Hamlet bunker creature reported; access details not checked."
     },
     {
       "id": "post-tower",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2932,11 +2982,16 @@
         "priority": "normal",
         "nextCheck": "Verify alternate locations and permanent availability.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/gta-6-easter-eggs"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Tower scene in southern Vice-Dale County reported; previous Vice City location not corroborated."
     },
     {
       "id": "post-easter",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2947,7 +3002,13 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/gta-6-easter-eggs",
+        "https://gtaguide.fr/articles/gta-6-creatures-mysterieuses-liste-ou-les-trouver/"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Multiple hidden narrative chains listed; individual rewards and unlocks not fully audited."
     },
     {
       "id": "post-wyman",
@@ -2966,7 +3027,7 @@
     },
     {
       "id": "post-penumbra",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2977,7 +3038,12 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gta.guide/gta-6/guides/gta-6-easter-eggs"
+      ],
+      "scope": "Search excerpts inspected; no full certification.",
+      "finding": "Vespucci Island green sports car reported; exact model and persistence not corroborated."
     },
     {
       "id": "post-thrax",
