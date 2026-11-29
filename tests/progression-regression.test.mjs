@@ -10,3 +10,24 @@ test('declared mission and temporary permits',()=>{const g=guards();assert.equal
 test('story count excludes future missions',()=>{const g=guards();const count=new Function('DATA','missionRoutes','missionLimit','state',section('const storyCompleted=','const dashboard=')+'return storyCompleted();')([{id:'1'},{id:'2'}],()=>routes,g.missionLimit,{...state,checked:{a:true,b:true}});assert.equal(count,1);});
 test('jump warnings cover intermediate stages and deduplicate',()=>{const run=new Function('DATA','state','missionRoutes','alertItems',section('const progressionWarnings=','const confirmProgression=')+'return progressionWarnings;')([{id:'1'},{id:'2'}],state,()=>routes,(_,id)=>[{it:{id},level:'critical'},{it:{id:'shared'},level:'temporary'},{it:{id:'prep'},level:'preparation'}]);assert.deepEqual(run('1','c').map(x=>x.it.id),['a','shared','b']);assert.deepEqual(run('1','a'),[]);assert.deepEqual(run('2',null).map(x=>x.it.id),['a','shared','b','c']);});
 test('permissions never serialized',()=>{const snap=new Function('state',section('const snapshot=','const persist=')+'return snapshot();')({...state,chapterPermit:'2',missionPermit:'2:a'});assert.equal('chapterPermit' in snap,false);assert.equal('missionPermit' in snap,false);});
+
+for(const [name,options,expected] of [
+ ['advance succeeds',{},'b'],
+ ['cancel confirmation',{confirm:false},'a'],
+ ['cancel vigilance',{vigilance:false},'a'],
+ ['storage failure',{persist:false},'a'],
+ ['unchecked mission',{unchecked:true},'a'],
+ ['last mission',{last:true},'c'],
+ ['wrong chapter',{wrong:true},'a']
+]){
+ test(name,()=>{
+ const id=options.last?'c':'a';
+ const st={chapter:options.wrong?'2':'1',progressChapter:'1',currentMission:{'1':id,'2':id},lastMission:{'1':id,'2':id},checked:{[id]:!options.unchecked}};
+ let writes=0,renders=0;
+ const run=new Function('n','state','missionRoutes','confirm','confirmProgression','snapshot','persist','render','window',section('if(n.dataset.progressNext)','if(n.dataset.currentMission)'));
+ run({dataset:{progressNext:'1'}},st,()=>routes,()=>options.confirm!==false,()=>options.vigilance!==false,()=>({...st}),()=>{writes++;return options.persist!==false;},()=>renders++,{scrollTo(){}});
+ assert.equal(st.currentMission['1'],expected);
+ assert.equal(renders,expected==='b'?1:0);
+ assert.equal(writes,expected==='b'||options.persist===false?1:0);
+ });
+}
