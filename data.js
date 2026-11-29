@@ -1093,13 +1093,12 @@ window.LEONIDA_DATA = [
             "id": "enc-alan",
             "title": "Un automobiliste en difficulté",
             "kind": "general",
-            "confidence": "crosschecked",
+            "confidence": "check",
             "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
             "hint": "Écoute les appels sur Sunbelt Hwy, près de Keylento Auto et des commerces.",
-            "solution": "Avec Jason, accepte le trajet vers La Medusa. Suis ensuite les indices vers Dolphin Dr. Après la scène, demande le paiement à Alan sans provoquer de bagarre. Une partie PS5 documentée situe la rencontre après Down to Earth, sans établir un prérequis.",
+            "solution": "Deux emplacements de départ rapportés à Key Lento ; privilégie les appels à l’aide. Le trajet via La Medusa est documenté.",
             "sources": [
-              "https://www.theleonida.com/guides/gta-6-alans-wife-janet",
-              "https://www.gta6-help.com/en/gta-6/random-events/alans-request-find-janet/"
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Leonida Keys"
@@ -1141,10 +1140,9 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
             "hint": "Observe les appels à l’aide sur les routes secondaires.",
-            "solution": "Tu peux aider à dégager le véhicule. Évite d’ouvrir les portes arrière si tu souhaites éviter une confrontation.",
+            "solution": "Aide à dégager le véhicule ; évite d’ouvrir l’arrière si tu ne veux pas de confrontation.",
             "sources": [
-              "https://www.gtabase.com/gta-6/map/?feature=random-event",
-              "https://gtascoop.com/guides/gta-6-random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Leonida Keys"
@@ -1153,13 +1151,12 @@ window.LEONIDA_DATA = [
             "id": "enc-merman",
             "title": "Un créateur de contenu sur la plage",
             "kind": "general",
-            "confidence": "sourced",
+            "confidence": "check",
             "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
             "hint": "Explore les plages et îlots proches.",
-            "solution": "Sur la plage, le personnage propose des selfies. La carte et le guide signalent cette interaction ; aucun horaire confirmé.",
+            "solution": "Interaction avec le personnage costumé et son matériel photo ; suis les demandes affichées.",
             "sources": [
-              "https://www.gtabase.com/fr/gta-6/carte/?feature=random-event",
-              "https://gtascoop.com/guides/gta-6-random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Leonida Keys"
@@ -1171,8 +1168,9 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Gambit Bay — rencontre facultative, déclenchement non garanti.",
             "hint": "Explore les eaux ouvertes.",
-            "solution": "Un guide décrit une rencontre après environ cinq minutes de nage isolée dans Gambit Bay. Reste avec le personnage pour découvrir la suite. Déclenchement non garanti.",
+            "solution": "Un véhicule nautique et un chien sont rapportés dans la baie ; durée de nage non confirmée.",
             "sources": [
+              "https://gta6ops.com/guides/random-encounters/",
               "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
             "encounterType": "interactive",
@@ -1182,14 +1180,13 @@ window.LEONIDA_DATA = [
             "id": "enc-jimmy",
             "title": "Un marin nocturne",
             "kind": "general",
-            "confidence": "sourced",
+            "confidence": "check",
             "encounterType": "interactive",
             "encounterRegion": "Leonida Keys",
             "detail": "Leonida Keys — repère facultatif, disponibilité non garantie.",
             "hint": "Key Lento, près d’un bar au sud-ouest de la maison. Entre 2 et 4 h selon les guides.",
-            "solution": "Refuse sa première demande, puis accepte les 5 $. Suis-le pour récupérer son équipement.",
+            "solution": "Horaire rapporté, non garanti.",
             "sources": [
-              "https://openleonida.com/guides/gta-vi-random-events/",
               "https://gta6pocket.com/en/random-events/"
             ]
           },
@@ -1212,16 +1209,14 @@ window.LEONIDA_DATA = [
             "id": "enc-plane",
             "title": "De la fumée dans les marais",
             "kind": "general",
-            "confidence": "sourced",
+            "confidence": "check",
             "encounterType": "interactive",
             "encounterRegion": "Grassrivers",
             "detail": "Grassrivers — repère facultatif, disponibilité non garantie.",
             "hint": "Routes vers Hamlet ; observé au chapitre 1 sur PS5.",
-            "solution": "Approche du site du crash et reste attentif aux personnes qui arrivent ensuite.",
+            "solution": "Suis la fumée vers le site ; reste attentif aux arrivées ultérieures.",
             "sources": [
-              "https://theleonida.com/activities/random-events",
-              "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters",
-              "https://openleonida.com/guides/gta-vi-random-events/"
+              "https://gta6ops.com/guides/random-encounters/"
             ]
           },
           {
@@ -3119,10 +3114,9 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Hamlet / Grassrivers — rencontre facultative, déclenchement non garanti.",
             "hint": "Écoute les appels sur les routes rurales.",
-            "solution": "Aide à transporter le blessé jusqu’à l’hôpital. Les guides divergent sur le point de départ exact.",
+            "solution": "Transport vers l’hôpital rapporté ; disponibilité non établie.",
             "sources": [
-              "https://gta-top.com/en/gta-6/random-events",
-              "https://gtascoop.com/guides/gta-6-random-encounters/"
+              "https://gta6pocket.com/en/random-events/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Grassrivers"
@@ -3134,10 +3128,9 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — rencontre facultative, déclenchement non garanti.",
             "hint": "Écoute près des conteneurs.",
-            "solution": "Si le personnage demande des médicaments, tu peux lui en donner et poursuivre le dialogue. Une suite est possible.",
+            "solution": "Dialogue et demande de médicament rapportés ; suite possible.",
             "sources": [
-              "https://gta-top.com/en/gta-6/random-events",
-              "https://gtascoop.com/guides/gta-6-random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Vice City"
@@ -3149,10 +3142,10 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — rencontre facultative, déclenchement non garanti.",
             "hint": "Observe les événements nocturnes.",
-            "solution": "Si la rencontre apparaît, tu peux choisir d’intervenir ou non. Les conditions exactes et la récompense restent incertaines.",
+            "solution": "Une aide à la fuite est rapportée ; choix de récompense ensuite.",
             "sources": [
-              "https://gta-top.com/en/gta-6/random-events",
-              "https://gtascoop.com/guides/gta-6-random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://gta6pocket.com/en/random-events/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Vice City"
@@ -3175,78 +3168,70 @@ window.LEONIDA_DATA = [
             "id": "enc-gene",
             "title": "Un passager inattendu",
             "kind": "general",
-            "confidence": "sourced",
+            "confidence": "check",
             "encounterType": "interactive",
             "encounterRegion": "Vice City",
             "detail": "Vice City — repère facultatif, disponibilité non garantie.",
             "hint": "Ocean Beach, en soirée ; chapitres 3 et 4 rapportés.",
-            "solution": "Écoute sa demande et décide si tu veux l’aider. Une montre particulière est signalée.",
+            "solution": "Un trajet suivi d’un choix de dialogue est documenté au chapitre 4, sans preuve de déblocage obligatoire.",
             "sources": [
-              "https://openleonida.com/guides/gta-vi-random-events/",
-              "https://www.gta6-help.com/en/gta-6/random-events/random-events-overview/"
+              "https://gta6ops.com/guides/random-encounters/"
             ]
           },
           {
             "id": "enc-passenger",
             "title": "Un passager sans invitation",
             "kind": "general",
-            "confidence": "sourced",
+            "confidence": "check",
             "encounterType": "interactive",
             "encounterRegion": "Vice City",
             "detail": "Vice City — repère facultatif, disponibilité non garantie.",
             "hint": "Circule avec Jason près de Vice Beach.",
-            "solution": "Un inconnu peut demander un trajet. Suis les indications en jeu si tu acceptes.",
+            "solution": "Suis les indications si tu acceptes le trajet.",
             "sources": [
-              "https://openleonida.com/guides/gta-vi-random-events/",
-              "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters",
-              "https://www.gta6-help.com/en/gta-6/random-events/random-events-overview/"
+              "https://gta6ops.com/guides/random-encounters/"
             ]
           },
           {
             "id": "enc-burned",
             "title": "Un accident de circulation",
             "kind": "general",
-            "confidence": "sourced",
+            "confidence": "check",
             "encounterType": "interactive",
             "encounterRegion": "Vice City",
             "detail": "Vice City — repère facultatif, disponibilité non garantie.",
             "hint": "Surveille les véhicules accidentés.",
-            "solution": "Porte secours au conducteur et écoute sa proposition. Pour une approche professionnelle, évite le chantage ; effet sur le profil non établi.",
+            "solution": "Aide le conducteur ; parle-lui de nouveau si possible.",
             "sources": [
-              "https://theleonida.com/activities/random-events",
-              "https://openleonida.com/guides/gta-vi-random-events/",
-              "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters"
+              "https://gta6ops.com/guides/random-encounters/"
             ]
           },
           {
             "id": "enc-couch",
             "title": "Une demande de déménagement",
             "kind": "general",
-            "confidence": "sourced",
+            "confidence": "check",
             "encounterType": "interactive",
             "encounterRegion": "Vice City",
             "detail": "Vice City — repère facultatif, disponibilité non garantie.",
             "hint": "Une personne demande de l’aide avec un meuble.",
-            "solution": "Accepter peut lancer une aventure sur une île. Prévois du temps avant d’accepter.",
+            "solution": "Accepter peut lancer une aventure sur une île ; un accès alternatif est rapporté.",
             "sources": [
-              "https://openleonida.com/guides/gta-vi-random-events/",
-              "https://exploregta6.com/locations/random-event"
+              "https://gta6ops.com/guides/random-encounters/"
             ]
           },
           {
             "id": "enc-tempesta",
             "title": "Un désaccord avec un dépanneur",
             "kind": "general",
-            "confidence": "sourced",
+            "confidence": "check",
             "encounterType": "interactive",
             "encounterRegion": "Vice City",
             "detail": "Vice City — repère facultatif, disponibilité non garantie.",
             "hint": "NE 3rd Street ; début d’après-midi rapporté.",
-            "solution": "Une opportunité de véhicule liée à Randy est signalée. Ne la confonds pas avec son cadeau final.",
+            "solution": "Rencontre liée à Randy ; horaire observé non garanti.",
             "sources": [
-              "https://openleonida.com/guides/gta-vi-random-events/",
-              "https://gta6pocket.com/en/random-events/",
-              "https://www.gta6-help.com/en/gta-6/random-events/random-events-overview/"
+              "https://gta6pocket.com/en/random-events/"
             ]
           },
           {
@@ -5176,7 +5161,7 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Port Gellhorn",
             "detail": "Port Gellhorn — chapitre de disponibilité non établi ; repère conservateur.",
             "hint": "Explore les alentours de Complete Tools.",
-            "solution": "Aide Sal, puis surveille une nouvelle rencontre près du Red Raccoon Diner.",
+            "solution": "Deux étapes rapportées ; issue du personnage divergente. Aucun chapitre confirmé.",
             "sources": [
               "https://gta6ops.com/guides/random-encounters/",
               "https://gtascoop.com/guides/gta-6-random-encounters/"
@@ -5191,11 +5176,9 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Port Gellhorn",
             "detail": "Port Gellhorn — chapitre de disponibilité non établi ; repère conservateur.",
             "hint": "Explore la route vers Thrillbilly Mud Club.",
-            "solution": "Propose un trajet et suis les invitations du personnage.",
+            "solution": "Propose un trajet puis participe aux activités proposées au club.",
             "sources": [
-              "https://gta6ops.com/guides/random-encounters/",
-              "https://neoncoast.org/random-events",
-              "https://gtascoop.com/guides/gta-6-random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/"
             ]
           },
           {
@@ -5207,11 +5190,9 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Port Gellhorn",
             "detail": "Port Gellhorn — chapitre de disponibilité non établi ; repère conservateur.",
             "hint": "Explore les bois au sud-est du Gellhorn Roadhouse.",
-            "solution": "Écoute les organisateurs avant de choisir de participer.",
+            "solution": "Suis les consignes du concours ; mise facultative.",
             "sources": [
-              "https://gta6ops.com/guides/random-encounters/",
-              "https://neoncoast.org/random-events",
-              "https://www.gtabase.com/gta-6/map/?feature=random-event"
+              "https://gta6ops.com/guides/random-encounters/"
             ]
           },
           {
@@ -5223,11 +5204,9 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Port Gellhorn",
             "detail": "Port Gellhorn — chapitre de disponibilité non établi ; repère conservateur.",
             "hint": "Observe les manifestants autour d'un véhicule de transport animalier.",
-            "solution": "Parle au conducteur et décide de la suite.",
+            "solution": "Dialogue avec le conducteur ; lis les choix avant d’intervenir.",
             "sources": [
-              "https://gta6ops.com/guides/random-encounters/",
-              "https://www.gtabase.com/gta-6/map/?feature=random-event",
-              "https://gtascoop.com/guides/gta-6-random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/"
             ]
           },
           {
@@ -5239,10 +5218,9 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Mount Kalaga / Lummox County",
             "detail": "Mount Kalaga / Lummox County — chapitre de disponibilité non établi ; repère conservateur.",
             "hint": "Observe les véhicules de police près d'un garage sur une route rurale.",
-            "solution": "Attends la fin de l'intervention avant de parler au propriétaire.",
+            "solution": "Intervention près d’un garage rural ; attends le départ des policiers.",
             "sources": [
-              "https://gta6ops.com/guides/random-encounters/",
-              "https://gtascoop.com/guides/gta-6-random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/"
             ]
           },
           {
@@ -5284,10 +5262,9 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Vice City",
             "detail": "Vice City — chapitre de disponibilité non établi ; repère conservateur.",
             "hint": "Observe les véhicules de livraison endommagés.",
-            "solution": "Propose ton aide et suis les indications de livraison.",
+            "solution": "Aide le livreur puis suis les trois livraisons indiquées ; distinct de l’accident de circulation.",
             "sources": [
-              "https://gta6ops.com/guides/random-encounters/",
-              "https://gtascoop.com/guides/gta-6-random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/"
             ]
           }
         ]

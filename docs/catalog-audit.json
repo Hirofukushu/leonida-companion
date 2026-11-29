@@ -3824,11 +3824,10 @@
       "id": "enc-alan",
       "status": "targeted-review",
       "sources": [
-        "https://www.theleonida.com/guides/gta-6-alans-wife-janet",
-        "https://www.gta6-help.com/en/gta-6/random-events/alans-request-find-janet/"
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
       ],
-      "scope": "Direct PS5 walkthrough and secondary synthesis consulted 2026-11-29; exact unlock unconfirmed.",
-      "finding": "Avec Jason, accepte le trajet vers La Medusa. Suis ensuite les indices vers Dolphin Dr. Après la scène, demande le paiement à Alan sans provoquer de bagarre. Une partie PS5 documentée situe la rencontre après Down to Earth, sans établir un prérequis."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Deux emplacements de départ rapportés à Key Lento ; privilégie les appels à l’aide. Le trajet via La Medusa est documenté."
     },
     {
       "id": "enc-whale",
@@ -3854,55 +3853,47 @@
       "id": "enc-tiger",
       "status": "targeted-review",
       "sources": [
-        "https://www.gtabase.com/gta-6/map/?feature=random-event",
-        "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "2026-11-29: GTA6Ops encounter descriptions retrieved; exact unlock, independence and rewards not established. Prior URLs not certified.",
-      "finding": "Tu peux aider à dégager le véhicule. Évite d’ouvrir les portes arrière si tu souhaites éviter une confrontation."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Aide à dégager le véhicule ; évite d’ouvrir l’arrière si tu ne veux pas de confrontation."
     },
     {
       "id": "enc-merman",
       "status": "targeted-review",
       "sources": [
-        "https://www.gtabase.com/fr/gta-6/carte/?feature=random-event",
-        "https://gtascoop.com/guides/gta-6-random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "Guide or map consulted 2026-11-29; independence and exact unlock unconfirmed.",
-      "finding": "Sur la plage, le personnage propose des selfies. La carte et le guide signalent cette interaction ; aucun horaire confirmé."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Interaction avec le personnage costumé et son matériel photo ; suis les demandes affichées."
     },
     {
       "id": "enc-hunters",
       "status": "targeted-review",
       "sources": [
-        "https://gta-top.com/en/gta-6/random-events",
-        "https://gtascoop.com/guides/gta-6-random-encounters/"
+        "https://gta6pocket.com/en/random-events/"
       ],
-      "scope": "Provisional inventory; prior retrieval claims not independently established in this review.",
-      "finding": "Aide à transporter le blessé jusqu’à l’hôpital. Les guides divergent sur le point de départ exact."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Transport vers l’hôpital rapporté ; disponibilité non établie."
     },
     {
       "id": "enc-dumpster",
       "status": "targeted-review",
       "sources": [
-        "https://gta-top.com/en/gta-6/random-events",
-        "https://gtascoop.com/guides/gta-6-random-encounters/",
-        "https://gta6ops.com/guides/random-encounters/",
-        "https://fansgta.com/en/guides/gta-6-open-world-encounters-choices/"
+        "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "2026-11-29: GTA6Ops encounter descriptions retrieved; exact unlock, independence and rewards not established. Prior URLs not certified.",
-      "finding": "Si le personnage demande des médicaments, tu peux lui en donner et poursuivre le dialogue. Une suite est possible."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Dialogue et demande de médicament rapportés ; suite possible."
     },
     {
       "id": "enc-fox",
       "status": "targeted-review",
       "sources": [
-        "https://gta-top.com/en/gta-6/random-events",
-        "https://gtascoop.com/guides/gta-6-random-encounters/",
-        "https://gta6ops.com/guides/random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://gta6pocket.com/en/random-events/"
       ],
-      "scope": "2026-11-29: GTA6Ops encounter descriptions retrieved; exact unlock, independence and rewards not established. Prior URLs not certified.",
-      "finding": "Si la rencontre apparaît, tu peux choisir d’intervenir ou non. Les conditions exactes et la récompense restent incertaines."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Une aide à la fuite est rapportée ; choix de récompense ensuite."
     },
     {
       "id": "enc-neighbors",
@@ -3917,20 +3908,20 @@
       "id": "enc-dog",
       "status": "targeted-review",
       "sources": [
+        "https://gta6ops.com/guides/random-encounters/",
         "https://gtascoop.com/guides/gta-6-random-encounters/"
       ],
-      "scope": "Guide or map consulted 2026-11-29; independence and exact unlock unconfirmed.",
-      "finding": "Un guide décrit une rencontre après environ cinq minutes de nage isolée dans Gambit Bay. Reste avec le personnage pour découvrir la suite. Déclenchement non garanti."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Un véhicule nautique et un chien sont rapportés dans la baie ; durée de nage non confirmée."
     },
     {
       "id": "enc-jimmy",
       "status": "targeted-review",
       "sources": [
-        "https://openleonida.com/guides/gta-vi-random-events/",
         "https://gta6pocket.com/en/random-events/"
       ],
-      "scope": "Search excerpts retrieved 2026-11-29; source independence not established; display chapter not unlock; no gameplay test.",
-      "finding": "Refuse sa première demande, puis accepte les 5 $. Suis-le pour récupérer son équipement."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Horaire rapporté, non garanti."
     },
     {
       "id": "enc-parrot",
@@ -3946,13 +3937,10 @@
       "id": "enc-plane",
       "status": "targeted-review",
       "sources": [
-        "https://theleonida.com/activities/random-events",
-        "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters",
-        "https://openleonida.com/guides/gta-vi-random-events/",
         "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "2026-11-29: GTA6Ops encounter descriptions retrieved; exact unlock, independence and rewards not established. Prior URLs not certified.",
-      "finding": "Approche du site du crash et reste attentif aux personnes qui arrivent ensuite."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Suis la fumée vers le site ; reste attentif aux arrivées ultérieures."
     },
     {
       "id": "enc-boar",
@@ -3967,55 +3955,46 @@
       "id": "enc-gene",
       "status": "targeted-review",
       "sources": [
-        "https://openleonida.com/guides/gta-vi-random-events/",
-        "https://www.gta6-help.com/en/gta-6/random-events/random-events-overview/"
+        "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "Search excerpts retrieved 2026-11-29; source independence not established; display chapter not unlock; no gameplay test.",
-      "finding": "Écoute sa demande et décide si tu veux l’aider. Une montre particulière est signalée."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Un trajet suivi d’un choix de dialogue est documenté au chapitre 4, sans preuve de déblocage obligatoire."
     },
     {
       "id": "enc-passenger",
       "status": "targeted-review",
       "sources": [
-        "https://openleonida.com/guides/gta-vi-random-events/",
-        "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters",
-        "https://www.gta6-help.com/en/gta-6/random-events/random-events-overview/"
+        "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "Search excerpts retrieved 2026-11-29; source independence not established; display chapter not unlock; no gameplay test.",
-      "finding": "Un inconnu peut demander un trajet. Suis les indications en jeu si tu acceptes."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Suis les indications si tu acceptes le trajet."
     },
     {
       "id": "enc-burned",
       "status": "targeted-review",
       "sources": [
-        "https://theleonida.com/activities/random-events",
-        "https://openleonida.com/guides/gta-vi-random-events/",
-        "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters",
         "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "2026-11-29: GTA6Ops encounter descriptions retrieved; exact unlock, independence and rewards not established. Prior URLs not certified.",
-      "finding": "Porte secours au conducteur et écoute sa proposition. Pour une approche professionnelle, évite le chantage ; effet sur le profil non établi."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Aide le conducteur ; parle-lui de nouveau si possible."
     },
     {
       "id": "enc-couch",
       "status": "targeted-review",
       "sources": [
-        "https://openleonida.com/guides/gta-vi-random-events/",
-        "https://exploregta6.com/locations/random-event"
+        "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "Search excerpts retrieved 2026-11-29; source independence not established; display chapter not unlock; no gameplay test.",
-      "finding": "Accepter peut lancer une aventure sur une île. Prévois du temps avant d’accepter."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Accepter peut lancer une aventure sur une île ; un accès alternatif est rapporté."
     },
     {
       "id": "enc-tempesta",
       "status": "targeted-review",
       "sources": [
-        "https://openleonida.com/guides/gta-vi-random-events/",
-        "https://gta6pocket.com/en/random-events/",
-        "https://www.gta6-help.com/en/gta-6/random-events/random-events-overview/"
+        "https://gta6pocket.com/en/random-events/"
       ],
-      "scope": "Search excerpts retrieved 2026-11-29; source independence not established; display chapter not unlock; no gameplay test.",
-      "finding": "Une opportunité de véhicule liée à Randy est signalée. Ne la confonds pas avec son cadeau final."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Rencontre liée à Randy ; horaire observé non garanti."
     },
     {
       "id": "enc-bridge",
@@ -4053,51 +4032,44 @@
         "https://gta6ops.com/guides/random-encounters/",
         "https://gtascoop.com/guides/gta-6-random-encounters/"
       ],
-      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
-      "finding": "Aide Sal, puis surveille une nouvelle rencontre près du Red Raccoon Diner."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Deux étapes rapportées ; issue du personnage divergente. Aucun chapitre confirmé."
     },
     {
       "id": "enc-beefslap",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/guides/random-encounters/",
-        "https://neoncoast.org/random-events",
-        "https://gtascoop.com/guides/gta-6-random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
-      "finding": "Propose un trajet et suis les invitations du personnage."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Propose un trajet puis participe aux activités proposées au club."
     },
     {
       "id": "enc-iguana",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/guides/random-encounters/",
-        "https://neoncoast.org/random-events",
-        "https://www.gtabase.com/gta-6/map/?feature=random-event"
+        "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
-      "finding": "Écoute les organisateurs avant de choisir de participer."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Suis les consignes du concours ; mise facultative."
     },
     {
       "id": "enc-bear-protest",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/guides/random-encounters/",
-        "https://www.gtabase.com/gta-6/map/?feature=random-event",
-        "https://gtascoop.com/guides/gta-6-random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
-      "finding": "Parle au conducteur et décide de la suite."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Dialogue avec le conducteur ; lis les choix avant d’intervenir."
     },
     {
       "id": "enc-cat-raid",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/guides/random-encounters/",
-        "https://gtascoop.com/guides/gta-6-random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
-      "finding": "Attends la fin de l'intervention avant de parler au propriétaire."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Intervention près d’un garage rural ; attends le départ des policiers."
     },
     {
       "id": "enc-paleo",
@@ -4123,11 +4095,10 @@
       "id": "enc-sahara-delivery",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/guides/random-encounters/",
-        "https://gtascoop.com/guides/gta-6-random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/"
       ],
-      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
-      "finding": "Propose ton aide et suis les indications de livraison."
+      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
+      "finding": "Aide le livreur puis suis les trois livraisons indiquées ; distinct de l’accident de circulation."
     }
   ]
 }
