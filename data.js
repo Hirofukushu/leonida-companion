@@ -5163,6 +5163,134 @@ window.LEONIDA_DATA = [
             "solution": "Pour le 100 % officiel : gagne 30 courses distinctes et obtiens 10 médailles d’or dans les défis de course."
           }
         ]
+      },
+      {
+        "title": "Rencontres spontanées — repères sans chapitre confirmé",
+        "items": [
+          {
+            "id": "enc-sal",
+            "title": "Un homme blessé près d'un commerce",
+            "kind": "general",
+            "confidence": "check",
+            "encounterType": "interactive",
+            "encounterRegion": "Port Gellhorn",
+            "detail": "Port Gellhorn — chapitre de disponibilité non établi ; repère conservateur.",
+            "hint": "Explore les alentours de Complete Tools.",
+            "solution": "Aide Sal, puis surveille une nouvelle rencontre près du Red Raccoon Diner.",
+            "sources": [
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
+            ]
+          },
+          {
+            "id": "enc-beefslap",
+            "title": "Un automobiliste sur son toit",
+            "kind": "general",
+            "confidence": "check",
+            "encounterType": "interactive",
+            "encounterRegion": "Port Gellhorn",
+            "detail": "Port Gellhorn — chapitre de disponibilité non établi ; repère conservateur.",
+            "hint": "Explore la route vers Thrillbilly Mud Club.",
+            "solution": "Propose un trajet et suis les invitations du personnage.",
+            "sources": [
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://neoncoast.org/random-events",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
+            ]
+          },
+          {
+            "id": "enc-iguana",
+            "title": "Un concours insolite",
+            "kind": "general",
+            "confidence": "check",
+            "encounterType": "interactive",
+            "encounterRegion": "Port Gellhorn",
+            "detail": "Port Gellhorn — chapitre de disponibilité non établi ; repère conservateur.",
+            "hint": "Explore les bois au sud-est du Gellhorn Roadhouse.",
+            "solution": "Écoute les organisateurs avant de choisir de participer.",
+            "sources": [
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://neoncoast.org/random-events",
+              "https://www.gtabase.com/gta-6/map/?feature=random-event"
+            ]
+          },
+          {
+            "id": "enc-bear-protest",
+            "title": "Une manifestation inhabituelle",
+            "kind": "general",
+            "confidence": "check",
+            "encounterType": "interactive",
+            "encounterRegion": "Port Gellhorn",
+            "detail": "Port Gellhorn — chapitre de disponibilité non établi ; repère conservateur.",
+            "hint": "Observe les manifestants autour d'un véhicule de transport animalier.",
+            "solution": "Parle au conducteur et décide de la suite.",
+            "sources": [
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://www.gtabase.com/gta-6/map/?feature=random-event",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
+            ]
+          },
+          {
+            "id": "enc-cat-raid",
+            "title": "Une intervention policière rurale",
+            "kind": "general",
+            "confidence": "check",
+            "encounterType": "interactive",
+            "encounterRegion": "Mount Kalaga / Lummox County",
+            "detail": "Mount Kalaga / Lummox County — chapitre de disponibilité non établi ; repère conservateur.",
+            "hint": "Observe les véhicules de police près d'un garage sur une route rurale.",
+            "solution": "Attends la fin de l'intervention avant de parler au propriétaire.",
+            "sources": [
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
+            ]
+          },
+          {
+            "id": "enc-paleo",
+            "title": "Un défi sportif inattendu",
+            "kind": "general",
+            "confidence": "check",
+            "encounterType": "interactive",
+            "encounterRegion": "Mount Kalaga / Ambrosia / Port Gellhorn",
+            "detail": "Mount Kalaga / Ambrosia / Port Gellhorn — chapitre de disponibilité non établi ; repère conservateur.",
+            "hint": "Observe les routes boisées ; les cartes divergent sur la région.",
+            "solution": "Écoute le personnage et accepte la course si elle est proposée.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://www.gtabase.com/gta-6/map/?feature=random-event"
+            ]
+          },
+          {
+            "id": "enc-tourist-bear",
+            "title": "Un touriste en difficulté",
+            "kind": "general",
+            "confidence": "check",
+            "encounterType": "interactive",
+            "encounterRegion": "Ambrosia / Mount Kalaga",
+            "detail": "Ambrosia / Mount Kalaga — chapitre de disponibilité non établi ; repère conservateur.",
+            "hint": "Écoute les appels à l'aide près des mines et collines.",
+            "solution": "Aide le touriste si la scène apparaît ; plusieurs emplacements sont rapportés.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://www.gtabase.com/gta-6/map/?feature=random-event"
+            ]
+          },
+          {
+            "id": "enc-sahara-delivery",
+            "title": "Un livreur en difficulté",
+            "kind": "general",
+            "confidence": "check",
+            "encounterType": "interactive",
+            "encounterRegion": "Vice City",
+            "detail": "Vice City — chapitre de disponibilité non établi ; repère conservateur.",
+            "hint": "Observe les véhicules de livraison endommagés.",
+            "solution": "Propose ton aide et suis les indications de livraison.",
+            "sources": [
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
+            ]
+          }
+        ]
       }
     ]
   }
