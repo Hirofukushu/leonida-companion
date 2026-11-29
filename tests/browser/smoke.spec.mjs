@@ -98,3 +98,28 @@ test('contextual advice stays behind the hint reveal and future chapters stay hi
  await page.locator('#searchBox').fill('Felipe');
  await expect(page.locator('[data-task="c4-felipe-choice"]')).toHaveCount(0);
 });
+
+test('passive companion supports two-step progression without exposing future missions',async({page})=>{
+ await page.goto('./');
+ await page.evaluate(()=>{const k='leonida-companion-state-v1';const s=JSON.parse(localStorage.getItem(k)||'{}');s.chapter='1';s.progressChapter='1';s.currentMission={'1':'route-gear-up'};s.checked={};localStorage.setItem(k,JSON.stringify(s));});
+ await page.reload();
+ await page.locator('[data-dashboard-resume]').click();
+ await expect(page.locator('.mission-briefing')).toBeVisible();
+ await page.locator('[data-passive-toggle]').click();
+ const panel=page.locator('.passive-panel');
+ await expect(panel).toBeVisible();
+ await expect(page.locator('.mission-detail')).toHaveCount(0);
+ await expect(panel.locator('[data-passive-finish]')).toHaveText('Mission terminée');
+ await panel.locator('[data-passive-finish]').click();
+ await expect(panel.locator('[data-passive-finish]')).toHaveText('Passer à la suite');
+ expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('leonida-companion-state-v1')).checked['route-gear-up'])).toBe(true);
+ page.on('dialog',d=>d.accept());
+ await panel.locator('[data-passive-finish]').click();
+ expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('leonida-companion-state-v1')).currentMission['1'])).toBe('route-just-scratch');
+ await expect(panel).toBeVisible();
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
+ await panel.locator('[data-passive-toggle]').click();
+ await expect(page.locator('.mission-detail')).toBeVisible();
+ await page.reload();
+ await expect(page.locator('.passive-panel')).toHaveCount(0);
+});
