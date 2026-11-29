@@ -32,3 +32,5 @@ test('narrative discovery steps retain optional placement and independent first 
 test('parallel narrative branches both required for continuation',()=>{assert.deepEqual(w.LEONIDA_TIMELINE.links['explore-dodos-twin'].requires,['explore-dodos-chimp','explore-dodos-orca'])});
 
 test('release metadata matches app, service worker and HTML',()=>{const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');const v=JSON.parse(read('version.json')).version;assert.match(v,/^\d+\.\d+\.\d+$/);assert.ok(read('app.js').includes("VERSION='"+v+"'"));assert.ok(read('sw.js').includes(v));assert.ok(read('index.html').includes(v))});
+
+test('resume chains reference distinct existing catalogue entries',()=>{const src=readFileSync(new URL('../app.js',import.meta.url),'utf8');const chains=JSON.parse(src.slice(src.indexOf('const narrativeChains=')+'const narrativeChains='.length,src.indexOf(';const narrativeResumeItems=')));const seen=new Set();assert.ok(chains.length>=13);for(const chain of chains){assert.ok(chain.steps.length>=2);for(const id of chain.steps){assert.ok(ids.has(id),id);assert.ok(!seen.has(id),id);seen.add(id)}}});
