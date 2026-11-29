@@ -159,11 +159,12 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
-              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ],
             "confidence": "sourced",
             "hint": "Attention : l’épargne familiale est irréversible selon PowerPyx.",
-            "solution": "Suis le tutoriel bancaire. Ne transfère ensuite que les sommes dont tu n’as pas besoin immédiatement."
+            "solution": "Si Lucia te demande des informations sur les économies, privilégie la transparence. Un effet positif sur la relation est rapporté par GTABase via Who Finished, sans mesure chiffrée. Les dépôts familiaux sont irréversibles."
           },
           {
             "id": "route-clean",
@@ -189,11 +190,13 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
-              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
+              "https://whofinished.com/en/guides/gta-6-choices",
+              "https://www.gta6walk.com/guides/choices-and-consequences/"
             ],
             "confidence": "sourced",
             "hint": "PowerPyx indique que neutraliser sans tuer favorise le profil Professionnel.",
-            "solution": "Suis les objectifs de Brian et privilégie les neutralisations non létales lorsque le jeu le permet."
+            "solution": "Privilégie la résolution non létale proposée par le jeu : les guides associent cette option à Professional, contrairement à la résolution létale."
           },
           {
             "id": "route-clear",
@@ -236,11 +239,12 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
-              "https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/"
+              "https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ],
             "confidence": "sourced",
             "hint": "Vérifie les invitations facultatives avant de commencer.",
-            "solution": "Pour privilégier la relation, choisis les activités à deux lorsqu’elles sont proposées, prends la photo facultative à l’avant du bateau et utilise les mouvements de danse proposés. VGC confirme ces occasions de renforcer le lien."
+            "solution": "Privilégie les activités communes et les gestes affectueux proposés. Les guides rapportent un bénéfice relationnel pour le trajet ensemble et les mains tenues ; photo et danse sont rapportées par VGC seulement."
           },
           {
             "id": "route-swamped",
@@ -252,10 +256,12 @@ window.LEONIDA_DATA = [
               "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
-              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ],
             "confidence": "sourced",
-            "hint": "Si le marqueur manque, vérifie les trois étapes précédentes."
+            "hint": "Si le marqueur manque, vérifie les trois étapes précédentes.",
+            "solution": "Lorsque la conversation propose de parler du projet de Brian, choisis la transparence. Les guides divergent sur l’effet du silence, mais recommandent d’en parler."
           },
           {
             "id": "route-dongone",
@@ -352,11 +358,13 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
-              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-arnold-kill-or-spare/"
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-arnold-kill-or-spare/",
+              "https://whofinished.com/en/guides/gta-6-choices",
+              "https://gta6.evergamer.com/every-choice-in-gta-6"
             ],
             "safeTitle": "Choix de dialogue à surveiller",
             "hint": "Une décision facultative se présente. Choisis selon ton interprétation du profil Professionnel.",
-            "solution": "Les informations disponibles ne permettent pas de garantir une conséquence précise de ce choix sur la fin."
+            "solution": "Épargner est cohérent avec ton objectif : le choix est associé à Restrained, tandis que tuer donne Hardened. Un retour ultérieur du personnage est contesté ; ne compte pas dessus."
           },
           {
             "id": "gone-fishing",
@@ -2874,7 +2882,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Décliner la proposition est compatible avec ton objectif de couple.",
             "hint": "Décliner la proposition est compatible avec ton objectif de couple.",
-            "solution": "Refuse de prolonger la séance lorsque le choix apparaît pour préserver la relation. Aucun bonus Professionnel spécifique n’est établi.",
+            "solution": "Refuse de prolonger la séance pour éviter de contrarier Lucia. L’effet chiffré sur la relation n’est pas connu ; aucun bonus de profil garanti.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-word-participate-or-not/",
               "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
@@ -2954,12 +2962,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Choisis de travailler ensemble si le jeu le propose.",
             "hint": "Choisis de travailler ensemble si le jeu le propose.",
-            "solution": "Choisis de travailler à deux : cela accélère la préparation et améliore la relation.",
+            "solution": "Travaille avec les deux personnages lorsque le choix apparaît : les guides rapportent un gain relationnel et une préparation plus rapide.",
             "sources": [
               "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
               "https://gta6fg.com/guides/choices/",
               "https://www.videogameschronicle.com//guide/gta-6-hidden-charges-ask-for-help-or-go-solo/",
-              "https://whofinished.com/en/guides/gta-6-choices"
+              "https://whofinished.com/en/guides/gta-6-choices",
+              "https://gtascoop.com/guides/gta-6-choices/"
             ]
           },
           {
@@ -2969,7 +2978,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte la table de la première pièce avant de partir.",
             "hint": "Inspecte la table de la première pièce avant de partir.",
-            "solution": "Pendant Bricked Up, examine le sac dans la première pièce avant de partir. Une somme de 3 500 $ est rapportée ; ne présume pas un bonus de profil garanti.",
+            "solution": "Récupère le sac facultatif avant de quitter la pièce. Une récompense de 3 500 $ et un bonus Professional sont rapportés par Who Finished ; vérifie les notifications du jeu.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://game-checklists.com/gta6/guides/missables/",
@@ -4136,12 +4145,14 @@ window.LEONIDA_DATA = [
             "title": "Choix facultatif — récompense",
             "detail": "Privilégie une résolution calme si tu souhaites découvrir la suite.",
             "hint": "Privilégie une résolution calme si tu souhaites découvrir la suite.",
-            "solution": "Épargner ouvre une interaction ultérieure et une récompense unique ; privilégie cette option pour découvrir davantage de contenu. Aucun bonus de profil précis n’est établi ici.",
+            "solution": "Épargner permet une suite facultative avec un véhicule ; l’autre option rapporte de l’argent. Pour une aventure plus complète, privilégie la suite narrative.",
             "kind": "story",
             "sources": [
               "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
               "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
-              "https://gta6walk.com/guides/choices-and-consequences/"
+              "https://gta6walk.com/guides/choices-and-consequences/",
+              "https://www.gta6walk.com/guides/choices-and-consequences/",
+              "https://www.vicecitytracker.com/missables"
             ],
             "confidence": "sourced"
           },
@@ -4622,12 +4633,14 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Accepte d'aider si tu souhaites vivre la séquence complète.",
             "hint": "Accepte d'aider si tu souhaites vivre la séquence complète.",
-            "solution": "Accepte d’aider pour vivre la version longue de la mission et sa scène supplémentaire. Un effet Professionnel est rapporté mais reste incertain.",
+            "solution": "Accepte d’aider pour jouer la version longue. Les guides divergent sur l’effet durable et le bonus Professional : ne les considère pas garantis.",
             "sources": [
               "https://atlasgta6.com/fr-FR/missions/vc-baby",
               "https://www.gta6.fr/guide/soluce-vc-baby.html",
               "https://whofinished.com/en/guides/gta-6-choices",
-              "https://gta6walk.com/guides/choices-and-consequences/"
+              "https://gta6walk.com/guides/choices-and-consequences/",
+              "https://www.gta6walk.com/guides/choices-and-consequences/",
+              "https://gtascoop.com/guides/gta-6-choices/"
             ],
             "availability": "missable"
           },
@@ -4665,11 +4678,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Vérifie son profil dans les menus avant la transition.",
             "hint": "Vérifie son profil dans les menus avant la transition.",
-            "solution": "Vise Professional. GTABase et plusieurs guides l'associent à la meilleure variante, tandis que d'autres acceptent des profils moins stricts. Privilégie les actions non létales et les gestes bienveillants ; évite d'aggraver le profil. Irredeemable est signalé comme irréversible.",
+            "solution": "Vérifie le profil affiché de Jason : Professional est la cible prudente pour la variante recherchée. Aucun barème numérique officiel établi ; ne déduis pas le niveau à partir du nombre de choix.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
               "https://gta6gang.com/guides/gta6-endings.html",
-              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/"
+              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
+              "https://www.powerpyx.com/gta-6-all-endings-guide/",
+              "https://gtascoop.com/guides/gta-6-choices/"
             ]
           },
           {
@@ -4679,10 +4694,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Vérifie son profil séparément de celui de Jason.",
             "hint": "Vérifie son profil séparément de celui de Jason.",
-            "solution": "Même recommandation : Professional pour réduire le risque d'une variante non souhaitée. Les profils des deux personnages sont évalués séparément ; aucun seuil officiel détaillé publié par Rockstar n'est établi.",
+            "solution": "Vérifie séparément le profil de Lucia. Professional est la cible prudente ; le niveau Irredeemable est signalé comme irréversible.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
-              "https://gta6gang.com/guides/gta6-endings.html"
+              "https://gta6gang.com/guides/gta6-endings.html",
+              "https://www.powerpyx.com/gta-6-all-endings-guide/",
+              "https://gtaculture.com/missions/gta-6-protective-custody-mission"
             ]
           },
           {
@@ -4692,11 +4709,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Vise le niveau maximal avant la transition.",
             "hint": "Vise le niveau maximal avant la transition.",
-            "solution": "Hot Together est le niveau recommandé par les guides. Privilégie les activités communes et interactions positives proposées, puis vérifie le niveau affiché. Aucun nombre fixe d'interactions garanti.",
+            "solution": "Vérifie le niveau maximal Hot Together dans le menu. Les interactions positives aident, mais leur valeur exacte et le nombre requis ne sont pas établis.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
               "https://gta6gang.com/guides/gta6-endings.html",
-              "https://gta6.house/library/items/family-savings"
+              "https://gta6.house/library/items/family-savings",
+              "https://www.powerpyx.com/gta-6-all-endings-guide/",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ]
           },
           {
@@ -4706,14 +4725,15 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vérifie l'objectif d'épargne avant de lancer le final.",
             "hint": "Vérifie l'objectif d'épargne avant de lancer le final.",
-            "solution": "Le seuil de 2 000 000 $ est documenté pour la variante recherchée, pas pour lancer le final. Prévois séparément les honoraires ; les dépôts sont irréversibles.",
+            "solution": "Pour la variante recherchée, vise 2 000 000 $ dans Family Savings, distincts de l’argent disponible. Les guides signalent 150 000 $ d’honoraires séparés avant le final ; les dépôts ne sont pas récupérables.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
               "https://gta6gang.com/guides/gta6-endings.html",
               "https://gta6.evergamer.com/what-happens-to-your-money-in-each-ending",
               "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5",
               "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/",
-              "https://www.powerpyx.com/gta-6-all-endings-guide/"
+              "https://www.powerpyx.com/gta-6-all-endings-guide/",
+              "https://gtaculture.com/missions/gta-6-protective-custody-mission"
             ]
           },
           {
