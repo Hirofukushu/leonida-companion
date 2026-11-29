@@ -1,15 +1,20 @@
-# Relecture documentaire — chapitre 1
+# Documentary evidence — 2026-11-29
 
-Date : 29 novembre 2026. Extraits de recherche effectivement consultés, pas de test en jeu ni de certification exhaustive.
+Search excerpts retrieved, not gameplay verification. Earlier draft's assertion of retrieval for all seven entries was unsupported and is superseded here.
 
-| Repère | Conclusion | Sources |
-|---|---|---|
-| shirley-rum | Précaution avant transition corroborée par les extraits. | [Guide](https://gtanswers.com/guides/missables/), [Guide](https://www.gamesradar.com/games/grand-theft-auto/gta-6-tourist-trap/) |
-| shirley-scoot | Précaution avant transition corroborée par les extraits. | [Guide](https://gtanswers.com/guides/missables/), [Guide](https://sweatschool.app/gta-6/gameplay/missables/) |
-| down-meditate | Scène à privilégier ; désaccord sur trophée, sans incidence sur l’objectif narratif. | [Guide](https://www.gamesradar.com/games/grand-theft-auto/gta-6-tourist-trap/), [Guide](https://sweatschool.app/gta-6/gameplay/missables/) |
-| ch1-save | Précaution avant transition corroborée par les extraits. | [Guide](https://nextlevelguides.app/gta-6/tourist-trap-walkthrough/), [Guide](https://www.gamesradar.com/games/grand-theft-auto/gta-6-tourist-trap/) |
-| ch1-floor-stash | Précaution avant transition corroborée par les extraits. | [Guide](https://sweatschool.app/gta-6/gameplay/missables/), [Guide](https://nextlevelguides.app/gta-6/tourist-trap-walkthrough/) |
-| ch1-transition-finances | Épargne conseillée, fonds non retirables ; montant non obligatoire. | [Guide](https://nextlevelguides.app/gta-6/tourist-trap-walkthrough/), [Guide](https://sweatschool.app/gta-6/gameplay/missables/) |
-| ch1-kenton | Interruption temporaire, reprise ultérieure. | [Guide](https://www.gamesradar.com/games/grand-theft-auto/gta-6-tourist-trap/), [Guide](https://sweatschool.app/gta-6/gameplay/missables/) |
+- Shirley errands: GTABase and GTA6Walk agree on Tourist Trap cutoff. GTA6Walk cites gameplay videos with earlier trigger observations; exact earliest trigger uncertain. GTABase contradicts itself on 100% requirement.
+- Meditation: GTA6 Legit and GTAnswers agree chapter 1 opportunity, differ on timing and trophy implications. Preserve precaution.
+- Transition: GTAnswers and GTA6 Legit recommend manual save; exact earliest lockout remains uncertain.
+- Finance: GTAnswers recommends savings target as precaution, not mandatory.
+- Floor stash and Kenton: specific claims not verified by these excerpts.
+- Chapter 2: GTAnswers lists three motel cards, whereas GTA6 Legit refers generally to cards and publications. Exact count needs separate review.
 
-Les agrégateurs citent souvent PowerPyx et GamesRadar : ne pas les compter comme autant de confirmations indépendantes. Les autres chapitres et détails restent à vérifier.
+Sources actually retrieved:
+- https://www.gtabase.com/gta-6/missions/get-shirleys-rum
+- https://gta6walk.com/walkthrough/get-shirleys-rum/
+- https://gta6legit.com/gta-6-missables/
+- https://gtanswers.com/guides/missables/
+- https://nextlevelguides.app/gta-6/missables/
+- https://gta6fieldmap.com/gta-6/guides/missables
+
+No confidence upgrade. Shared upstream reporting is not independent confirmation.
