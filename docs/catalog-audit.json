@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "scope": "Partial reviews only; no entry is certified fully verified. Mission index comparison does not validate detailed claims.",
+  "scope": "Partial reviews only; no entry is certified fully verified. Mission index comparison does not validate detailed claims. Prior review labels are historical editorial records, not proof of independently retrieved sources. Only explicitly documented rechecks below have fresh retrieval evidence.",
   "entries": [
     {
       "id": "prologue-sauvegarde",
@@ -136,8 +136,8 @@
         "https://whofinished.com/en/guides/gta-6-choices",
         "https://www.gta6walk.com/guides/choices-and-consequences/"
       ],
-      "scope": "2026-11-29: accessible guide excerpts compared; shared upstream sources possible; no numerical profile formula inferred.",
-      "finding": "Privilégie la résolution non létale proposée par le jeu : les guides associent cette option à Professional, contrairement à la résolution létale."
+      "scope": "2026-11-29: PowerPyx walkthrough retrieved directly; GTA Update and Vice Atlas attribute alignment advice to PowerPyx, so counted as one underlying source.",
+      "finding": "Non-lethal resolution supports Professional according to PowerPyx; no numerical effect established."
     },
     {
       "id": "route-clear",
@@ -354,9 +354,10 @@
       "sources": [
         "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
         "https://www.powerpyx.com/gta-6-all-meditation-spot-locations",
-        "https://gta6.evergamer.com/missables"
+        "https://gta6.evergamer.com/missables",
+        "https://www.vicecitytracker.com/missables"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "2026-11-29: retrieved two secondary summaries; both report loss of access, disagreeing trophy reports do not affect adventure priority."
     },
     {
       "id": "cal-bar",
@@ -4557,10 +4558,12 @@
       "sources": [
         "https://heistplaybook.com/guides/gta-6-missables/",
         "https://www.vyceframes.com/en/guides/missables",
-        "https://gta-top.com/en/gta-6/missables"
+        "https://gta-top.com/en/gta-6/missables",
+        "https://gtaready.com/explainers/gta-6-missable-content",
+        "https://www.vicecitytracker.com/missions/tourist-trap"
       ],
-      "scope": "2026-11-29: published guide excerpts; no gameplay validation.",
-      "finding": "Récupère l’argent de la cache avant Tourist Trap. Les guides signalent que cette réserve ne sera plus accessible ensuite. Utilise ou place les fonds selon tes besoins."
+      "scope": "2026-11-29: retrieved GTAR eady and Vice City Tracker reports; both cite other guides, precise recovery conditions uncertain.",
+      "finding": "Reports agree on risk of losing access to the stash; prudent to inspect before transition."
     },
     {
       "id": "c2-free-registration",
