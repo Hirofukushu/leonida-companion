@@ -4,7 +4,13 @@
   "entries": [
     {
       "id": "prologue-sauvegarde",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Separate manual saves recommended; earliest availability not established."
     },
     {
       "id": "route-gear-up",
@@ -704,11 +710,23 @@
     },
     {
       "id": "c2-rent-intro",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c2-rent",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://game-checklists.com/gta6/guides/missables/",
+        "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Necklace recovery conditional on prior purchase; price can increase, pay early."
     },
     {
       "id": "motel-mags",
@@ -720,7 +738,13 @@
     },
     {
       "id": "c2-wizard",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-missables/",
+        "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Cafeteria copy lost with motel; alternative copies reported."
     },
     {
       "id": "motel-cards",
@@ -732,11 +756,24 @@
     },
     {
       "id": "c2-vicki",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtanswers.com/guides/missables/",
+        "https://game-checklists.com/gta6/guides/missables/",
+        "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Location corroborated; permanent loss disputed."
     },
     {
       "id": "c2-bryson",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtanswers.com/guides/missables/",
+        "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Laundry location corroborated; later alternative reported."
     },
     {
       "id": "c2-wyman",
@@ -756,15 +793,30 @@
     },
     {
       "id": "c2-gun",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c2-look",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c2-howlook",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c2-moses-sales",
@@ -792,7 +844,13 @@
     },
     {
       "id": "c2-dunk",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://vifieldguide.com/walkthrough/chapter-2/",
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Dunk activities introduced in chapter 2; exact trigger not verified."
     },
     {
       "id": "c2-garage",
@@ -874,7 +932,12 @@
     },
     {
       "id": "c2-hunt",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Bret chain listed; first mission Jason only."
     },
     {
       "id": "c2-kirk",
@@ -891,11 +954,25 @@
     },
     {
       "id": "ch2-side",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
+        "https://game-checklists.com/gta6/guides/missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Prioritize motel items and Wyman; permanent loss of all side missions not established."
     },
     {
       "id": "ch2-save",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtanswers.com/guides/missables/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://vifieldguide.com/walkthrough/chapter-2/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Save before Checking Out; motel access lost."
     },
     {
       "id": "c2-wyman-classics",
@@ -1187,11 +1264,23 @@
     },
     {
       "id": "apartment-books",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-missables/",
+        "https://www.vifieldguide.com/guides/missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Temporary apartment copy; alternatives reported."
     },
     {
       "id": "c3-book2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-missables/",
+        "https://www.vifieldguide.com/guides/missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Temporary apartment copy; alternatives reported."
     },
     {
       "id": "vanessa-car",
@@ -1212,15 +1301,32 @@
     },
     {
       "id": "c3-halifax-choice",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://gtascoop.com/guides/gta-6-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Choice affects follow-up availability; exact watch reward not verified in this pass."
     },
     {
       "id": "c3-halifax-follow",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://gtascoop.com/guides/gta-6-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Follow-up before chapter end corroborated."
     },
     {
       "id": "c3-wheels",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-yago-start",
@@ -1232,11 +1338,21 @@
     },
     {
       "id": "c3-lorena1",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-drive",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-kyle",
@@ -1252,19 +1368,39 @@
     },
     {
       "id": "c3-richardson",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-donovan",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-casa",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-sell",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-yago2",
@@ -1277,7 +1413,12 @@
     },
     {
       "id": "c3-lorena2",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c3-karim",
@@ -1378,7 +1519,13 @@
     },
     {
       "id": "ch3-save",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://gtascoop.com/guides/gta-6-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Save before heist and earlier unique opportunities."
     },
     {
       "id": "c3-andy1",
@@ -1751,7 +1898,13 @@
     },
     {
       "id": "c4-old-home",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-missables/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Apartment access lost at move; garage reward before heist advised."
     },
     {
       "id": "c4-freecar",
@@ -1767,7 +1920,12 @@
     },
     {
       "id": "c4-fee",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "felipe",
@@ -1833,7 +1991,12 @@
     },
     {
       "id": "c4-plans",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c4-heist-item",
@@ -1847,15 +2010,30 @@
     },
     {
       "id": "c4-money",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c4-valentina",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "ch4-save",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Save before Starting From Zero; exact Sunset trigger not verified."
     },
     {
       "id": "c4-relation",
@@ -2025,11 +2203,21 @@
     },
     {
       "id": "c5-unfinished",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "c5-fee",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Title or corresponding task listed in mission index; exact trigger, reward and detailed solution not verified."
     },
     {
       "id": "final-prof-jason",
@@ -2057,7 +2245,12 @@
     },
     {
       "id": "final-save",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Separate saves before Protective Custody and The End of the Road."
     },
     {
       "id": "c5-choice1",
@@ -2077,11 +2270,23 @@
     },
     {
       "id": "epilogue-save",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "Keep separate earlier and current saves."
     },
     {
       "id": "epilogue-missables",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ],
+      "scope": "Current index or targeted missable review only; no full certification.",
+      "finding": "No general mission replay; earlier save required."
     },
     {
       "id": "epilogue-final",
