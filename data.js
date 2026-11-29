@@ -43,67 +43,67 @@ window.LEONIDA_DATA = [
           {
             "id": "route-just-scratch",
             "title": "Juste une Égratignure (Just a Scratch)",
-            "detail": "Mission principale consacrée au véhicule et à sa réparation.",
+            "detail": "Jason · Key Lento. Après Partie de pêche. Réparation du véhicule personnel.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
-              "https://www.gtabase.com/fr/gta-6/missions/",
+              "https://www.powerpyx.com/gta-6-just-a-scratch-fix-your-car-walkthrough/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "Réparation moteur et peinture offertes.",
+            "solution": "Présente le véhicule personnel au garage, puis effectue les deux opérations demandées."
           },
           {
             "id": "route-lab-fees",
             "title": "Frais de Labo (Lab Fees)",
-            "detail": "Mission principale liée à une collecte pour Brian.",
+            "detail": "Jason · Key Lento. Après Partie de pêche. Collecte pour Brian.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
-              "https://www.gtabase.com/fr/gta-6/missions/",
+              "https://www.powerpyx.com/gta-6-lab-fees-collect-brians-rent-walkthrough/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "600 $ versés ultérieurement : surveille la boîte aux lettres.",
+            "solution": "Suis les objectifs de collecte et de livraison indiqués par le jeu."
           },
           {
             "id": "route-unwanted",
             "title": "Attention Indésirable (Unwanted Attention)",
-            "detail": "Mission principale liée à un véhicule à récupérer.",
+            "detail": "Jason · Key Lento. Après Partie de pêche. Travail pour Cal.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
-              "https://www.gtabase.com/fr/gta-6/missions/",
+              "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "Scanner radio de police et 150 $.",
+            "solution": "Suis les objectifs de récupération et de livraison, puis le tutoriel de reconnaissance."
           },
           {
             "id": "route-pipework",
             "title": "Plomberie (Pipework)",
-            "detail": "Mission principale chez Mandy ; rechercher les cigares jetés avant de partir.",
+            "detail": "Jason · Key Lento. Après les quatre travaux initiaux.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
-              "https://www.gtabase.com/fr/gta-6/missions/",
+              "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "Un cigare peut être récupéré avant de quitter les lieux.",
+            "solution": "Effectue la réparation demandée et vérifie le sol en sortant."
           },
           {
             "id": "route-arnold",
             "title": "Hé, Arnold ! (Hey Arnold!)",
-            "detail": "Mission principale comportant un choix moral. Son impact sur le final reste incertain.",
+            "detail": "Jason · Key Lento. Après Plomberie et un appel de Brian.",
             "kind": "story",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
-              "https://www.gtabase.com/fr/gta-6/missions/",
+              "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "Pas de récompense matérielle annoncée.",
+            "solution": "Un choix moral est proposé. Épargner est cohérent avec ton approche professionnelle, mais le changement exact de profil et les effets à long terme ne sont pas établis."
           },
           {
             "id": "route-island",
@@ -410,21 +410,24 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/"
             ],
-            "availability": "missable"
+            "availability": "missable",
+            "hint": "Activité temporaire : à privilégier dès son apparition.",
+            "solution": "Effectue le service demandé par Shirley. PowerPyx indique un gain de concentration et de réputation Professionnel. Non requis pour les 100 %."
           },
           {
             "id": "shirley-scoot",
             "title": "Shirley — Steal the Scooter (scooter)",
-            "detail": "Termine d'abord le service du rhum, puis retourne voir Shirley quand le second service apparaît. À accomplir avant Tourist Trap. Délai exact non confirmé.",
+            "detail": "Jason · Key Lento. Après le service du rhum. Activité temporaire, non requise pour les 100 %. Aucune récompense annoncée. À terminer avant Tourist Trap.",
             "kind": "urgent",
             "confidence": "sourced",
             "sources": [
+              "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/",
               "https://www.gta6walk.com/fr/soluce/get-shirleys-rum-scooter-soluce/",
               "https://gta6solutions.com/fr/wiki/soluce/recuperer-scooter-shirley/",
               "https://gtavifrance.com/mission/1-get-shirley-s-rum.html"
             ],
             "availability": "missable",
-            "hint": "Après le premier service, retourne voir Shirley lorsqu'une seconde demande apparaît. Termine-la avant la transition de chapitre.",
+            "hint": "PowerPyx indique une nouvelle interaction environ un jour après le premier service ; ce délai est indicatif.",
             "solution": "Si la conversation avec Peggy est encore en cours, effectue une autre activité puis reviens. Lorsque la demande est disponible, récupère le scooter de Peggy et conduis-le à l'intérieur de l'espace indiqué chez Shirley pour valider la livraison. Échéance : avant Tourist Trap. Le délai de déblocage exact reste inconnu."
           },
           {
