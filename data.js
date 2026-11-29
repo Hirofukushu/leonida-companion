@@ -870,7 +870,7 @@ window.LEONIDA_DATA = [
           {
             "id": "ch1-mandy-cigar",
             "title": "Objet facultatif chez Mandy",
-            "detail": "Pendant Plomberie, ramasse au sol le cigare Macizo que Mandy jette. Il s'agit d'une récompense facultative ; l'unicité de cet objet n'est pas établie.",
+            "detail": "Pendant Plomberie, vérifie la boîte de cigares jetée par Mandy avant de quitter les lieux. Cette récupération est facultative ; la quantité exacte et l'unicité de l'objet ne sont pas établies.",
             "kind": "general",
             "confidence": "sourced",
             "sources": [
