@@ -1713,10 +1713,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Examine les affiches au motel puis explore les environs du garage.",
             "hint": "Examine les affiches au motel puis explore les environs du garage.",
-            "solution": "Le numéro de signalement se trouve sur les affiches du motel. En face de chez Moses, explore le bâtiment et photographie les trois indices. Les cartes de la source montrent trois lieux à examiner à Port Gellhorn. La conclusion propose deux parcours selon que tu viens seul ou accompagné ; les deux sont documentés. Pour découvrir une séquence de coopération, viens avec ton partenaire. Retourne au repère après le dernier appel. Des joueurs signalent un blocage possible au chapitre 3 : termine cette enquête au chapitre 2 par prudence.",
+            "solution": "Commence l’enquête des touristes disparus de Port Gellhorn. Les guides distinguent deux étapes, dont une suite à reprendre plus tard.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations/",
-              "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-creepy-photos-missing-persons-side-mission-in-gta-6-chapter-2"
+              "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-creepy-photos-missing-persons-side-mission-in-gta-6-chapter-2",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://www.gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -1726,10 +1729,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Explore le contact facultatif de Kyle.",
             "hint": "Explore le contact facultatif de Kyle.",
-            "solution": "Première mission de Kyle ; suis son marqueur. L'arc peut se poursuivre plus tard, sans échéance certaine.",
+            "solution": "Cherche l’annonce de recrutement d’un pilote à McKittrick Farm. Suis le contact facultatif.",
             "sources": [
               "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/",
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://www.gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -1898,9 +1903,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Poursuis la série selon ton envie.",
             "hint": "Poursuis la série selon ton envie.",
-            "solution": "Les activités de chasse de Bret sont répertoriées comme une série facultative, sans urgence de terminer avant la transition.",
+            "solution": "Poursuis les contrats de chasse de Bret à ton rythme ; la série est distincte des missions principales.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://www.gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -1910,11 +1917,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Reprends l'enquête déjà commencée si le contact revient.",
             "hint": "Reprends l'enquête déjà commencée si le contact revient.",
-            "solution": "La dernière mission de Kirk est réservée à Lucia et se déclenche de nuit. Elle est répertoriée comme disponible à partir du chapitre 2.\nLa dernière rencontre se joue de nuit avec Lucia.",
+            "solution": "Dernière étape avec Lucia, de nuit. Attends que le contact soit disponible ; aucun délai exclusif confirmé.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://gta6walk.com/guides/strangers-and-freaks/"
+              "https://gta6walk.com/guides/strangers-and-freaks/",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://www.gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2905,11 +2914,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Jason, surveille le prochain appel.",
             "hint": "Avec Jason, surveille le prochain appel.",
-            "solution": "Dernière activité de Yago répertoriée au chapitre 3. La course temporaire précédente est une occasion distincte.\nCette étape est réservée à Jason.",
+            "solution": "Avec Jason, surveille le prochain appel après Bumper to Bumper. La course temporaire est une occasion distincte ; les guides divergent sur les conséquences de son expiration.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://gta6walk.com/guides/strangers-and-freaks/"
+              "https://gta6walk.com/guides/strangers-and-freaks/",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://www.gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2963,11 +2974,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Lucia, surveille les invitations de cette série.",
             "hint": "Avec Lucia, surveille les invitations de cette série.",
-            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.\nCette chaîne est réservée à Lucia.",
+            "solution": "Avec Lucia, suis les trois parties de Climbing the Cellerichain avant de passer à la demande suivante.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://gta6walk.com/guides/strangers-and-freaks/"
+              "https://gta6walk.com/guides/strangers-and-freaks/",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://www.gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2977,11 +2990,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Lucia, surveille les invitations de cette série.",
             "hint": "Avec Lucia, surveille les invitations de cette série.",
-            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.\nCette chaîne est réservée à Lucia.",
+            "solution": "Avec Lucia, règle les frais demandés lorsque l’étape apparaît ; vérifie le montant en jeu.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://gta6walk.com/guides/strangers-and-freaks/"
+              "https://gta6walk.com/guides/strangers-and-freaks/",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://www.gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2991,11 +3006,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Lucia, surveille les invitations de cette série.",
             "hint": "Avec Lucia, surveille les invitations de cette série.",
-            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.\nCette chaîne est réservée à Lucia.",
+            "solution": "Avec Lucia, rejoins le rendez-vous d’initiation lorsque le contact revient.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://gta6walk.com/guides/strangers-and-freaks/"
+              "https://gta6walk.com/guides/strangers-and-freaks/",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://www.gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -3005,11 +3022,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Lucia, surveille les invitations de cette série.",
             "hint": "Avec Lucia, surveille les invitations de cette série.",
-            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.\nCette chaîne est réservée à Lucia.",
+            "solution": "Avec Lucia, suis la demande de récupération du véhicule de Cellerica.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://gta6walk.com/guides/strangers-and-freaks/"
+              "https://gta6walk.com/guides/strangers-and-freaks/",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://www.gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -3019,11 +3038,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Lucia, surveille les invitations de cette série.",
             "hint": "Avec Lucia, surveille les invitations de cette série.",
-            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.\nCette chaîne est réservée à Lucia.",
+            "solution": "Avec Lucia, rejoins le rendez-vous à l’entrepôt pour la dernière étape répertoriée.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://gta6walk.com/guides/strangers-and-freaks/"
+              "https://gta6walk.com/guides/strangers-and-freaks/",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://www.gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -3047,10 +3068,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Surveille les nouvelles demandes après la série initiale.",
             "hint": "Surveille les nouvelles demandes après la série initiale.",
-            "solution": "Activité récurrente répertoriée par PowerPyx. Certaines offres individuelles ont une échéance ; le guide PC Gamer mentionne 24 heures pour les trois premières offres ATM.",
+            "solution": "Poursuis les offres de Yasmani lorsqu’elles apparaissent. Le délai des premières offres ATM ne doit pas être extrapolé à toutes les activités.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/"
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://www.gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -3060,10 +3084,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Surveille les nouvelles demandes après la série initiale.",
             "hint": "Surveille les nouvelles demandes après la série initiale.",
-            "solution": "Activité récurrente répertoriée par PowerPyx. Certaines offres individuelles ont une échéance ; le guide PC Gamer mentionne 24 heures pour les trois premières offres ATM.",
+            "solution": "Suis la dernière demande répertoriée de Yasmani lorsqu’elle apparaît. Aucun délai exclusif confirmé.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/"
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://www.gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -3155,11 +3182,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
             "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Quit Your Job, Sell Your House — les deux personnages sont nécessaires.",
+            "solution": "Rejoins le rendez-vous avec Jason et Lucia ensemble ; cette étape exige le duo selon AlcastHQ.",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
               "https://alcasthq.com/gta-6-strangers-and-freaks/",
-              "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+              "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://www.gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -3271,10 +3300,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
             "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Collect the Tempesta — récompense après la livraison.",
+            "solution": "Récupère la Tempesta offerte après la livraison finale. Vérifie le marqueur de récompense.",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
-              "https://alcasthq.com/gta-6-strangers-and-freaks/"
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://www.gta6walk.com/guides/strangers-and-freaks/"
             ]
           }
         ]
@@ -4847,12 +4878,15 @@ window.LEONIDA_DATA = [
             "title": "Enquête sur des disparitions",
             "detail": "Explore les marqueurs de cette enquête à Gellhorn.",
             "hint": "Explore les marqueurs de cette enquête à Gellhorn.",
-            "solution": "Le guide Gellhorn’s Missing Tourists indique trois découvertes à signaler puis un retour à la salle des trophées pour la suite Missing Person. Consulte le guide pour les positions ; le déclencheur initial reste à vérifier.",
+            "solution": "Reprends la seconde étape de l’enquête d’Alvan West si elle reste en attente. L’épilogue est un repère de reprise, pas une condition de déblocage.",
             "kind": "general",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/",
-              "https://www.gtabase.com/fr/gta-6/missions-dinconnus/"
+              "https://www.gtabase.com/fr/gta-6/missions-dinconnus/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://www.gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
