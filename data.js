@@ -1093,14 +1093,13 @@ window.LEONIDA_DATA = [
             "id": "enc-alan",
             "title": "Un automobiliste en difficulté",
             "kind": "general",
-            "confidence": "sourced",
+            "confidence": "crosschecked",
             "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
-            "hint": "Écoute les appels près de la boutique Billie’s.",
-            "solution": "Accepte de conduire Alan à La Medusa, puis suis les indices vers Dolphin Dr. Termine la conversation avec Alan.",
+            "hint": "Écoute les appels sur Sunbelt Hwy, près de Keylento Auto et des commerces.",
+            "solution": "Avec Jason, accepte le trajet vers La Medusa. Suis ensuite les indices vers Dolphin Dr. Après la scène, demande le paiement à Alan sans provoquer de bagarre. Une partie PS5 documentée situe la rencontre après Down to Earth, sans établir un prérequis.",
             "sources": [
-              "https://www.gtabase.com/gta-6/map/?feature=random-event",
-              "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-alans-request-comment-trouver-janet-la-femme-dalan/",
-              "https://gtascoop.com/guides/gta-6-random-encounters/"
+              "https://www.theleonida.com/guides/gta-6-alans-wife-janet",
+              "https://www.gta6-help.com/en/gta-6/random-events/alans-request-find-janet/"
             ],
             "encounterType": "interactive"
           },
@@ -1108,12 +1107,12 @@ window.LEONIDA_DATA = [
             "id": "enc-whale",
             "title": "Une demande de photo",
             "kind": "general",
-            "confidence": "check",
+            "confidence": "sourced",
             "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
             "hint": "Observe le toit de la boutique Wonder Whale.",
             "solution": "Si les trois personnes t’interpellent, prends leur photo.",
             "sources": [
-              "https://www.gtabase.com/gta-6/map/?feature=random-event",
+              "https://www.gtabase.com/fr/gta-6/carte/?feature=random-event",
               "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
             "encounterType": "interactive"
@@ -1150,12 +1149,12 @@ window.LEONIDA_DATA = [
             "id": "enc-merman",
             "title": "Un créateur de contenu sur la plage",
             "kind": "general",
-            "confidence": "check",
+            "confidence": "sourced",
             "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
             "hint": "Explore les plages et îlots proches.",
-            "solution": "Interagis avec le personnage si tu le rencontres. L’emplacement précis et la récompense divergent.",
+            "solution": "Sur la plage, le personnage propose des selfies. La carte et le guide signalent cette interaction ; aucun horaire confirmé.",
             "sources": [
-              "https://www.gtabase.com/gta-6/map/?feature=random-event",
+              "https://www.gtabase.com/fr/gta-6/carte/?feature=random-event",
               "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
             "encounterType": "interactive"
@@ -1167,9 +1166,8 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Gambit Bay — rencontre facultative, déclenchement non garanti.",
             "hint": "Explore les eaux ouvertes.",
-            "solution": "Plusieurs guides rapportent une rencontre après quelques minutes de nage loin des bateaux. Durée et disponibilité non garanties.",
+            "solution": "Un guide décrit une rencontre après environ cinq minutes de nage isolée dans Gambit Bay. Reste avec le personnage pour découvrir la suite. Déclenchement non garanti.",
             "sources": [
-              "https://gta-top.com/en/gta-6/random-events",
               "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
             "encounterType": "interactive"
