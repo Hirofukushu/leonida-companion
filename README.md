@@ -2,7 +2,7 @@
 
 Carnet personnel de progression GTA VI, conçu en priorité pour iPad Air 4, en portrait et paysage.
 
-## Version actuelle : 1.0.0-rc.1
+## Version actuelle : 1.0.0-rc.2
 
 - Parcours par chapitre et mission, étape réelle déclarée manuellement, objectifs contextualisés et protection progressive contre les spoilers.
 - Recherche, exploration, objets uniques et vigilance.
@@ -35,9 +35,9 @@ Priorité éditoriale : aventure exhaustive plutôt que platine. Auditer les lac
 
 Les anciennes notes de prototype restent consultables dans l'historique Git.
 
-Voir [le bilan éditorial v1.0.0-rc.1](docs/editorial-v1.0.0-rc.1.md).
+Voir [le bilan éditorial v1.0.0-rc.2](docs/editorial-v1.0.0-rc.2.md).
 
-## Audit v1.0.0-rc.1
+## Audit v1.0.0-rc.2
 
 Les 63 fiches provisoires ont fait l’objet d’une revue éditoriale. Neuf entrées restent en attente dans le registre ; ce nombre ne représente pas toutes les incertitudes. Les liens ne constituent pas une preuve indépendante. Dix conseils contextuels restent derrière le niveau indice. Aucun barème de profil ou de relation n’est simulé.
 
@@ -45,4 +45,4 @@ Les 63 fiches provisoires ont fait l’objet d’une revue éditoriale. Neuf ent
 
 Depuis la mission déclarée, le mode compagnon affiche jusqu’à trois repères et permet de terminer puis déclarer la mission suivante. Les alertes de transition restent actives. Le maintien de l’écran dépend du navigateur et est limité à la session. Aucun suivi automatique du jeu, aucune modification du format de sauvegarde. Validation physique iPad à réaliser.
 
-La version 1.0.0-rc.1 est une candidate technique, non une certification du contenu du jeu. Les essais physiques sur iPad et la vérification indépendante du catalogue restent ouverts.
+La version 1.0.0-rc.2 est une candidate technique, non une certification du contenu du jeu. Les essais physiques sur iPad et la vérification indépendante du catalogue restent ouverts.
