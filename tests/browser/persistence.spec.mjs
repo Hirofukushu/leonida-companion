@@ -34,7 +34,7 @@ test.describe('offline cache',()=>{
  await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller),{timeout:20000}).toBe(true);
  const chromium=browserName==='chromium';
  if(chromium) await context.setOffline(true);else expect((await request.post('/__test/outage/on')).status()).toBe(204);
- try{if(!chromium) expect((await request.get('/?origin-probe=1')).status()).toBe(503);await page.reload();await expect(page.locator('#main')).not.toBeEmpty();await settings(page).click();await expect(page.locator('#text-size')).toHaveValue('large');await expect(page.locator('#app-version')).toHaveText('v0.5.9');}finally{if(chromium) await context.setOffline(false);else expect((await request.post('/__test/outage/off')).status()).toBe(204);}
+ try{if(!chromium) expect((await request.get('/?origin-probe=1')).status()).toBe(503);await page.reload();await expect(page.locator('#main')).not.toBeEmpty();await settings(page).click();await expect(page.locator('#text-size')).toHaveValue('large');await expect(page.locator('#app-version')).toHaveText('v0.5.10');}finally{if(chromium) await context.setOffline(false);else expect((await request.post('/__test/outage/off')).status()).toBe(204);}
  });
 });
 
@@ -124,4 +124,63 @@ test('journal create, search, edit and confirmed deletion persist',async({page})
  await expect.poll(async()=>(await entries()).length).toBe(0);
  await page.reload();await journal.click();
  await expect(page.locator('[data-journal-open]')).toHaveCount(0);
+});
+
+const seedGuideStage=async(page,mission,checked={})=>{
+ await page.goto('./');
+ await page.evaluate(({k,mission,checked})=>{
+  const s=JSON.parse(localStorage.getItem(k)||'{}');
+  localStorage.setItem(k,JSON.stringify({...s,chapter:'1',progressChapter:'1',currentMission:{'1':mission},checked}));
+ },{k:key,mission,checked});
+ await page.reload();
+};
+const adventureTab=async(page,view)=>{
+ await page.locator('.sidebar > nav > button[data-view="chapitres"]').click();
+ await page.locator('.adventure-tools [data-view="'+view+'"]').click();
+};
+test('search excludes future missions and respects prerequisite completion',async({page})=>{
+ await seedGuideStage(page,'route-feng',{'route-feng':true});
+ await adventureTab(page,'recherche');
+ const search=page.locator('#searchBox');
+ await search.fill('Piège à Touristes');
+ await expect(page.locator('#searchResults .objective')).toHaveCount(0);
+ await search.fill('  ASHES OF GLORY  ');
+ await expect(page.locator('#searchResults input[data-task="ashes"]')).toBeVisible();
+ await search.fill('Retour auprès');
+ await expect(page.locator('#searchResults input[data-task="explore-freddie-return"]')).toHaveCount(0);
+ await search.fill('Une rencontre dans le nord');
+ await page.locator('#searchResults input[data-task="explore-freddie"]').check();
+ await search.fill('Retour auprès');
+ await expect(page.locator('#searchResults input[data-task="explore-freddie-return"]')).toBeVisible();
+});
+test('exploration unlocks after stage completion and preserves expanded region',async({page})=>{
+ await seedGuideStage(page,'route-feng');
+ await adventureTab(page,'exploration');
+ await expect(page.locator('[data-toggle="exploration-Leonida Keys"]')).toHaveCount(0);
+ await seedGuideStage(page,'route-feng',{'route-feng':true});
+ await adventureTab(page,'exploration');
+ const region=page.locator('[data-toggle="exploration-Leonida Keys"]');
+ await region.click();
+ const encounter=page.locator('input[data-task="enc-alan"]');
+ await encounter.check();
+ await expect(region).toHaveAttribute('aria-expanded','true');
+ await expect(encounter).toBeChecked();
+ await page.reload();await adventureTab(page,'exploration');await region.click();
+ await expect(encounter).toBeChecked();
+ await encounter.uncheck();
+ await expect(region).toHaveAttribute('aria-expanded','true');
+});
+test('vigilance hides completed alerts and restores unchecked alerts',async({page})=>{
+ await seedGuideStage(page,'route-recalibration');
+ const nav=page.locator('.sidebar > nav > button[data-view="alertes"]');
+ await nav.click();
+ const alert=page.locator('.alert-section input[data-task="ch1-save"]');
+ await expect(alert).toBeVisible();
+ await alert.check();
+ await expect(alert).toHaveCount(0);
+ await page.reload();await nav.click();
+ await expect(alert).toHaveCount(0);
+ await page.evaluate(k=>{const s=JSON.parse(localStorage.getItem(k));delete s.checked['ch1-save'];localStorage.setItem(k,JSON.stringify(s));},key);
+ await page.reload();await nav.click();
+ await expect(alert).toBeVisible();
 });
