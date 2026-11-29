@@ -1441,11 +1441,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Traite rapidement cette demande lorsqu'elle apparaît.",
             "hint": "Traite rapidement cette demande lorsqu'elle apparaît.",
-            "solution": "Certains guides signalent une échéance liée à Slam Dunk. Vérifie le marqueur avant de lancer cette dernière ; effet exact sur la relation non confirmé.",
+            "solution": "Priorité dès que le marqueur apparaît : termine cette demande avant Slam Dunk. Plusieurs guides rapportent que le marqueur peut disparaître et qu’un échec peut affecter la relation. L’ampleur exacte de l’effet reste incertaine.",
             "sources": [
               "https://lootmapped.com/gta-6/story/choices/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm"
+              "https://www.jeuxvideo.com/news/2115971/chapitre-2-gta-6-comment-finir-toutes-les-missions-principales.htm",
+              "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
+              "https://gtahubmap.com/fr/guides/missables/"
             ]
           },
           {
@@ -1613,11 +1615,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte la cuisine commune.",
             "hint": "Inspecte la cuisine commune.",
-            "solution": "Inspecte le réfrigérateur de la cuisine pour Victor Maravilla. La carte des sanitaires est suivie séparément. Ces emplacements ferment au départ, sans bloquer le 100 %.\nPrécaution : Deux emplacements de cartes au motel deviennent inaccessibles après le chapitre 2 ; aucune autre localisation n'est documentée pour ces cartes.",
+            "solution": "Inspecte le réfrigérateur de la cuisine pour Victor Maravilla. Vérifie également les fiches Vicki et Bryson Powers. L’accès à ces emplacements ferme au départ ; les guides divergent sur les exemplaires alternatifs.",
             "sources": [
               "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
               "https://www.gta6walk.com/collectibles/missables/",
-              "https://gta6ops.com/collectibles/missable-collectibles/"
+              "https://gta6ops.com/collectibles/missable-collectibles/",
+              "https://gta6collectiblesmap.com/articles/gta-6-chapter-2-missables",
+              "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
             ],
             "availability": "missable"
           },
@@ -1641,7 +1645,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Explore la laverie.",
             "hint": "Explore la laverie.",
-            "solution": "Inspecte la machine à laver avant le départ du motel. VICE et Leonida Players signalent cette carte ; la possibilité de retrouver cet exemplaire ailleurs reste incertaine.",
+            "solution": "Inspecte le dessus des machines de la buanderie avant le départ. Plusieurs guides signalent cet emplacement, mais divergent sur l’existence d’un autre exemplaire. Ne considère pas la carte comme définitivement perdue si tu l’as manquée.",
             "sources": [
               "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
               "https://oggo.gg/guides/gta-6-chapter-2-walkthrough-missions-missables-point-of-no-return",
