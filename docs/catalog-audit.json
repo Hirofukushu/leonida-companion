@@ -106,11 +106,14 @@
       "id": "route-buck",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+        "https://www.gtabase.com/fr/gta-6/missions/",
+        "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
+        "https://whofinished.com/en/guides/gta-6-choices"
       ],
-      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
-      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
+      "scope": "2026-11-29: accessible guide excerpts compared; shared upstream sources possible; no numerical profile formula inferred.",
+      "finding": "Si Lucia te demande des informations sur les économies, privilégie la transparence. Un effet positif sur la relation est rapporté par GTABase via Who Finished, sans mesure chiffrée. Les dépôts familiaux sont irréversibles."
     },
     {
       "id": "route-clean",
@@ -126,11 +129,15 @@
       "id": "route-earth",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/",
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+        "https://www.gtabase.com/fr/gta-6/missions/",
+        "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
+        "https://whofinished.com/en/guides/gta-6-choices",
+        "https://www.gta6walk.com/guides/choices-and-consequences/"
       ],
-      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
-      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
+      "scope": "2026-11-29: accessible guide excerpts compared; shared upstream sources possible; no numerical profile formula inferred.",
+      "finding": "Privilégie la résolution non létale proposée par le jeu : les guides associent cette option à Professional, contrairement à la résolution létale."
     },
     {
       "id": "route-clear",
@@ -156,22 +163,30 @@
       "id": "route-release",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
-        "https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/"
+        "https://gta.guide/gta-6/guides/walkthrough",
+        "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+        "https://www.gtabase.com/fr/gta-6/missions/",
+        "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
+        "https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/",
+        "https://whofinished.com/en/guides/gta-6-choices"
       ],
-      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending. VGC confirms optional couple interactions during mission.",
-      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
+      "scope": "2026-11-29: accessible guide excerpts compared; shared upstream sources possible; no numerical profile formula inferred.",
+      "finding": "Privilégie les activités communes et les gestes affectueux proposés. Les guides rapportent un bénéfice relationnel pour le trajet ensemble et les mains tenues ; photo et danse sont rapportées par VGC seulement."
     },
     {
       "id": "route-swamped",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://gta.guide/gta-6/guides/walkthrough",
+        "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+        "https://www.gtabase.com/fr/gta-6/missions/",
+        "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
+        "https://whofinished.com/en/guides/gta-6-choices"
       ],
-      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
-      "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
+      "scope": "2026-11-29: accessible guide excerpts compared; shared upstream sources possible; no numerical profile formula inferred.",
+      "finding": "Lorsque la conversation propose de parler du projet de Brian, choisis la transparence. Les guides divergent sur l’effet du silence, mais recommandent d’en parler."
     },
     {
       "id": "route-dongone",
@@ -232,12 +247,15 @@
     {
       "id": "brian-spare",
       "status": "targeted-review",
-      "scope": "Direct walkthrough comparison; no full factual certification.",
+      "scope": "2026-11-29: accessible guide excerpts compared; shared upstream sources possible; no numerical profile formula inferred.",
       "sources": [
         "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
-        "https://www.planetgta6.com/en/guides/hey-arnold/"
+        "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-arnold-kill-or-spare/",
+        "https://whofinished.com/en/guides/gta-6-choices",
+        "https://gta6.evergamer.com/every-choice-in-gta-6"
       ],
-      "finding": "Both choices complete the mission; PowerPyx reports identical story outcome for Arnold. Criminal profile effect and ending prerequisites remain unverified."
+      "finding": "Épargner est cohérent avec ton objectif : le choix est associé à Restrained, tandis que tuer donne Hardened. Un retour ultérieur du personnage est contesté ; ne compte pas dessus."
     },
     {
       "id": "gone-fishing",
@@ -1809,9 +1827,13 @@
       "id": "c3-safe-choice",
       "status": "targeted-review",
       "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-word-participate-or-not/",
+        "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
+        "https://www.videogameschronicle.com/guide/should-you-participate-in-the-safe-word-mission-in-gta-6/",
         "https://whofinished.com/en/guides/gta-6-choices"
       ],
-      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
+      "scope": "2026-11-29: accessible guide excerpts compared; shared upstream sources possible; no numerical profile formula inferred.",
+      "finding": "Refuse de prolonger la séance pour éviter de contrarier Lucia. L’effet chiffré sur la relation n’est pas connu ; aucun bonus de profil garanti."
     },
     {
       "id": "c3-gil",
@@ -1859,9 +1881,14 @@
       "id": "c3-charges-choice",
       "status": "targeted-review",
       "sources": [
-        "https://whofinished.com/en/guides/gta-6-choices"
+        "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
+        "https://gta6fg.com/guides/choices/",
+        "https://www.videogameschronicle.com//guide/gta-6-hidden-charges-ask-for-help-or-go-solo/",
+        "https://whofinished.com/en/guides/gta-6-choices",
+        "https://gtascoop.com/guides/gta-6-choices/"
       ],
-      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
+      "scope": "2026-11-29: accessible guide excerpts compared; shared upstream sources possible; no numerical profile formula inferred.",
+      "finding": "Travaille avec les deux personnages lorsque le choix apparaît : les guides rapportent un gain relationnel et une préparation plus rapide."
     },
     {
       "id": "c3-redbag",
@@ -1873,8 +1900,8 @@
         "https://whofinished.com/en/guides/gta-6-choices",
         "https://www.vyceframes.com/en/guides/missables"
       ],
-      "scope": "2026-11-29: Vyceframes attributes amount to Beebom and VICE.",
-      "finding": "Pendant Bricked Up, examine le sac dans la première pièce avant de partir. Une somme de 3 500 $ est rapportée ; ne présume pas un bonus de profil garanti."
+      "scope": "2026-11-29: accessible guide excerpts compared; shared upstream sources possible; no numerical profile formula inferred.",
+      "finding": "Récupère le sac facultatif avant de quitter la pièce. Une récompense de 3 500 $ et un bonus Professional sont rapportés par Who Finished ; vérifie les notifications du jeu."
     },
     {
       "id": "ch3-save",
@@ -2372,9 +2399,14 @@
       "id": "c4-felipe-choice",
       "status": "targeted-review",
       "sources": [
-        "https://gta6walk.com/guides/choices-and-consequences/"
+        "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
+        "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
+        "https://gta6walk.com/guides/choices-and-consequences/",
+        "https://www.gta6walk.com/guides/choices-and-consequences/",
+        "https://www.vicecitytracker.com/missables"
       ],
-      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
+      "scope": "2026-11-29: accessible guide excerpts compared; shared upstream sources possible; no numerical profile formula inferred.",
+      "finding": "Épargner permet une suite facultative avec un véhicule ; l’autre option rapporte de l’argent. Pour une aventure plus complète, privilégie la suite narrative."
     },
     {
       "id": "c4-felipe-gift",
@@ -2804,10 +2836,15 @@
       "id": "c5-baby-choice",
       "status": "targeted-review",
       "sources": [
+        "https://atlasgta6.com/fr-FR/missions/vc-baby",
+        "https://www.gta6.fr/guide/soluce-vc-baby.html",
         "https://whofinished.com/en/guides/gta-6-choices",
-        "https://gta6walk.com/guides/choices-and-consequences/"
+        "https://gta6walk.com/guides/choices-and-consequences/",
+        "https://www.gta6walk.com/guides/choices-and-consequences/",
+        "https://gtascoop.com/guides/gta-6-choices/"
       ],
-      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
+      "scope": "2026-11-29: accessible guide excerpts compared; shared upstream sources possible; no numerical profile formula inferred.",
+      "finding": "Accepte d’aider pour jouer la version longue. Les guides divergent sur l’effet durable et le bonus Professional : ne les considère pas garantis."
     },
     {
       "id": "c5-unfinished",
@@ -2843,11 +2880,14 @@
         "note": "Existing references inventoried only; no external source verification performed in this pass."
       },
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-endings-guide",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+        "https://gta6gang.com/guides/gta6-endings.html",
+        "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
+        "https://www.powerpyx.com/gta-6-all-endings-guide/",
+        "https://gtascoop.com/guides/gta-6-choices/"
       ],
-      "scope": "Direct search-result evidence reviewed; not full certification.",
-      "finding": "Professional recommended for desired variant; exact per-character thresholds unverified."
+      "scope": "2026-11-29: accessible guide excerpts compared; shared upstream sources possible; no numerical profile formula inferred.",
+      "finding": "Vérifie le profil affiché de Jason : Professional est la cible prudente pour la variante recherchée. Aucun barème numérique officiel établi ; ne déduis pas le niveau à partir du nombre de choix."
     },
     {
       "id": "final-prof-lucia",
@@ -2864,11 +2904,13 @@
         "note": "Existing references inventoried only; no external source verification performed in this pass."
       },
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-endings-guide",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+        "https://gta6gang.com/guides/gta6-endings.html",
+        "https://www.powerpyx.com/gta-6-all-endings-guide/",
+        "https://gtaculture.com/missions/gta-6-protective-custody-mission"
       ],
-      "scope": "Direct search-result evidence reviewed; not full certification.",
-      "finding": "Professional recommended; exact per-character thresholds unverified."
+      "scope": "2026-11-29: accessible guide excerpts compared; shared upstream sources possible; no numerical profile formula inferred.",
+      "finding": "Vérifie séparément le profil de Lucia. Professional est la cible prudente ; le niveau Irredeemable est signalé comme irréversible."
     },
     {
       "id": "final-relationship",
@@ -2886,11 +2928,14 @@
         "note": "Existing references inventoried only; no external source verification performed in this pass."
       },
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-endings-guide",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/"
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
+        "https://gta6gang.com/guides/gta6-endings.html",
+        "https://gta6.house/library/items/family-savings",
+        "https://www.powerpyx.com/gta-6-all-endings-guide/",
+        "https://whofinished.com/en/guides/gta-6-choices"
       ],
-      "scope": "Direct search-result evidence reviewed; not full certification.",
-      "finding": "Maximum relationship recommended for desired variant."
+      "scope": "2026-11-29: accessible guide excerpts compared; shared upstream sources possible; no numerical profile formula inferred.",
+      "finding": "Vérifie le niveau maximal Hot Together dans le menu. Les interactions positives aident, mais leur valeur exacte et le nombre requis ne sont pas établis."
     },
     {
       "id": "final-savings",
@@ -2915,10 +2960,11 @@
         "https://gta6.evergamer.com/what-happens-to-your-money-in-each-ending",
         "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5",
         "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/",
-        "https://www.powerpyx.com/gta-6-all-endings-guide/"
+        "https://www.powerpyx.com/gta-6-all-endings-guide/",
+        "https://gtaculture.com/missions/gta-6-protective-custody-mission"
       ],
-      "scope": "2026-11-29: retrieved source excerpts checked; no independent gameplay verification.",
-      "finding": "Le seuil de 2 000 000 $ est documenté pour la variante recherchée, pas pour lancer le final. Prévois séparément les honoraires ; les dépôts sont irréversibles."
+      "scope": "2026-11-29: accessible guide excerpts compared; shared upstream sources possible; no numerical profile formula inferred.",
+      "finding": "Pour la variante recherchée, vise 2 000 000 $ dans Family Savings, distincts de l’argent disponible. Les guides signalent 150 000 $ d’honoraires séparés avant le final ; les dépôts ne sont pas récupérables."
     },
     {
       "id": "c5-balance",
