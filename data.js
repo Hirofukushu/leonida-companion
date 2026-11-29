@@ -159,11 +159,12 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
-              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ],
             "confidence": "sourced",
             "hint": "Attention : l’épargne familiale est irréversible selon PowerPyx.",
-            "solution": "Suis le tutoriel bancaire. Ne transfère ensuite que les sommes dont tu n’as pas besoin immédiatement."
+            "solution": "Si Lucia te demande des informations sur les économies, privilégie la transparence. Un effet positif sur la relation est rapporté par GTABase via Who Finished, sans mesure chiffrée. Les dépôts familiaux sont irréversibles."
           },
           {
             "id": "route-clean",
@@ -189,11 +190,13 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
-              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
+              "https://whofinished.com/en/guides/gta-6-choices",
+              "https://www.gta6walk.com/guides/choices-and-consequences/"
             ],
             "confidence": "sourced",
             "hint": "PowerPyx indique que neutraliser sans tuer favorise le profil Professionnel.",
-            "solution": "Suis les objectifs de Brian et privilégie les neutralisations non létales lorsque le jeu le permet."
+            "solution": "Privilégie la résolution non létale proposée par le jeu : les guides associent cette option à Professional, contrairement à la résolution létale."
           },
           {
             "id": "route-clear",
@@ -236,11 +239,12 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
-              "https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/"
+              "https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ],
             "confidence": "sourced",
             "hint": "Vérifie les invitations facultatives avant de commencer.",
-            "solution": "Pour privilégier la relation, choisis les activités à deux lorsqu’elles sont proposées, prends la photo facultative à l’avant du bateau et utilise les mouvements de danse proposés. VGC confirme ces occasions de renforcer le lien."
+            "solution": "Privilégie les activités communes et les gestes affectueux proposés. Les guides rapportent un bénéfice relationnel pour le trajet ensemble et les mains tenues ; photo et danse sont rapportées par VGC seulement."
           },
           {
             "id": "route-swamped",
@@ -252,10 +256,12 @@ window.LEONIDA_DATA = [
               "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
-              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ],
             "confidence": "sourced",
-            "hint": "Si le marqueur manque, vérifie les trois étapes précédentes."
+            "hint": "Si le marqueur manque, vérifie les trois étapes précédentes.",
+            "solution": "Lorsque la conversation propose de parler du projet de Brian, choisis la transparence. Les guides divergent sur l’effet du silence, mais recommandent d’en parler."
           },
           {
             "id": "route-dongone",
@@ -352,11 +358,13 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
-              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-arnold-kill-or-spare/"
+              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-arnold-kill-or-spare/",
+              "https://whofinished.com/en/guides/gta-6-choices",
+              "https://gta6.evergamer.com/every-choice-in-gta-6"
             ],
             "safeTitle": "Choix de dialogue à surveiller",
             "hint": "Une décision facultative se présente. Choisis selon ton interprétation du profil Professionnel.",
-            "solution": "Les informations disponibles ne permettent pas de garantir une conséquence précise de ce choix sur la fin."
+            "solution": "Épargner est cohérent avec ton objectif : le choix est associé à Restrained, tandis que tuer donne Hardened. Un retour ultérieur du personnage est contesté ; ne compte pas dessus."
           },
           {
             "id": "gone-fishing",
@@ -516,10 +524,11 @@ window.LEONIDA_DATA = [
               "https://www.gtabase.com/gta-6/missions/ring-the-bell",
               "https://heistbook.com/missions/ring-the-bell/",
               "https://game-checklists.com/gta6/guides/missables/",
-              "https://allgtaworld.com/guides/gta-6-missables"
+              "https://allgtaworld.com/guides/gta-6-missables",
+              "https://gta6pocket.com/en/missables/"
             ],
             "hint": "Surveille le message de Cal au début de Swamped ; rejoins le bar sans attendre si l’invitation apparaît.",
-            "solution": "Accepte de raccompagner Cal et termine le trajet. Refuser les boissons est possible. Aucun effet précis sur le profil criminel n’est établi. Les guides divergent sur le 100 % et la dernière occasion.",
+            "solution": "Réponds au message de Cal dès son apparition et termine la sortie. Les guides divergent sur le dernier moment possible ; privilégie le début de Swamped. Une tenue du Rusty Anchor est rapportée.",
             "availability": "missable"
           }
         ]
@@ -534,11 +543,13 @@ window.LEONIDA_DATA = [
             "kind": "unique",
             "confidence": "check",
             "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé.",
-            "solution": "Parle au couple près de l’escalier du pont intermédiaire ; range l’accessoire dans la garde-robe si obtenu.",
+            "solution": "Pendant Day Release, parle au couple près des marches du pont intermédiaire du yacht. Récupère les lunettes avant de quitter la scène.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-1-liste/",
               "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide",
-              "https://allgtaworld.com/guides/gta-6-missables"
+              "https://allgtaworld.com/guides/gta-6-missables",
+              "https://gta6pocket.com/en/missables/",
+              "https://gta-top.com/en/gta-6/missables"
             ]
           },
           {
@@ -552,11 +563,13 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/",
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-1-liste/",
               "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide",
-              "https://allgtaworld.com/guides/gta-6-missables"
+              "https://allgtaworld.com/guides/gta-6-missables",
+              "https://gta6pocket.com/en/missables/",
+              "https://game-checklists.com/gta6/guides/missables/"
             ],
             "safeTitle": "Accessoire facultatif à vérifier",
             "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé.",
-            "solution": "Inspecte l’étagère de la salle de bains et range l’accessoire dans la garde-robe si obtenu."
+            "solution": "Pendant Don Gone, examine le lavabo et l’étagère de la salle de bains avant de quitter la caravane."
           },
           {
             "id": "donnie-revolver",
@@ -689,12 +702,14 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.gtabase.com/gta-6/missions/catch-a-bigger-fish",
               "https://gtadb.gg/missions/missable/",
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gtafieldguide.com/guides/missables/",
+              "https://visitleonida.app/guides/gta-6-chapter-1-missables-before-tourist-trap/"
             ],
             "confidence": "check",
             "availability": "temporary",
             "hint": "À faire dès le message si tu veux éviter tout risque.",
-            "solution": "Rejoins la zone de pêche indiquée et relève le défi. Gain de Focus et trophée associé ; échéance définitive non confirmée."
+            "solution": "Le défi de pêche peut disparaître temporairement puis revenir dans un chapitre ultérieur. Ne retarde pas la transition uniquement pour cette activité."
           }
         ]
       },
@@ -1111,7 +1126,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
             "hint": "Écoute les appels sur Sunbelt Hwy, près de Keylento Auto et des commerces.",
-            "solution": "Aide Alan à retrouver Janet en suivant les indications des bars de Key Lento. Privilégie une résolution sans tirer. Un paiement ultérieur de 300 $ est rapporté ; le déclenchement exact reste incertain.",
+            "solution": "Aide Alan à retrouver Janet à Key Lento ; un paiement de 300 $ est rapporté, sans horaire garanti.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://openleonida.com/guides/gta-vi-random-events/"
@@ -1141,7 +1156,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
             "hint": "Observe les passants près des quais et des commerces de Key Lento.",
-            "solution": "Une personne âgée dérobe le portefeuille d’un touriste. Interviens sans violence excessive et rends le portefeuille si possible. Les guides divergent sur le lieu exact ; ne confonds pas cette scène avec les variantes ailleurs.",
+            "solution": "Rends le portefeuille au touriste si la scène apparaît. La variante avec scooter près de Barnacle Beauties est explicitement une rumeur dans GTA Scoop.",
             "sources": [
               "https://www.gtabase.com/gta-6/map/?feature=random-event",
               "https://gtascoop.com/guides/gta-6-random-encounters/",
@@ -1157,7 +1172,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Keys / lisière des Grassrivers — repère facultatif, localisation précise incertaine.",
             "hint": "Observe les appels à l’aide sur les routes secondaires.",
-            "solution": "Des personnes demandent de l’aide pour dégager un véhicule. L’ouverture de l’arrière peut déclencher une confrontation avec un tigre. Ne confonds pas cette scène avec celle du motel.",
+            "solution": "Aide à dégager le véhicule enlisé. Le guide distingue cette aide de l’ouverture des portes arrière, qui peut libérer le tigre.",
             "sources": [
               "https://gta6ops.com/guides/random-encounters/",
               "https://meowdb.com/gta6/activities",
@@ -1173,11 +1188,12 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
             "hint": "Explore les plages et îlots proches, notamment Shoeless Keys.",
-            "solution": "Un personnage costumé propose une interaction autour de photos. Suis les choix affichés. L’emplacement précis et les effets sur le Focus restent incertains.",
+            "solution": "Un homme costumé diffuse en direct sur une plage des Shoeless Keys. Des selfies sont possibles ; les effets sur le Focus ne sont pas établis.",
             "sources": [
               "https://gta6ops.com/guides/random-encounters/",
               "https://meowdb.com/gta6/activities",
-              "https://leonidex.app/routes/random-events/"
+              "https://leonidex.app/routes/random-events/",
+              "https://gta6map.io/location/random-event"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Leonida Keys"
@@ -1189,7 +1205,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Gambit Bay — rencontre facultative, déclenchement non garanti.",
             "hint": "Explore les eaux ouvertes de Gambit Bay, à distance des bateaux.",
-            "solution": "Plusieurs guides rapportent une rencontre après environ cinq minutes seul dans l’eau. Accompagne le chien jusqu’à son îlot si tu veux découvrir la scène complète. Une cache d’environ 1 200 $ est rapportée ; ni le délai ni le déclenchement ne sont garantis.",
+            "solution": "En nageant seul dans Gambit Bay, écoute les aboiements et le moteur. Monte à l’arrière du scooter des mers si la rencontre apparaît ; une cache d’environ 1 200 $ est rapportée.",
             "sources": [
               "https://gta6ops.com/guides/random-encounters/",
               "https://gtascoop.com/guides/gta-6-random-encounters/",
@@ -1208,7 +1224,7 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Leonida Keys",
             "detail": "Leonida Keys — repère facultatif, disponibilité non garantie.",
             "hint": "Explore les bars des Keys tard dans la nuit ; une fenêtre de 2 à 4 h est rapportée.",
-            "solution": "Un marin propose une interaction nocturne pouvant donner accès à un harpon Arras Bullhead. Suis les choix affichés. Les guides divergent sur le bar et la localisation exacte.",
+            "solution": "Un marin ivre près d’un bar de Key Lento propose un harpon pour 5 $ selon OpenLeonida. Créneau nocturne rapporté, non garanti.",
             "sources": [
               "https://gta6pocket.com/en/random-events/",
               "https://openleonida.com/guides/gta-vi-random-events/",
@@ -1241,11 +1257,12 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Grassrivers",
             "detail": "Grassrivers — repère facultatif, disponibilité non garantie.",
             "hint": "Routes vers Hamlet ; observé au chapitre 1 sur PS5.",
-            "solution": "Suis la fumée vers l’épave et examine les objets récupérables. Des personnages peuvent arriver ensuite. Ne suppose pas une récompense fixe ou une fenêtre exclusive.",
+            "solution": "Repère la fumée au-dessus des marais vers Hamlet et examine les débris. Le contenu exact peut varier.",
             "sources": [
               "https://gta6ops.com/guides/random-encounters/",
               "https://powerupgaming.co.uk/2026/11/23/gta-6-the-weirdest-things-you-can-discover-in-leonida/",
-              "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters"
+              "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters",
+              "https://openleonida.com/guides/gta-vi-random-events/"
             ]
           },
           {
@@ -1257,7 +1274,7 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Leonida Keys",
             "detail": "Lisière Keys / Grassrivers — repère facultatif, localisation précise incertaine.",
             "hint": "Observe les abords forestiers.",
-            "solution": "Une scène avec un sanglier est répertoriée près des Grassrivers ; interaction et répétition non établies.",
+            "solution": "Signalement à vérifier en jeu ; ni le lieu précis ni une interaction spécifique ne sont confirmés.",
             "sources": [
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
               "https://leonidex.app/routes/random-events/"
@@ -1292,10 +1309,11 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Leonida Keys — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Rusty Anchor",
-            "solution": "Un client demande de l'aide pour rentrer.",
+            "solution": "Un homme demande de l’argent devant le Rusty Anchor. Tu peux lui payer son retour. GTA Scoop précise que la scène provient d’une carte communautaire, sans confirmation indépendante.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
-              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+              "https://jeffed.studio/guides/gta-6/random-event/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Leonida Keys"
@@ -1544,12 +1562,15 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Vérifie les affaires laissées en garantie avant de partir.",
             "hint": "Vérifie les affaires laissées en garantie avant de partir.",
-            "solution": "Si le collier a été acheté au chapitre 1, règle la note auprès de Linda avec Lucia pour le récupérer. Le montant initial rapporté est de 900 $ ; vérifie le montant affiché.",
+            "solution": "Règle la note de Linda tôt si tu veux récupérer le collier acheté au chapitre 1. Les guides indiquent 900 $ au départ, 1 080 $ après les courses, puis une hausse après Slam Dunk.",
             "sources": [
               "https://www.powerpyx.com/gta-6-behind-on-payments-walkthrough/",
               "https://metaforge.app/gta-6/gta-6-chapter-2-missables-point-of-no-return",
               "https://www.vyceframes.com/en/guides/missables",
-              "https://heistplaybook.com/guides/gta-6-missables/"
+              "https://heistplaybook.com/guides/gta-6-missables/",
+              "https://game-checklists.com/gta6/guides/missables/",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://www.taishgaming.com/news/gta-6-missables-guide"
             ]
           },
           {
@@ -1620,12 +1641,14 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Explore la laverie.",
             "hint": "Explore la laverie.",
-            "solution": "Inspecte le dessus de la machine à laver. La présence est rapportée par plusieurs guides, mais la perte définitive de cette carte n’est pas établie.",
+            "solution": "Inspecte la machine à laver avant le départ du motel. VICE et Leonida Players signalent cette carte ; la possibilité de retrouver cet exemplaire ailleurs reste incertaine.",
             "sources": [
               "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
               "https://oggo.gg/guides/gta-6-chapter-2-walkthrough-missions-missables-point-of-no-return",
               "https://gta6ops.com/collectibles/missable-collectibles/",
-              "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
+              "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return",
+              "https://gta-top.com/en/gta-6/missables",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
             ]
           },
           {
@@ -1806,12 +1829,14 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Découvre le Mud Club.",
             "hint": "Découvre le Mud Club.",
-            "solution": "Après Pause café, le contact de Wyman mène au Mud Club. Le guide français mentionne les tenues, la location de moto et la course. La série reste jouable plus tard.\nActivité facultative proposée avant la transition.",
+            "solution": "Découvre le Mud Club pendant le chapitre 2 par précaution. Des joueurs signalent des difficultés après la transition, mais les guides divergent sur la disponibilité ultérieure.",
             "sources": [
               "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
               "https://www.gta6walk.com/fr/soluce/chapitre-2/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://game-checklists.com/gta6/guides/missables/",
+              "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
             ]
           },
           {
@@ -2009,7 +2034,7 @@ window.LEONIDA_DATA = [
             "title": "Kingpin Bowling — équipement facultatif",
             "detail": "Explore les pièces accessibles pendant cette activité.",
             "hint": "Explore les pièces accessibles pendant cette activité.",
-            "solution": "Inspecte la zone de billard et la pièce latérale pour les objets facultatifs. Le guide rapporte que l’activité peut revenir au chapitre 3 après un délai ; ne la considère pas comme définitivement perdue.",
+            "solution": "Inspecte les pièces annexes du bowling. GTA Hub cite PowerPyx pour un retour possible au chapitre 3 après plusieurs semaines en jeu.",
             "kind": "unique",
             "sources": [
               "https://gtahubmap.com/en/guides/missables/",
@@ -2022,7 +2047,7 @@ window.LEONIDA_DATA = [
             "title": "Équipement à vérifier avant de quitter la pièce",
             "detail": "Inspecte le lit avant de poursuivre.",
             "hint": "Inspecte le lit avant de poursuivre.",
-            "solution": "Lorsque tu reprends le contrôle de Jason, vérifie le fusil sur le lit avant de quitter le motel. La perte définitive de cet équipement n’est pas établie.",
+            "solution": "Vérifie le lit avant de quitter la chambre. Game Checklists classe le fusil comme signalement non confirmé ; aucune perte définitive établie.",
             "kind": "unique",
             "sources": [
               "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
@@ -2036,7 +2061,7 @@ window.LEONIDA_DATA = [
             "title": "Équipement particulier en boutique",
             "detail": "Visite la boutique locale si tu souhaites élargir ta collection.",
             "hint": "Visite la boutique locale si tu souhaites élargir ta collection.",
-            "solution": "Un guide indique Darknite Drifter chez Gellhorn Outfitters pour 2 400 $. Vérifie le prix et la disponibilité ; aucun caractère manquable confirmé.",
+            "solution": "Leonida Players indique un prix de 2 400 $ chez Gellhorn Outfitters. Vérifie le prix en jeu ; aucune échéance confirmée.",
             "kind": "unique",
             "sources": [
               "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
@@ -2050,7 +2075,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vérifie les conditions du premier enregistrement.",
             "hint": "Choisis un véhicule que tu souhaites conserver.",
-            "solution": "Le premier enregistrement gratuit auprès de Moses est rapporté par GTA Hub, qui cite GTABase. Vérifie le prix affiché avant de confirmer.",
+            "solution": "GTA Hub rapporte une première immatriculation gratuite, consommée lors de son utilisation. Vérifie le tarif avant de choisir le véhicule.",
             "sources": [
               "https://gtahubmap.com/en/guides/missables/"
             ]
@@ -2067,10 +2092,13 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Après Slam Dunk",
-            "solution": "Une embuscade peut survenir après le déblocage des opérations adverses.",
+            "solution": "Après Slam Dunk et le déblocage des opérations adverses, une riposte routière est signalée. Aucun horaire garanti.",
             "sources": [
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
-              "https://www.districtvi.games/fr/map/c/random-events"
+              "https://www.districtvi.games/fr/map/c/random-events",
+              "https://www.gtabase.com/gta-6/map/?feature=random-event",
+              "https://jeffed.studio/guides/gta-6/random-event/",
+              "https://www.districtvi.games/map/c/random-events"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Port Gellhorn"
@@ -2082,10 +2110,12 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Près des rampes de quads",
-            "solution": "Un défi facultatif avec mise de 500 $ est rapporté.",
+            "solution": "Un groupe observe des sauts en quad et propose un défi au-dessus d’un bâtiment. Une mise de 500 $ est rapportée.",
             "sources": [
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
-              "https://www.districtvi.games/fr/map/c/random-events"
+              "https://www.districtvi.games/fr/map/c/random-events",
+              "https://jeffed.studio/guides/gta-6/random-event/",
+              "https://maps.tildrix.dev/en/gta-6/random-events?l=1"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Port Gellhorn"
@@ -2097,7 +2127,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Routes rurales près de Port Gellhorn, notamment de nuit.",
-            "solution": "Un conducteur de tracteur demande de l’aide pour livrer sa remorque. Suis les choix affichés ; une casquette Stanley Engines est rapportée. Le chapitre 2 avec Lucia est indiqué par un guide.",
+            "solution": "La scène rapportée est une demande de vengeance et non une livraison ordinaire. Une casquette est signalée ; aucune obligation de participer.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
@@ -2114,7 +2144,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Une passagère peut se cacher dans ta voiture près d’une station-service.",
-            "solution": "Accompagne Harper jusqu’au garage si tu acceptes de l’aider. Suis les indications pour retrouver son chien ; les récompenses et le chapitre précis varient selon les comptes rendus.",
+            "solution": "Si tu acceptes d’aider Harper, suis son rendez-vous au garage. Des marchandises récupérables sont rapportées, pas un paiement fixe.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
@@ -2131,10 +2161,12 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Routes rurales",
-            "solution": "Une femme sollicite ton aide ; suis les choix affichés.",
+            "solution": "Une femme en robe de chambre demande de venir aider son mari blessé dans leur maison. L’issue reste à vérifier.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
-              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+              "https://www.gtabase.com/gta-6/map/?feature=random-event",
+              "https://www.wikigtavi.com/map/random-events"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Port Gellhorn"
@@ -2850,7 +2882,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Décliner la proposition est compatible avec ton objectif de couple.",
             "hint": "Décliner la proposition est compatible avec ton objectif de couple.",
-            "solution": "Refuse de prolonger la séance lorsque le choix apparaît pour préserver la relation. Aucun bonus Professionnel spécifique n’est établi.",
+            "solution": "Refuse de prolonger la séance pour éviter de contrarier Lucia. L’effet chiffré sur la relation n’est pas connu ; aucun bonus de profil garanti.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-safe-word-participate-or-not/",
               "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
@@ -2865,7 +2897,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Inspecte les objets accessibles avant de terminer.",
             "hint": "Inspecte les objets accessibles avant de terminer.",
-            "solution": "Ouvre le coffre d’entraînement facultatif avant de terminer la mission. Plusieurs guides signalent la variante Gil’s Kalinga .50 ; sa disponibilité ultérieure reste à vérifier.\nPrécaution : Inspecte le coffre d'entraînement pendant Safe Word avant de quitter la mission.",
+            "solution": "Inspecte le coffre d’entraînement pendant Safe Word avant de quitter la mission. La récupération ultérieure n’est pas établie.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://game-checklists.com/gta6/guides/missables/",
@@ -2930,12 +2962,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Choisis de travailler ensemble si le jeu le propose.",
             "hint": "Choisis de travailler ensemble si le jeu le propose.",
-            "solution": "Choisis de travailler à deux : cela accélère la préparation et améliore la relation.",
+            "solution": "Travaille avec les deux personnages lorsque le choix apparaît : les guides rapportent un gain relationnel et une préparation plus rapide.",
             "sources": [
               "https://vicesoluce.fr/actus/gta-6-chapitre-3-toutes-les-missions-soluce",
               "https://gta6fg.com/guides/choices/",
               "https://www.videogameschronicle.com//guide/gta-6-hidden-charges-ask-for-help-or-go-solo/",
-              "https://whofinished.com/en/guides/gta-6-choices"
+              "https://whofinished.com/en/guides/gta-6-choices",
+              "https://gtascoop.com/guides/gta-6-choices/"
             ]
           },
           {
@@ -2945,7 +2978,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte la table de la première pièce avant de partir.",
             "hint": "Inspecte la table de la première pièce avant de partir.",
-            "solution": "Pendant Bricked Up, examine le sac dans la première pièce avant de partir. Une somme de 3 500 $ est rapportée ; ne présume pas un bonus de profil garanti.",
+            "solution": "Récupère le sac facultatif avant de quitter la pièce. Une récompense de 3 500 $ et un bonus Professional sont rapportés par Who Finished ; vérifie les notifications du jeu.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://game-checklists.com/gta6/guides/missables/",
@@ -3320,9 +3353,11 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Hamlet / Grassrivers — rencontre facultative, déclenchement non garanti.",
             "hint": "Écoute les appels sur les routes rurales.",
-            "solution": "Transport vers l’hôpital rapporté ; disponibilité non établie.",
+            "solution": "Un chasseur blessé doit être conduit à l’hôpital. Plusieurs cartes mentionnent une variante du Laird 350 en récompense ; vérifie en jeu.",
             "sources": [
-              "https://gta6pocket.com/en/random-events/"
+              "https://gta6pocket.com/en/random-events/",
+              "https://www.wikigtavi.com/map/random-events",
+              "https://www.districtvi.games/map/c/random-events"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Grassrivers"
@@ -3334,9 +3369,10 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — rencontre facultative, déclenchement non garanti.",
             "hint": "Écoute près des conteneurs.",
-            "solution": "Dialogue et demande de médicament rapportés ; suite possible.",
+            "solution": "Parle à l’homme en costume près d’une benne verte ; une demande de Zombix puis un dialogue ultérieur sont rapportés.",
             "sources": [
-              "https://gta6ops.com/guides/random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://openleonida.com/guides/gta-vi-random-events/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Vice City"
@@ -3348,10 +3384,11 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — rencontre facultative, déclenchement non garanti.",
             "hint": "Observe les événements nocturnes.",
-            "solution": "Une aide à la fuite est rapportée ; choix de récompense ensuite.",
+            "solution": "Aide Chase si tu acceptes sa demande, puis suis le rendez-vous au garage. Un choix de récompense est rapporté.",
             "sources": [
               "https://gta6ops.com/guides/random-encounters/",
-              "https://gta6pocket.com/en/random-events/"
+              "https://gta6pocket.com/en/random-events/",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Vice City"
@@ -3363,7 +3400,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — rencontre facultative, déclenchement non garanti.",
             "hint": "Salue les voisins à différentes étapes de l’histoire.",
-            "solution": "Marv et Jaylah commentent les événements récents. Dialogue récurrent, pas une mission à terminer.",
+            "solution": "Les voisins commentent régulièrement les événements près de Bayside Apartments dès le chapitre 3. Aucun objectif à terminer ni récompense.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/"
             ],
@@ -3379,7 +3416,7 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Vice City",
             "detail": "Vice City — repère facultatif, disponibilité non garantie.",
             "hint": "Ocean Beach, en soirée ; chapitres 3 et 4 rapportés.",
-            "solution": "Un trajet suivi d’un choix de dialogue est documenté au chapitre 4, sans preuve de déblocage obligatoire.",
+            "solution": "Raccompagne Gene si tu le souhaites. Le guide rapporte une montre si tu confirmes son récit ; l’autre issue n’est pas documentée.",
             "sources": [
               "https://gta6ops.com/guides/random-encounters/"
             ]
@@ -3393,9 +3430,10 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Vice City",
             "detail": "Vice City — repère facultatif, disponibilité non garantie.",
             "hint": "Circule avec Jason près de Vice Beach.",
-            "solution": "Suis les indications si tu acceptes le trajet.",
+            "solution": "Un inconnu monte dans la voiture à Vice City. Suis les indications si tu acceptes ; une cache à destination est rapportée.",
             "sources": [
-              "https://gta6ops.com/guides/random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://openleonida.com/guides/gta-vi-random-events/"
             ]
           },
           {
@@ -3407,9 +3445,10 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Vice City",
             "detail": "Vice City — repère facultatif, disponibilité non garantie.",
             "hint": "Surveille les véhicules accidentés.",
-            "solution": "Aide le conducteur ; parle-lui de nouveau si possible.",
+            "solution": "Aide le conducteur près du véhicule en feu et reparle-lui avant le départ des secours. Ne présume pas un gain financier garanti.",
             "sources": [
-              "https://gta6ops.com/guides/random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://openleonida.com/guides/gta-vi-random-events/"
             ]
           },
           {
@@ -3421,9 +3460,10 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Vice City",
             "detail": "Vice City — repère facultatif, disponibilité non garantie.",
             "hint": "Une personne demande de l’aide avec un meuble.",
-            "solution": "Accepter peut lancer une aventure sur une île ; un accès alternatif est rapporté.",
+            "solution": "Une demande de déménagement à Vice City peut lancer une aventure sur Hyde Island. Une autre voie d’accès est rapportée.",
             "sources": [
-              "https://gta6ops.com/guides/random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://openleonida.com/guides/gta-vi-random-events/"
             ]
           },
           {
@@ -3435,9 +3475,11 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Vice City",
             "detail": "Vice City — repère facultatif, disponibilité non garantie.",
             "hint": "NE 3rd Street ; début d’après-midi rapporté.",
-            "solution": "Rencontre liée à Randy ; horaire observé non garanti.",
+            "solution": "Une altercation près d’une dépanneuse à Vice City peut permettre de récupérer un véhicule destiné à Randy. Horaire non garanti.",
             "sources": [
-              "https://gta6pocket.com/en/random-events/"
+              "https://gta6pocket.com/en/random-events/",
+              "https://openleonida.com/guides/gta-vi-random-events/",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
             ]
           },
           {
@@ -3479,7 +3521,7 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Ambrosia",
             "detail": "Ambrosia — repère facultatif, disponibilité non garantie.",
             "hint": "Explore le phare de nuit.",
-            "solution": "Un inventaire décrit une suite d’indices et une apparition ; conditions exactes à confirmer.",
+            "solution": "Piste communautaire non vérifiée ; aucune séquence ni condition de déclenchement confirmée.",
             "sources": [
               "https://exploregta6.com/locations/random-event"
             ]
@@ -3493,10 +3535,11 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Vice City",
             "detail": "Vice City — signalé dès le chapitre 3, déclenchement variable.",
             "hint": "Observe les véhicules de livraison endommagés.",
-            "solution": "Propose ton aide et suis les trois livraisons. Quitte les propriétés après la remise.",
+            "solution": "Aide le livreur et photographie les trois dépôts indiqués. Cette rencontre est distincte de l’accident impliquant un véhicule Sahara.",
             "sources": [
               "https://gta6ops.com/guides/random-encounters/",
-              "https://gtascoop.com/guides/gta-6-random-encounters/"
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://openleonida.com/guides/gta-vi-random-events/"
             ]
           }
         ]
@@ -3511,7 +3554,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Vice Beach",
-            "solution": "Un défi de lutte est rapporté, avec une récompense de 1 000 $.",
+            "solution": "Un défi de lutte est signalé à Vice City ; GTA Scoop indique 1 000 $ de récompense. Déclenchement non confirmé.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
@@ -3526,10 +3569,11 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Prêteur sur gages",
-            "solution": "Deux personnes ont besoin d'aide pour sortir.",
+            "solution": "Deux femmes se retrouvent coincées lors d’un cambriolage du prêteur sur gages. Une possibilité de les aider est rapportée.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
-              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+              "https://gtamap.tildrix.dev/fr/gta-6/random-events"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Vice City"
@@ -3541,7 +3585,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Bouches d'égout",
-            "solution": "Une conversation peut se poursuivre à un autre endroit.",
+            "solution": "Deux inventaires communautaires signalent une conversation près d’une bouche d’égout, puis une seconde rencontre. Aucun emplacement exact ni récompense établis.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
@@ -3556,10 +3600,11 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Vice Beach, de nuit",
-            "solution": "Un ancien dirigeant parle de sa vie ; aucune récompense établie.",
+            "solution": "Un ancien dirigeant est signalé parmi les rencontres, possiblement de nuit. Aucun lieu précis ni récompense confirmés.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
-              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+              "https://maps.tildrix.dev/en/gta-6/random-events?l=1"
             ],
             "encounterType": "ambient",
             "encounterRegion": "Vice City"
@@ -3571,7 +3616,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Griffin Shooting Range ; trois médailles d’or dans une même épreuve sont rapportées.",
-            "solution": "Si Jackson t’aborde, écoute sa proposition de trajet. Le seuil exact et le chapitre restent à confirmer.",
+            "solution": "Surveille le contact au Griffin Shooting Range après trois médailles d’or dans une même épreuve. Le seuil reste à vérifier en jeu.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://gta6ops.com/guides/random-encounters/"
@@ -3586,7 +3631,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Crosstown, après Here, Kitty Kitty",
-            "solution": "Une autre manière de découvrir un laboratoire est rapportée.",
+            "solution": "Suivre un véhicule de police peut conduire à un laboratoire Kitty Litter ; GTA Scoop rapporte 2 000 $. Ne considère pas cette piste comme obligatoire.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
@@ -3601,11 +3646,12 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "La Perle, près des passants.",
-            "solution": "Un passant demande une cigarette et peut indiquer une planque. Déclenchement non garanti.",
+            "solution": "Distingue le passant de La Perle, qui indique une planque, de celui qui évoque un studio après les activités de Tyrone. Les déclencheurs restent incertains.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
-              "https://gtarocks.com/en/random-events"
+              "https://gtarocks.com/en/random-events",
+              "https://maps.tildrix.dev/en/gta-6/random-events?l=1"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Vice City"
@@ -4099,12 +4145,14 @@ window.LEONIDA_DATA = [
             "title": "Choix facultatif — récompense",
             "detail": "Privilégie une résolution calme si tu souhaites découvrir la suite.",
             "hint": "Privilégie une résolution calme si tu souhaites découvrir la suite.",
-            "solution": "Épargner ouvre une interaction ultérieure et une récompense unique ; privilégie cette option pour découvrir davantage de contenu. Aucun bonus de profil précis n’est établi ici.",
+            "solution": "Épargner permet une suite facultative avec un véhicule ; l’autre option rapporte de l’argent. Pour une aventure plus complète, privilégie la suite narrative.",
             "kind": "story",
             "sources": [
               "https://grandleonida.com/fr/guides/gta-6-chapter-4-secrets-missables-and-choices/",
               "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
-              "https://gta6walk.com/guides/choices-and-consequences/"
+              "https://gta6walk.com/guides/choices-and-consequences/",
+              "https://www.gta6walk.com/guides/choices-and-consequences/",
+              "https://www.vicecitytracker.com/missables"
             ],
             "confidence": "sourced"
           },
@@ -4205,7 +4253,7 @@ window.LEONIDA_DATA = [
             "title": "This is a Free Call From… — invitation à durée limitée",
             "detail": "Avec Lucia, donne la priorité au sablier dès son apparition.",
             "hint": "Avec Lucia, donne la priorité au sablier dès son apparition.",
-            "solution": "Avec Lucia, circule près de Hamlet après Lawyer Up et réponds dès le sablier. Une apparition plus précoce est rapportée par d’autres guides ; durée exacte inconnue.\nPrécaution : Accepte dès apparition du sablier avec Lucia ; durée exacte inconnue.",
+            "solution": "Avec Lucia, surveille le sablier près de Hamlet après Lawyer Up. Accepte rapidement si proposé ; les guides divergent sur la première apparition.",
             "kind": "urgent",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
@@ -4217,7 +4265,9 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
               "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
               "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
-              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/",
+              "https://gtafieldguide.com/guides/missables/",
+              "https://glorydays.gg/guides/missable-one-off-strangers"
             ],
             "confidence": "check",
             "availability": "missable"
@@ -4338,7 +4388,7 @@ window.LEONIDA_DATA = [
             "title": "Pilot Pete — équipement unique",
             "detail": "Inspecte l'arrière du hangar au premier rendez-vous.",
             "hint": "Inspecte l'arrière du hangar au premier rendez-vous.",
-            "solution": "Inspecte le hangar pendant la mission indiquée. La variante est signalée comme manquable par certains guides ; aucune seconde occasion n’est établie.\nPrécaution : Inspecte l'arrière du hangar pendant Passing the Torch.",
+            "solution": "Inspecte la pièce arrière du hangar pendant Passing the Torch. Ne présume pas une seconde occasion.",
             "kind": "unique",
             "sources": [
               "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/",
@@ -4583,12 +4633,14 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Accepte d'aider si tu souhaites vivre la séquence complète.",
             "hint": "Accepte d'aider si tu souhaites vivre la séquence complète.",
-            "solution": "Accepte d’aider pour vivre la version longue de la mission et sa scène supplémentaire. Un effet Professionnel est rapporté mais reste incertain.",
+            "solution": "Accepte d’aider pour jouer la version longue. Les guides divergent sur l’effet durable et le bonus Professional : ne les considère pas garantis.",
             "sources": [
               "https://atlasgta6.com/fr-FR/missions/vc-baby",
               "https://www.gta6.fr/guide/soluce-vc-baby.html",
               "https://whofinished.com/en/guides/gta-6-choices",
-              "https://gta6walk.com/guides/choices-and-consequences/"
+              "https://gta6walk.com/guides/choices-and-consequences/",
+              "https://www.gta6walk.com/guides/choices-and-consequences/",
+              "https://gtascoop.com/guides/gta-6-choices/"
             ],
             "availability": "missable"
           },
@@ -4626,11 +4678,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Vérifie son profil dans les menus avant la transition.",
             "hint": "Vérifie son profil dans les menus avant la transition.",
-            "solution": "Vise Professional. GTABase et plusieurs guides l'associent à la meilleure variante, tandis que d'autres acceptent des profils moins stricts. Privilégie les actions non létales et les gestes bienveillants ; évite d'aggraver le profil. Irredeemable est signalé comme irréversible.",
+            "solution": "Vérifie le profil affiché de Jason : Professional est la cible prudente pour la variante recherchée. Aucun barème numérique officiel établi ; ne déduis pas le niveau à partir du nombre de choix.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
               "https://gta6gang.com/guides/gta6-endings.html",
-              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/"
+              "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
+              "https://www.powerpyx.com/gta-6-all-endings-guide/",
+              "https://gtascoop.com/guides/gta-6-choices/"
             ]
           },
           {
@@ -4640,10 +4694,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Vérifie son profil séparément de celui de Jason.",
             "hint": "Vérifie son profil séparément de celui de Jason.",
-            "solution": "Même recommandation : Professional pour réduire le risque d'une variante non souhaitée. Les profils des deux personnages sont évalués séparément ; aucun seuil officiel détaillé publié par Rockstar n'est établi.",
+            "solution": "Vérifie séparément le profil de Lucia. Professional est la cible prudente ; le niveau Irredeemable est signalé comme irréversible.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
-              "https://gta6gang.com/guides/gta6-endings.html"
+              "https://gta6gang.com/guides/gta6-endings.html",
+              "https://www.powerpyx.com/gta-6-all-endings-guide/",
+              "https://gtaculture.com/missions/gta-6-protective-custody-mission"
             ]
           },
           {
@@ -4653,11 +4709,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Vise le niveau maximal avant la transition.",
             "hint": "Vise le niveau maximal avant la transition.",
-            "solution": "Hot Together est le niveau recommandé par les guides. Privilégie les activités communes et interactions positives proposées, puis vérifie le niveau affiché. Aucun nombre fixe d'interactions garanti.",
+            "solution": "Vérifie le niveau maximal Hot Together dans le menu. Les interactions positives aident, mais leur valeur exacte et le nombre requis ne sont pas établis.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
               "https://gta6gang.com/guides/gta6-endings.html",
-              "https://gta6.house/library/items/family-savings"
+              "https://gta6.house/library/items/family-savings",
+              "https://www.powerpyx.com/gta-6-all-endings-guide/",
+              "https://whofinished.com/en/guides/gta-6-choices"
             ]
           },
           {
@@ -4667,13 +4725,15 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vérifie l'objectif d'épargne avant de lancer le final.",
             "hint": "Vérifie l'objectif d'épargne avant de lancer le final.",
-            "solution": "Le seuil de 2 000 000 $ n’est pas requis pour lancer le final, mais PowerPyx le documente pour la variante recherchée. Garde les honoraires disponibles séparément.",
+            "solution": "Pour la variante recherchée, vise 2 000 000 $ dans Family Savings, distincts de l’argent disponible. Les guides signalent 150 000 $ d’honoraires séparés avant le final ; les dépôts ne sont pas récupérables.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
               "https://gta6gang.com/guides/gta6-endings.html",
               "https://gta6.evergamer.com/what-happens-to-your-money-in-each-ending",
               "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5",
-              "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/"
+              "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/",
+              "https://www.powerpyx.com/gta-6-all-endings-guide/",
+              "https://gtaculture.com/missions/gta-6-protective-custody-mission"
             ]
           },
           {
@@ -5010,12 +5070,13 @@ window.LEONIDA_DATA = [
             "title": "Véhicule caché — Penumbra ’97",
             "detail": "Inspecte les garages accessibles à l'est de Vice City.",
             "hint": "Inspecte les garages accessibles à l'est de Vice City.",
-            "solution": "Des guides signalent une Maibatsu Penumbra FF ’97 dans un garage de villa de Vespucci Island. La disponibilité après toutes les transitions et la conservation permanente restent à vérifier.",
+            "solution": "Deux guides situent cette variante dans un garage à l’est de Vice City, sur Vespucci Island selon AllThingsHow. Vérifie les conditions de conservation.",
             "kind": "unique",
             "confidence": "check",
             "sources": [
               "https://www.gta6walk.com/fr/guides/voitures-secretes-emplacements/",
-              "https://cutscenewire.com/games/gta-6/secrets/gta-6-easter-eggs-and-secrets-list/"
+              "https://cutscenewire.com/games/gta-6/secrets/gta-6-easter-eggs-and-secrets-list/",
+              "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/"
             ]
           },
           {
@@ -5023,7 +5084,7 @@ window.LEONIDA_DATA = [
             "title": "Véhicule remarquable — Thrax",
             "detail": "Consulte les demandes de véhicules et les résidences de Starfish Island.",
             "hint": "Consulte les demandes de véhicules et les résidences de Starfish Island.",
-            "solution": "Distingue le véhicule à livrer pour Randy de la variante conservable de Starfish Island. Plusieurs guides décrivent une piste facultative de dix tags No Flusher à Vice Beach ; suis-la si tu souhaites découvrir cette histoire cachée.",
+            "solution": "Distingue le véhicule de Randy sur Dalton Island de celui de la résidence de Starfish Island. Aucun lien obligatoire avec les tags établi dans le passage vérifié.",
             "kind": "unique",
             "confidence": "check",
             "sources": [
@@ -5500,7 +5561,7 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Port Gellhorn",
             "detail": "Port Gellhorn — chapitre de disponibilité non établi ; repère conservateur.",
             "hint": "Explore les alentours de Complete Tools.",
-            "solution": "Deux étapes rapportées ; issue du personnage divergente. Aucun chapitre confirmé.",
+            "solution": "Aide Sal près de Complete Tools, puis surveille un rendez-vous près du Red Raccoon Diner. Une voiture rayée est rapportée comme récompense.",
             "sources": [
               "https://gta6ops.com/guides/random-encounters/",
               "https://gtascoop.com/guides/gta-6-random-encounters/"
@@ -5515,9 +5576,10 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Port Gellhorn",
             "detail": "Port Gellhorn — chapitre de disponibilité non établi ; repère conservateur.",
             "hint": "Explore la route vers Thrillbilly Mud Club.",
-            "solution": "Propose un trajet puis participe aux activités proposées au club.",
+            "solution": "Propose un trajet à l’homme près de la route du Mud Club, puis participe au défi de lancer de ballons. Un bon tout-terrain est rapporté.",
             "sources": [
-              "https://gta6ops.com/guides/random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
             ]
           },
           {
@@ -5529,9 +5591,10 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Port Gellhorn",
             "detail": "Port Gellhorn — chapitre de disponibilité non établi ; repère conservateur.",
             "hint": "Explore les bois au sud-est du Gellhorn Roadhouse.",
-            "solution": "Suis les consignes du concours ; mise facultative.",
+            "solution": "Un concours est signalé dans les bois au sud-est du Gellhorn Roadhouse. Suis les indications du jeu et vérifie la mise.",
             "sources": [
-              "https://gta6ops.com/guides/random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
             ]
           },
           {
@@ -5543,7 +5606,7 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Port Gellhorn",
             "detail": "Port Gellhorn — chapitre de disponibilité non établi ; repère conservateur.",
             "hint": "Observe les manifestants autour d'un véhicule de transport animalier.",
-            "solution": "Dialogue avec le conducteur ; lis les choix avant d’intervenir.",
+            "solution": "Des manifestants entourent un véhicule de protection animale. Écoute les dialogues et lis les choix proposés.",
             "sources": [
               "https://gta6ops.com/guides/random-encounters/"
             ]
@@ -5557,7 +5620,7 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Mount Kalaga / Lummox County",
             "detail": "Mount Kalaga / Lummox County — chapitre de disponibilité non établi ; repère conservateur.",
             "hint": "Observe les véhicules de police près d'un garage sur une route rurale.",
-            "solution": "Intervention près d’un garage rural ; attends le départ des policiers.",
+            "solution": "Observe la scène près d’un garage rural de Lummox County, puis parle au propriétaire après le départ des agents.",
             "sources": [
               "https://gta6ops.com/guides/random-encounters/"
             ]
@@ -5571,7 +5634,7 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Mount Kalaga / Ambrosia / Port Gellhorn",
             "detail": "Mount Kalaga / Ambrosia / Port Gellhorn — chapitre de disponibilité non établi ; repère conservateur.",
             "hint": "Observe les routes boisées ; les cartes divergent sur la région.",
-            "solution": "Écoute le personnage et accepte la course si elle est proposée.",
+            "solution": "Une course à pied sur Mount Kalaga est rapportée par un guide communautaire. Aucun gain ni horaire obligatoire établi.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://www.gtabase.com/gta-6/map/?feature=random-event"
@@ -5586,7 +5649,7 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Ambrosia / Mount Kalaga",
             "detail": "Ambrosia / Mount Kalaga — chapitre de disponibilité non établi ; repère conservateur.",
             "hint": "Écoute les appels à l'aide près des mines et collines.",
-            "solution": "Aide le touriste si la scène apparaît ; plusieurs emplacements sont rapportés.",
+            "solution": "Une rencontre avec un touriste près de la mine MacAlister est rapportée ; d’autres observations existent sur des routes rurales. Récompense et emplacement non garantis.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://www.gtabase.com/gta-6/map/?feature=random-event"
@@ -5604,7 +5667,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Ambrosia — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Zone rurale",
-            "solution": "Un occupant propose des défis facultatifs.",
+            "solution": "Piste communautaire non confirmée : une visite du bunker pourrait être suivie d’une invitation différée. Un effet négatif sur le couple est rapporté si tu entres seul ; ne le considère pas comme établi.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
@@ -5619,7 +5682,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Ambrosia — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Zone rurale",
-            "solution": "Une personne retenue demande de l'aide.",
+            "solution": "Signalement communautaire non confirmé : une personne appelle à l’aide dans une grange. Une récompense est évoquée, sans localisation exacte.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
@@ -5634,7 +5697,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Lummox County — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Sassafras Road et routes du nord, de nuit.",
-            "solution": "Une apparition nocturne est rapportée sur cette route. Les heures et conditions exactes ne sont pas garanties.",
+            "solution": "Une apparition sur Sassafrass Road est décrite par GTA Scoop, qui cite Game Rant. Le guide indique une conduite lente en solo entre 1 h et 4 h ; aucun gain matériel.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
@@ -5651,7 +5714,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Mount Kalaga — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Plusieurs régions possibles",
-            "solution": "Le système antivol peut prendre le contrôle du véhicule.",
+            "solution": "Un véhicule électrique peut se verrouiller et se diriger vers la police. Signalé dès le chapitre 3 avec Lucia après obtention du cloneur de clés ; pas limité à Mount Kalaga.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
@@ -5666,10 +5729,12 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
             "hint": "Plusieurs régions possibles",
-            "solution": "Une personne demande de l'argent après un retrait.",
+            "solution": "Une demande de 500 $ après un retrait est signalée sur une carte. Un témoignage de jeu décrit une autre sollicitation après un dépôt : ne confonds pas ces variantes.",
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
-              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+              "https://maps.tildrix.dev/en/gta-6/random-events?l=1",
+              "https://gitm.gg/guides/gta-6-random-events/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Port Gellhorn"
@@ -5728,7 +5793,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Exploration facultative, sans échéance établie.",
             "hint": "Consulte les filtres de la carte et les découvertes en jeu.",
-            "solution": "Explore les recoins et utilise le filtre Hidden Package de la carte. Aucun total définitif retenu.",
+            "solution": "Catégorie d’exploration à vérifier dans la carte interactive ou en jeu. Le texte accessible de la carte ne permet pas de confirmer les emplacements ni les quantités.",
             "sources": [
               "https://www.gtabase.com/gta-6/map/"
             ]
@@ -5740,7 +5805,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Exploration facultative, sans échéance établie.",
             "hint": "Consulte les filtres de la carte et les découvertes en jeu.",
-            "solution": "La carte distingue les caisses jaunes et les conteneurs SCOOP. Explore-les selon tes envies, sans objectif de quantité.",
+            "solution": "Catégorie d’exploration à vérifier dans la carte interactive ou en jeu. Le texte accessible de la carte ne permet pas de confirmer les emplacements ni les quantités.",
             "sources": [
               "https://www.gtabase.com/gta-6/map/"
             ]
@@ -5752,7 +5817,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Exploration facultative, sans échéance établie.",
             "hint": "Consulte les filtres de la carte et les découvertes en jeu.",
-            "solution": "La carte répertorie des lieux de rassemblement automobile. Les horaires et conditions restent à vérifier.",
+            "solution": "Catégorie d’exploration à vérifier dans la carte interactive ou en jeu. Le texte accessible de la carte ne permet pas de confirmer les emplacements ni les quantités.",
             "sources": [
               "https://www.gtabase.com/gta-6/map/"
             ]
@@ -5817,7 +5882,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Exploration facultative, sans échéance établie.",
             "hint": "Consulte les filtres de la carte et les découvertes en jeu.",
-            "solution": "Explore les salles de sport répertoriées sur la carte. Les effets précis de chaque exercice restent à vérifier.",
+            "solution": "Catégorie d’exploration à vérifier dans la carte interactive ou en jeu. Le texte accessible de la carte ne permet pas de confirmer les emplacements ni les quantités.",
             "sources": [
               "https://www.gtabase.com/gta-6/map/"
             ]

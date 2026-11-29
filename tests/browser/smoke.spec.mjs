@@ -3,7 +3,7 @@ test('startup, navigation and reload preserve a working interface',async({page})
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('./');
  await expect(page.locator('#main')).not.toBeEmpty();
- await expect(page.locator('#app-version')).toHaveText('v0.7.0');
+ await expect(page.locator('#app-version')).toHaveText('v0.8.0');
  await page.locator('.sidebar > nav > button[data-view="chapitres"]').click();
  await expect(page.locator('.sidebar > nav > button[data-view="chapitres"]')).toHaveClass(/active/);
  await expect(page.locator('#main')).not.toBeEmpty();
@@ -77,4 +77,24 @@ test('all main and secondary views render without runtime errors or page overflo
  await nav('duo').click();
  for(const view of ['profils','couple','finances']){await page.locator('.duo-tabs [data-view="'+view+'"]').click();await verify();}
  expect(errors).toEqual([]);
+});
+
+test('contextual advice stays behind the hint reveal and future chapters stay hidden',async({page})=>{
+ await page.goto('./');
+ await page.evaluate(()=>{const k='leonida-companion-state-v1';const s=JSON.parse(localStorage.getItem(k)||'{}');s.chapter='1';s.progressChapter='1';s.currentMission={'1':'route-earth'};localStorage.setItem(k,JSON.stringify(s));});
+ await page.reload();
+ await page.locator('.sidebar > nav > button[data-view="chapitres"]').click();
+ await page.locator('.adventure-tools [data-view="recherche"]').click();
+ await page.locator('#searchBox').fill('');
+ await expect(page.locator('.contextual-guidance')).toHaveCount(0);
+ await page.locator('#searchBox').fill('Earth');
+ const objective=page.locator('.objective').filter({has:page.locator('[data-task="route-earth"]')});
+ await expect(objective).toHaveCount(1);
+ await expect(objective.locator('.contextual-guidance')).toHaveCount(0);
+ await objective.locator('[data-hint]').click();
+ await expect(objective.locator('.contextual-guidance')).toContainText('non létales');
+ await objective.locator('[data-hide]').click();
+ await expect(objective.locator('.contextual-guidance')).toHaveCount(0);
+ await page.locator('#searchBox').fill('Felipe');
+ await expect(page.locator('[data-task="c4-felipe-choice"]')).toHaveCount(0);
 });
