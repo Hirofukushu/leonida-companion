@@ -284,7 +284,11 @@ window.LEONIDA_TIMELINE = {
       "mission": "route-feng",
       "timing": "after",
       "category": "side",
-      "placement": "indicative"
+      "placement": "indicative",
+      "requires": [
+        "explore-dodos-chimp",
+        "explore-dodos-orca"
+      ]
     },
     "explore-dodos-finale": {
       "mission": "route-feng",
