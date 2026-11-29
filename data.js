@@ -1554,12 +1554,15 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Vérifie les affaires laissées en garantie avant de partir.",
             "hint": "Vérifie les affaires laissées en garantie avant de partir.",
-            "solution": "Si le collier a été acheté au chapitre 1, règle la note auprès de Linda avec Lucia pour le récupérer. Le montant initial rapporté est de 900 $ ; vérifie le montant affiché.",
+            "solution": "Règle la note de Linda tôt si tu veux récupérer le collier acheté au chapitre 1. Les guides indiquent 900 $ au départ, 1 080 $ après les courses, puis une hausse après Slam Dunk.",
             "sources": [
               "https://www.powerpyx.com/gta-6-behind-on-payments-walkthrough/",
               "https://metaforge.app/gta-6/gta-6-chapter-2-missables-point-of-no-return",
               "https://www.vyceframes.com/en/guides/missables",
-              "https://heistplaybook.com/guides/gta-6-missables/"
+              "https://heistplaybook.com/guides/gta-6-missables/",
+              "https://game-checklists.com/gta6/guides/missables/",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://www.taishgaming.com/news/gta-6-missables-guide"
             ]
           },
           {
@@ -1630,13 +1633,14 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Explore la laverie.",
             "hint": "Explore la laverie.",
-            "solution": "Inspecte la machine à laver du motel avant le départ. GTA Top classe encore cette carte parmi les informations à source unique ; perte définitive non établie.",
+            "solution": "Inspecte la machine à laver avant le départ du motel. VICE et Leonida Players signalent cette carte ; la possibilité de retrouver cet exemplaire ailleurs reste incertaine.",
             "sources": [
               "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
               "https://oggo.gg/guides/gta-6-chapter-2-walkthrough-missions-missables-point-of-no-return",
               "https://gta6ops.com/collectibles/missable-collectibles/",
               "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return",
-              "https://gta-top.com/en/gta-6/missables"
+              "https://gta-top.com/en/gta-6/missables",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
             ]
           },
           {
@@ -1817,12 +1821,14 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Découvre le Mud Club.",
             "hint": "Découvre le Mud Club.",
-            "solution": "Après Pause café, le contact de Wyman mène au Mud Club. Le guide français mentionne les tenues, la location de moto et la course. La série reste jouable plus tard.\nActivité facultative proposée avant la transition.",
+            "solution": "Découvre le Mud Club pendant le chapitre 2 par précaution. Des joueurs signalent des difficultés après la transition, mais les guides divergent sur la disponibilité ultérieure.",
             "sources": [
               "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
               "https://www.gta6walk.com/fr/soluce/chapitre-2/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://game-checklists.com/gta6/guides/missables/",
+              "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
             ]
           },
           {
@@ -2033,7 +2039,7 @@ window.LEONIDA_DATA = [
             "title": "Équipement à vérifier avant de quitter la pièce",
             "detail": "Inspecte le lit avant de poursuivre.",
             "hint": "Inspecte le lit avant de poursuivre.",
-            "solution": "Lorsque tu reprends le contrôle de Jason, vérifie le fusil sur le lit avant de quitter le motel. La perte définitive de cet équipement n’est pas établie.",
+            "solution": "Vérifie le lit avant de quitter la chambre. Game Checklists classe le fusil comme signalement non confirmé ; aucune perte définitive établie.",
             "kind": "unique",
             "sources": [
               "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
@@ -2047,7 +2053,7 @@ window.LEONIDA_DATA = [
             "title": "Équipement particulier en boutique",
             "detail": "Visite la boutique locale si tu souhaites élargir ta collection.",
             "hint": "Visite la boutique locale si tu souhaites élargir ta collection.",
-            "solution": "Un guide indique Darknite Drifter chez Gellhorn Outfitters pour 2 400 $. Vérifie le prix et la disponibilité ; aucun caractère manquable confirmé.",
+            "solution": "Leonida Players indique un prix de 2 400 $ chez Gellhorn Outfitters. Vérifie le prix en jeu ; aucune échéance confirmée.",
             "kind": "unique",
             "sources": [
               "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
