@@ -215,7 +215,8 @@ window.LEONIDA_TIMELINE = {
     "ch1-find-lost-drugs": {
       "mission": "route-earth",
       "timing": "after",
-      "category": "side"
+      "category": "side",
+      "reminderUntil": "route-tourist"
     },
     "ch1-kirk-start": {
       "mission": "route-island",

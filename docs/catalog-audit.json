@@ -249,17 +249,19 @@
       "id": "shirley-rum",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
       ],
-      "scope": "Quest index membership only; exact trigger and consequences pending."
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "shirley-scoot",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi",
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
       ],
-      "scope": "Quest index membership only; exact trigger and consequences pending."
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "down-meditate",
@@ -287,10 +289,9 @@
       "id": "donnie-revolver",
       "status": "targeted-review",
       "sources": [
-        "https://www.gta6walk.com/collectibles/missables/",
-        "https://completegta6.com/weapons/gta-6-unique-weapons-free-locations/"
+        "https://www.gta6walk.com/collectibles/missables/"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "ch1-profile",
@@ -397,7 +398,11 @@
     },
     {
       "id": "ch1-clockout",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi"
+      ],
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "ch1-deposit",
@@ -421,7 +426,11 @@
     },
     {
       "id": "ch1-find-lost-drugs",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi"
+      ],
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "ch1-kirk-start",
@@ -581,10 +590,9 @@
       "id": "motel-mags",
       "status": "targeted-review",
       "sources": [
-        "https://www.gta6walk.com/activities/magazines-books-comics/",
-        "https://gta6ops.com/collectibles/missable-collectibles/"
+        "https://www.gta6walk.com/collectibles/missables/"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c2-wizard",
@@ -594,10 +602,9 @@
       "id": "motel-cards",
       "status": "targeted-review",
       "sources": [
-        "https://www.gta6walk.com/collectibles/missables/",
-        "https://gta6ops.com/collectibles/missable-collectibles/"
+        "https://www.gta6walk.com/collectibles/missables/"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c2-vicki",
@@ -609,7 +616,11 @@
     },
     {
       "id": "c2-wyman",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi"
+      ],
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c2-defuse",
@@ -1043,9 +1054,9 @@
       "id": "vanessa-car",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/collectibles/missable-collectibles/"
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c3-dealer-choice",
@@ -1144,9 +1155,9 @@
       "id": "yago-race",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
       ],
-      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c3-planning",
@@ -1172,18 +1183,17 @@
       "id": "c3-gil",
       "status": "targeted-review",
       "sources": [
-        "https://www.vicecitytracker.com/unique-weapons",
-        "https://gta6gang.com/guides/gta6-missables.html"
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c3-monty",
       "status": "targeted-review",
       "sources": [
-        "https://whofinished.com/en/guides/gta-6-choices"
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
       ],
-      "scope": "Choice outcome only; exact localization, timing and other claims pending. Secondary guides, no direct gameplay verification."
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c3-billy",
@@ -1607,7 +1617,12 @@
     },
     {
       "id": "felipe",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+      ],
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c4-felipe-choice",
@@ -1653,9 +1668,10 @@
       "id": "c4-shayna",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
       ],
-      "scope": "Quest index membership only; exact trigger and consequences pending."
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c4-shayna-choice",
@@ -1703,9 +1719,9 @@
       "id": "pete-gun",
       "status": "targeted-review",
       "sources": [
-        "https://www.vicecitytracker.com/unique-weapons"
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
       ],
-      "scope": "solution only; other claims not fully verified"
+      "scope": "Availability or loss risk only; other claims pending."
     },
     {
       "id": "c4-pete2",

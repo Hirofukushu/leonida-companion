@@ -1,0 +1,144 @@
+{
+  "date": "2026-11-29",
+  "scope": "Source-supported availability only, not full catalogue certification",
+  "sources": [
+    "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+    "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+    "https://www.gta6walk.com/collectibles/missables/",
+    "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi",
+    "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+  ],
+  "rules": [
+    "Prioritize hourglass invitations immediately; exact timer unknown",
+    "No mission replay reported; keep manual saves",
+    "Distinguish lost location from lost collectible",
+    "Do not infer exact earliest trigger from mission index"
+  ],
+  "entries": [
+    {
+      "id": "shirley-rum",
+      "availability": "missable",
+      "note": "Termine cette demande dès son apparition, avant Tourist Trap.",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+      ]
+    },
+    {
+      "id": "shirley-scoot",
+      "availability": "missable",
+      "note": "Surveille la seconde demande environ un jour après la première ; termine-la avant Tourist Trap.",
+      "sources": [
+        "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi",
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+      ]
+    },
+    {
+      "id": "ch1-find-lost-drugs",
+      "availability": "missable",
+      "note": "À faire avant Tourist Trap selon le guide ; privilégie une réalisation immédiate.",
+      "sources": [
+        "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi"
+      ]
+    },
+    {
+      "id": "c2-wyman",
+      "availability": "missable",
+      "note": "Termine cette rencontre avant Checking Out selon le guide.",
+      "sources": [
+        "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi"
+      ]
+    },
+    {
+      "id": "vanessa-car",
+      "availability": "missable",
+      "note": "Récupère le véhicule avant The Cartel Heist ; le garage ne serait plus accessible ensuite.",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ]
+    },
+    {
+      "id": "c3-gil",
+      "availability": "missable",
+      "note": "Inspecte le coffre d'entraînement pendant Safe Word avant de quitter la mission.",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ]
+    },
+    {
+      "id": "c3-monty",
+      "availability": "missable",
+      "note": "Récupère l'objet pendant The Missing Link avant de terminer la mission.",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ]
+    },
+    {
+      "id": "pete-gun",
+      "availability": "missable",
+      "note": "Inspecte l'arrière du hangar pendant Passing the Torch.",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+      ]
+    },
+    {
+      "id": "motel-cards",
+      "availability": "missable",
+      "note": "Deux emplacements de cartes au motel deviennent inaccessibles après le chapitre 2 ; aucune autre localisation n'est documentée pour ces cartes.",
+      "sources": [
+        "https://www.gta6walk.com/collectibles/missables/"
+      ]
+    },
+    {
+      "id": "motel-mags",
+      "availability": null,
+      "note": "Les emplacements ferment, mais les titres peuvent être retrouvés ailleurs.",
+      "sources": [
+        "https://www.gta6walk.com/collectibles/missables/"
+      ]
+    },
+    {
+      "id": "yago-race",
+      "availability": "missable",
+      "note": "Accepte dès apparition du sablier ; durée exacte inconnue.",
+      "sources": [
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+      ]
+    },
+    {
+      "id": "c4-shayna",
+      "availability": "missable",
+      "note": "Accepte dès apparition du sablier avec Lucia ; durée exacte inconnue.",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+      ]
+    },
+    {
+      "id": "felipe",
+      "availability": "missable",
+      "note": "Termine avant Power Play par prudence.",
+      "sources": [
+        "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+        "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
+      ]
+    },
+    {
+      "id": "ch1-clockout",
+      "availability": "missable",
+      "note": "Rejoins le marqueur avant 16 h en jeu selon le guide.",
+      "sources": [
+        "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi"
+      ]
+    },
+    {
+      "id": "donnie-revolver",
+      "availability": "missable",
+      "note": "Ouvre le coffre avant de détruire le véhicule.",
+      "sources": [
+        "https://www.gta6walk.com/collectibles/missables/"
+      ]
+    }
+  ],
+  "uncertainty": "Several secondary guides derive from PowerPyx; independent gameplay verification not established."
+}

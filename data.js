@@ -453,11 +453,13 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions"
+              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
             ],
             "availability": "missable",
             "hint": "Activité temporaire : à privilégier dès son apparition.",
-            "solution": "Effectue le service demandé par Shirley. PowerPyx indique un gain de concentration et de réputation Professionnel. Non requis pour les 100 %."
+            "solution": "Effectue le service demandé par Shirley. PowerPyx indique un gain de concentration et de réputation Professionnel. Non requis pour les 100 %.\nPrécaution : Termine cette demande dès son apparition, avant Tourist Trap."
           },
           {
             "id": "shirley-scoot",
@@ -471,11 +473,13 @@ window.LEONIDA_DATA = [
               "https://gta6solutions.com/fr/wiki/soluce/recuperer-scooter-shirley/",
               "https://gtavifrance.com/mission/1-get-shirley-s-rum.html",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions"
+              "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
+              "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi",
+              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
             ],
             "availability": "missable",
             "hint": "PowerPyx indique une nouvelle interaction environ un jour après le premier service ; ce délai est indicatif.",
-            "solution": "Si la conversation avec Peggy est encore en cours, effectue une autre activité puis reviens. Lorsque la demande est disponible, récupère le scooter de Peggy et conduis-le à l'intérieur de l'espace indiqué chez Shirley pour valider la livraison. Échéance : avant Tourist Trap. Le délai de déblocage exact reste inconnu."
+            "solution": "Si la conversation avec Peggy est encore en cours, effectue une autre activité puis reviens. Lorsque la demande est disponible, récupère le scooter de Peggy et conduis-le à l'intérieur de l'espace indiqué chez Shirley pour valider la livraison. Échéance : avant Tourist Trap. Le délai de déblocage exact reste inconnu.\nPrécaution : Surveille la seconde demande environ un jour après la première ; termine-la avant Tourist Trap."
           },
           {
             "id": "down-meditate",
@@ -561,7 +565,7 @@ window.LEONIDA_DATA = [
             "availability": "missable",
             "safeTitle": "Équipement unique à récupérer",
             "hint": "Inspecte le coffre du véhicule avant de terminer l'objectif.",
-            "solution": "Inspecte le coffre du véhicule avant sa destruction. La variante est définitivement manquable selon les guides concordants ; elle n’est pas requise pour le 100 %."
+            "solution": "Inspecte le coffre du véhicule avant sa destruction. La variante est définitivement manquable selon les guides concordants ; elle n’est pas requise pour le 100 %.\nPrécaution : Ouvre le coffre avant de détruire le véhicule."
           }
         ]
       },
@@ -809,12 +813,13 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://vifieldguide.com/guides/optional-jobs/",
               "https://gtasixmissions.com/chapter-1-missions/",
-              "https://respawnerz.in/gta-6-chapter-1-optional-missions-guide"
+              "https://respawnerz.in/gta-6-chapter-1-optional-missions-guide",
+              "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi"
             ],
             "confidence": "sourced",
             "availability": "missable",
             "hint": "Si tu reçois une invitation facultative, réponds et donne-lui la priorité. Elle comporte une limite horaire en jeu.",
-            "solution": "Après Day Release, accepte l'appel quand il se présente et rejoins le lieu indiqué avant 16 h, heure du jeu. Deux guides indiquent cette échéance, sans confirmation directe du texte PS5 français."
+            "solution": "Après Day Release, accepte l'appel quand il se présente et rejoins le lieu indiqué avant 16 h, heure du jeu. Deux guides indiquent cette échéance, sans confirmation directe du texte PS5 français.\nPrécaution : Rejoins le marqueur avant 16 h en jeu selon le guide."
           },
           {
             "id": "ch1-deposit",
@@ -905,12 +910,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Appel après Down to Earth. Priorité avant Clear Skies pour conserver la meilleure option de vente ; disparition de la mission elle-même non établie.",
             "hint": "Traite les quatre zones dès l’appel.",
-            "solution": "Suis les marqueurs et rapporte les colis à un receleur disponible. Aucun effet chiffré sur l’alignement confirmé.",
+            "solution": "Suis les marqueurs et rapporte les colis à un receleur disponible. Aucun effet chiffré sur l’alignement confirmé.\nPrécaution : À faire avant Tourist Trap selon le guide ; privilégie une réalisation immédiate.",
             "sources": [
               "https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough/",
-              "https://www.gtabase.com/gta-6/missions/find-the-lost-drugs"
+              "https://www.gtabase.com/gta-6/missions/find-the-lost-drugs",
+              "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi"
             ],
-            "availability": "temporary"
+            "availability": "missable"
           },
           {
             "id": "ch1-kirk-start",
@@ -1175,13 +1181,14 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Explore la réception.",
             "hint": "Explore la réception.",
-            "solution": "Lis Help Me Help You Help Me à la réception avant le départ. Wizard Wang est suivi dans une fiche distincte.",
+            "solution": "Lis Help Me Help You Help Me à la réception avant le départ. Wizard Wang est suivi dans une fiche distincte.\nPrécaution : Les emplacements ferment, mais les titres peuvent être retrouvés ailleurs.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-2-liste/",
               "https://warppipes.com/fr/gta-6/magazines-books-comics/mag-help-me-help-you-help-me",
               "https://gta6ops.com/collectibles/missable-collectibles/",
               "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
-              "https://www.gta6walk.com/activities/magazines-books-comics/"
+              "https://www.gta6walk.com/activities/magazines-books-comics/",
+              "https://www.gta6walk.com/collectibles/missables/"
             ]
           },
           {
@@ -1207,12 +1214,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte la cuisine commune.",
             "hint": "Inspecte la cuisine commune.",
-            "solution": "Inspecte le réfrigérateur de la cuisine pour Victor Maravilla. La carte des sanitaires est suivie séparément. Ces emplacements ferment au départ, sans bloquer le 100 %.",
+            "solution": "Inspecte le réfrigérateur de la cuisine pour Victor Maravilla. La carte des sanitaires est suivie séparément. Ces emplacements ferment au départ, sans bloquer le 100 %.\nPrécaution : Deux emplacements de cartes au motel deviennent inaccessibles après le chapitre 2 ; aucune autre localisation n'est documentée pour ces cartes.",
             "sources": [
               "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
               "https://www.gta6walk.com/collectibles/missables/",
               "https://gta6ops.com/collectibles/missable-collectibles/"
-            ]
+            ],
+            "availability": "missable"
           },
           {
             "id": "c2-vicki",
@@ -1249,11 +1257,13 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Observe les habitants du parking.",
             "hint": "Observe les habitants du parking.",
-            "solution": "Cherche Wyman près de son véhicule au motel. Aide-le si l'interaction apparaît ; l'échéance exacte de cette rencontre est incertaine.",
+            "solution": "Cherche Wyman près de son véhicule au motel. Aide-le si l'interaction apparaît ; l'échéance exacte de cette rencontre est incertaine.\nPrécaution : Termine cette rencontre avant Checking Out selon le guide.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-2-liste/",
-              "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/"
-            ]
+              "https://completegta6.com/how-to/gta-6-chapter-2-missables-starlet-motel-before-checking-out/",
+              "https://supergamer.gg/app/games/i-52189/grand-theft-auto-vi"
+            ],
+            "availability": "missable"
           },
           {
             "id": "c2-defuse",
@@ -2032,15 +2042,17 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte les objets et l’ordinateur dans la chambre.",
             "hint": "Inspecte les objets et l’ordinateur dans la chambre.",
-            "solution": "Sur le portable, sélectionne Muffins, Queen puis 15. Lis le message et utilise le code 92665 au garage indiqué. Termine avant la transition par précaution.",
+            "solution": "Sur le portable, sélectionne Muffins, Queen puis 15. Lis le message et utilise le code 92665 au garage indiqué. Termine avant la transition par précaution.\nPrécaution : Récupère le véhicule avant The Cartel Heist ; le garage ne serait plus accessible ensuite.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-laptop-password-aunties-place-la-perle/",
               "https://www.gamesradar.com/games/grand-theft-auto/gta-6-growler-pink-porsche/",
               "https://game-checklists.com/gta6/guides/missables/",
               "https://gta6ops.com/collectibles/missable-collectibles/",
               "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
-              "https://gtascoop.com/guides/gta-6-missables/"
-            ]
+              "https://gtascoop.com/guides/gta-6-missables/",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
+            ],
+            "availability": "missable"
           },
           {
             "id": "c3-dealer-choice",
@@ -2281,7 +2293,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Dès que l'icône de sablier apparaît, donne la priorité à cette course.",
             "hint": "Dès que l'icône de sablier apparaît, donne la priorité à cette course.",
-            "solution": "Avec Jason, attends le message après Bumper to Bumper (plusieurs jours en jeu). Réponds dès le sablier. La durée exacte et l’effet d’alignement ne sont pas établis.",
+            "solution": "Avec Jason, attends le message après Bumper to Bumper (plusieurs jours en jeu). Réponds dès le sablier. La durée exacte et l’effet d’alignement ne sont pas établis.\nPrécaution : Accepte dès apparition du sablier ; durée exacte inconnue.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
@@ -2290,7 +2302,8 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
               "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
               "https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/",
-              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables"
+              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
+              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
             ],
             "availability": "missable"
           },
@@ -2356,14 +2369,15 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Inspecte les objets accessibles avant de terminer.",
             "hint": "Inspecte les objets accessibles avant de terminer.",
-            "solution": "Ouvre le coffre d’entraînement facultatif avant de terminer la mission. Plusieurs guides signalent la variante Gil’s Kalinga .50 ; sa disponibilité ultérieure reste à vérifier.",
+            "solution": "Ouvre le coffre d’entraînement facultatif avant de terminer la mission. Plusieurs guides signalent la variante Gil’s Kalinga .50 ; sa disponibilité ultérieure reste à vérifier.\nPrécaution : Inspecte le coffre d'entraînement pendant Safe Word avant de quitter la mission.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://game-checklists.com/gta6/guides/missables/",
               "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
               "https://www.vicecitytracker.com/unique-weapons",
               "https://gta6gang.com/guides/gta6-missables.html"
-            ]
+            ],
+            "availability": "missable"
           },
           {
             "id": "c3-monty",
@@ -2372,14 +2386,15 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Inspecte le sol dans la pièce des photos avant de partir.",
             "hint": "Inspecte le sol dans la pièce des photos avant de partir.",
-            "solution": "Les deux options permettent de terminer la mission ; aucun effet durable sur le profil n’est établi par le guide.",
+            "solution": "Les deux options permettent de terminer la mission ; aucun effet durable sur le profil n’est établi par le guide.\nPrécaution : Récupère l'objet pendant The Missing Link avant de terminer la mission.",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-soluce-mission-the-missing-link/",
               "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-3-liste/",
               "https://gta6ops.com/collectibles/missable-collectibles/",
               "https://www.vicecitytracker.com/unique-weapons",
               "https://gta6wiki.eu/guides/gta-6-unique-weapon-locations/",
-              "https://whofinished.com/en/guides/gta-6-choices"
+              "https://whofinished.com/en/guides/gta-6-choices",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/"
             ],
             "availability": "missable"
           },
@@ -3055,7 +3070,7 @@ window.LEONIDA_DATA = [
             "title": "Bad Driver! — rencontre facultative",
             "detail": "Réponds à la demande rapidement, avant Power Play.",
             "hint": "Réponds à la demande rapidement, avant Power Play.",
-            "solution": "Disponible après Party Hard, à terminer avant Power Play. Les deux personnages peuvent participer. Aucun effet chiffré sur l’alignement confirmé.",
+            "solution": "Disponible après Party Hard, à terminer avant Power Play. Les deux personnages peuvent participer. Aucun effet chiffré sur l’alignement confirmé.\nPrécaution : Termine avant Power Play par prudence.",
             "kind": "urgent",
             "sources": [
               "https://gtaguide.fr/articles/gta-6-contenus-ratables-missions-a-ne-pas-manquer/",
@@ -3063,7 +3078,8 @@ window.LEONIDA_DATA = [
               "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
               "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
               "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
-              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables"
+              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
+              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
             ],
             "confidence": "crosschecked",
             "availability": "missable"
@@ -3178,7 +3194,7 @@ window.LEONIDA_DATA = [
             "title": "This is a Free Call From… — invitation à durée limitée",
             "detail": "Avec Lucia, donne la priorité au sablier dès son apparition.",
             "hint": "Avec Lucia, donne la priorité au sablier dès son apparition.",
-            "solution": "Avec Lucia, circule près de Hamlet après Lawyer Up et réponds dès le sablier. Une apparition plus précoce est rapportée par d’autres guides ; durée exacte inconnue.",
+            "solution": "Avec Lucia, circule près de Hamlet après Lawyer Up et réponds dès le sablier. Une apparition plus précoce est rapportée par d’autres guides ; durée exacte inconnue.\nPrécaution : Accepte dès apparition du sablier avec Lucia ; durée exacte inconnue.",
             "kind": "urgent",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
@@ -3188,7 +3204,9 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
               "https://gtaexp.com/guides/missions/gta-6-missable-time-sensitive-missions",
               "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
-              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables"
+              "https://xd-deals.co.uk/gta-6/guides/gta-6-missables",
+              "https://www.vice.com/en/article/gta-6-replay-missions-missables/",
+              "https://completegta6.com/how-to/gta-6-side-missions-missable-strangers-freaks/"
             ],
             "confidence": "check",
             "availability": "missable"
@@ -3307,7 +3325,7 @@ window.LEONIDA_DATA = [
             "title": "Pilot Pete — équipement unique",
             "detail": "Inspecte l'arrière du hangar au premier rendez-vous.",
             "hint": "Inspecte l'arrière du hangar au premier rendez-vous.",
-            "solution": "Inspecte le hangar pendant la mission indiquée. La variante est signalée comme manquable par certains guides ; aucune seconde occasion n’est établie.",
+            "solution": "Inspecte le hangar pendant la mission indiquée. La variante est signalée comme manquable par certains guides ; aucune seconde occasion n’est établie.\nPrécaution : Inspecte l'arrière du hangar pendant Passing the Torch.",
             "kind": "unique",
             "sources": [
               "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/",
