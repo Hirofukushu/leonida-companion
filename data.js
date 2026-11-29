@@ -5675,6 +5675,154 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Port Gellhorn"
           }
         ]
+      },
+      {
+        "title": "Découvertes libres — collections et loisirs",
+        "items": [
+          {
+            "id": "post-discovery-street-art",
+            "title": "Street art — Geographies of Trash",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Exploration facultative, sans échéance établie.",
+            "hint": "Consulte les filtres de la carte et les découvertes en jeu.",
+            "solution": "Repère les œuvres murales pendant tes déplacements. Les deux inventaires indiquent 112 œuvres.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/",
+              "https://gta6cut.com/guides/gta-6-collectibles",
+              "https://vicecityplaybook.com/guides/collectibles-and-activities/"
+            ]
+          },
+          {
+            "id": "post-discovery-murals",
+            "title": "Fresques 1010",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Exploration facultative, sans échéance établie.",
+            "hint": "Consulte les filtres de la carte et les découvertes en jeu.",
+            "solution": "Cinq fresques distinctes sont recensées. Observe les bâtiments et utilise la carte si nécessaire.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/",
+              "https://gta6cut.com/guides/gta-6-collectibles",
+              "https://vicecityplaybook.com/guides/collectibles-and-activities/"
+            ]
+          },
+          {
+            "id": "post-discovery-no-flusher",
+            "title": "Tags No Flusher",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Exploration facultative, sans échéance établie.",
+            "hint": "Consulte les filtres de la carte et les découvertes en jeu.",
+            "solution": "Les tags constituent une piste d’exploration distincte. La carte et le guide divergent sur le total ; ne prends pas le nombre de points cartographiés pour un total définitif.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/",
+              "https://vicecityplaybook.com/guides/collectibles-and-activities/",
+              "https://maxwanted.com/gta-6-collectibles/"
+            ]
+          },
+          {
+            "id": "post-discovery-hidden-packages",
+            "title": "Colis cachés",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Exploration facultative, sans échéance établie.",
+            "hint": "Consulte les filtres de la carte et les découvertes en jeu.",
+            "solution": "Explore les recoins et utilise le filtre Hidden Package de la carte. Aucun total définitif retenu.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/"
+            ]
+          },
+          {
+            "id": "post-discovery-loot-boxes",
+            "title": "Conteneurs et caisses cachées",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Exploration facultative, sans échéance établie.",
+            "hint": "Consulte les filtres de la carte et les découvertes en jeu.",
+            "solution": "La carte distingue les caisses jaunes et les conteneurs SCOOP. Explore-les selon tes envies, sans objectif de quantité.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/"
+            ]
+          },
+          {
+            "id": "post-discovery-car-meets",
+            "title": "Rassemblements automobiles",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Exploration facultative, sans échéance établie.",
+            "hint": "Consulte les filtres de la carte et les découvertes en jeu.",
+            "solution": "La carte répertorie des lieux de rassemblement automobile. Les horaires et conditions restent à vérifier.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/"
+            ]
+          },
+          {
+            "id": "post-discovery-fishing-species",
+            "title": "Découvrir les espèces de poissons",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Exploration facultative, sans échéance établie.",
+            "hint": "Consulte les filtres de la carte et les découvertes en jeu.",
+            "solution": "Le guide recense 35 espèces de poissons ; utilise les lieux de pêche cartographiés pour varier tes découvertes.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/",
+              "https://vicecityplaybook.com/guides/collectibles-and-activities/"
+            ]
+          },
+          {
+            "id": "post-discovery-book-swaps",
+            "title": "Échanges de livres",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Exploration facultative, sans échéance établie.",
+            "hint": "Consulte les filtres de la carte et les découvertes en jeu.",
+            "solution": "Sept échanges sont répertoriés. Ils complètent les lectures, sans constituer un objectif de platine obligatoire pour ton carnet.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/",
+              "https://gta6cut.com/guides/gta-6-collectibles",
+              "https://vicecityplaybook.com/guides/collectibles-and-activities/"
+            ]
+          },
+          {
+            "id": "post-discovery-bridge-flights",
+            "title": "Vols sous les ponts",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Exploration facultative, sans échéance établie.",
+            "hint": "Consulte les filtres de la carte et les découvertes en jeu.",
+            "solution": "Les inventaires recensent 202 passages sous les ponts, distincts des sauts et autres figures.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/",
+              "https://vicecityplaybook.com/guides/collectibles-and-activities/"
+            ]
+          },
+          {
+            "id": "post-discovery-knife-flights",
+            "title": "Vols sur la tranche",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Exploration facultative, sans échéance établie.",
+            "hint": "Consulte les filtres de la carte et les découvertes en jeu.",
+            "solution": "Quarante figures sont recensées ; consulte les lieux sur la carte.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/",
+              "https://vicecityplaybook.com/guides/collectibles-and-activities/"
+            ]
+          },
+          {
+            "id": "post-discovery-gym",
+            "title": "Salles de sport",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Exploration facultative, sans échéance établie.",
+            "hint": "Consulte les filtres de la carte et les découvertes en jeu.",
+            "solution": "Explore les salles de sport répertoriées sur la carte. Les effets précis de chaque exercice restent à vérifier.",
+            "sources": [
+              "https://www.gtabase.com/gta-6/map/"
+            ]
+          }
+        ]
       }
     ]
   }
