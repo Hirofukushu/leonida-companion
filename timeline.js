@@ -830,10 +830,10 @@ window.LEONIDA_TIMELINE = {
           "category": "general"
         },
         "c4-shayna": {
-          "mission": "c4-child",
+          "mission": "c4-lawyer",
           "timing": "after",
           "category": "urgent",
-          "reminderUntil": "c4-sunset"
+          "reminderUntil": "c4-heist"
         },
         "c4-shayna-choice": {
           "mission": "c4-child",
