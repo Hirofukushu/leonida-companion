@@ -29,15 +29,16 @@ window.LEONIDA_DATA = [
         "items": [
           {
             "id": "route-gear-up",
-            "title": "Gear Up — Préparer son équipement",
-            "detail": "Mission principale du début du chapitre. Le titre français exact dans les menus PS5 reste à confirmer.",
+            "title": "Aux armes (Gear Up)",
+            "detail": "Jason · Key Lento. Disponible après Partie de pêche (Gone Fishing). Objectif : acheter une arme longue. Récompense : l’équipement choisi.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
-              "https://www.gtabase.com/fr/gta-6/missions/"
+              "https://www.powerpyx.com/gta-6-gear-up-pick-up-another-gun-walkthrough/",
+              "https://whofinished.com/fr/gta-6/missions/gear-up"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "Vérifie ton budget avant de rejoindre le magasin indiqué. Aucun effet sur l’alignement n’est établi par les sources consultées.",
+            "solution": "Rejoins l’armurerie indiquée, parle au vendeur et choisis un équipement adapté à ton budget. Termine ensuite la séquence indiquée par le jeu."
           },
           {
             "id": "route-just-scratch",
