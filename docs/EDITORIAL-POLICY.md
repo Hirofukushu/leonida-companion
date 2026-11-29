@@ -25,3 +25,11 @@ Le nombre de sites ne suffit pas : vérifier les pages, leur date, leur provenan
 
 ## Livraison
 Lots cohérents, tests sur le dernier commit, conservation des sauvegardes, anti-spoiler, traçabilité des décisions. Les tests de code ne certifient pas les faits du jeu. Ne pas attendre la phase 0.5 pour corriger une régression critique.
+
+## Exploration : périmètre et preuves (29 novembre 2026)
+- Rockstar confirme la sortie le 19 novembre et renvoie au guide IGN : https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available
+- Les six régions sont décrites par PlayStation : https://blog.playstation.com/2026/11/18/grand-theft-auto-vi-launches-tomorrow-november-19/
+- Le guide Previously consulté décrit des rencontres uniques et des scènes répétables, sans inventaire officiel exhaustif : https://www.watchpreviously.com/news/gta-6-walkthrough/side-random-events/
+- The Leonida Scene rapporte également la distinction et les limites des conditions de déclenchement : https://www.theleonidascene.com/gta-6-random-encounters-npc-events/ . Ces deux synthèses reprennent des interviews communes : ne pas les compter comme preuves indépendantes.
+- Prioriser les rencontres narratives distinctes ; ne pas promettre un pourcentage de couverture du monde. Les régions non établies ne doivent pas être déduites d'un décor.
+- Les sources antérieures non relues dans ce lot restent à vérifier ; aucune certification globale.
