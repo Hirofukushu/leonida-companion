@@ -235,10 +235,12 @@ window.LEONIDA_DATA = [
               "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
-              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
+              "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm",
+              "https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/"
             ],
             "confidence": "sourced",
-            "hint": "Vérifie les invitations facultatives avant de commencer."
+            "hint": "Vérifie les invitations facultatives avant de commencer.",
+            "solution": "Pour privilégier la relation, choisis les activités à deux lorsqu’elles sont proposées, prends la photo facultative à l’avant du bateau et utilise les mouvements de danse proposés. VGC confirme ces occasions de renforcer le lien."
           },
           {
             "id": "route-swamped",
@@ -722,11 +724,13 @@ window.LEONIDA_DATA = [
               "https://www.supersoluce.com/soluce/gta-vi/les-missions-optionnelles-du-chapitre-1?support=ps5",
               "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-1-toutes-les-missions-dans-lordre/",
               "https://vifieldguide.com/guides/optional-jobs/",
-              "https://respawnerz.in/gta-6-chapter-1-optional-missions-guide"
+              "https://respawnerz.in/gta-6-chapter-1-optional-missions-guide",
+              "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+              "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
             ],
             "confidence": "sourced",
             "hint": "Effectue cette préparation si elle est proposée avant la mission suivante. Le caractère définitivement manquable n'est pas établi par la liste principale consultée.",
-            "solution": "Suis le marqueur de l'épicerie de Key Lento, récupère les provisions et rapporte-les. Termine cette préparation avant Coming Home. Le montant et la liste exacte des articles restent à confirmer."
+            "solution": "Suis le marqueur de l'épicerie de Key Lento, récupère les provisions et rapporte-les. Termine cette préparation avant Coming Home. Le montant et la liste exacte des articles restent à confirmer. Les cinq préparatifs ensemble sont associés à un niveau initial de relation de trois cœurs sur quatre selon GTA6Walk."
           },
           {
             "id": "ch1-flowers",
@@ -737,11 +741,13 @@ window.LEONIDA_DATA = [
               "https://www.supersoluce.com/soluce/gta-vi/les-missions-optionnelles-du-chapitre-1?support=ps5",
               "https://spica.wiki/gta6/fr/guide/chapter-1/",
               "https://gtasixmissions.com/chapter-1-missions/",
-              "https://gta6solutions.com/fr/wiki/soluce/commander-fleurs-lucia/"
+              "https://gta6solutions.com/fr/wiki/soluce/commander-fleurs-lucia/",
+              "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+              "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
             ],
             "confidence": "sourced",
             "hint": "Effectue cette préparation si elle est proposée avant la mission suivante. Le caractère définitivement manquable n'est pas établi par la liste principale consultée.",
-            "solution": "Rends-toi au stand de fleurs signalé sur la carte, dans le sud de Key Lento. Choisis un bouquet ; le marchand organise sa livraison. Les tarifs dépendent du choix. Fais-le avant Coming Home."
+            "solution": "Rends-toi au stand de fleurs signalé sur la carte, dans le sud de Key Lento. Choisis un bouquet ; le marchand organise sa livraison. Les tarifs dépendent du choix. Fais-le avant Coming Home. Les cinq préparatifs ensemble sont associés à un niveau initial de relation de trois cœurs sur quatre selon GTA6Walk."
           },
           {
             "id": "ch1-necklace",
@@ -753,11 +759,13 @@ window.LEONIDA_DATA = [
               "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-1-toutes-les-missions-dans-lordre/",
               "https://sixsourced.com/fr/missions/feng-shui/",
               "https://allgtaworld.com/fr/guides/gta-6-elements-manquables",
-              "https://mygta6map.com/fr/guides/soluce/chapitre-1/coming-home/"
+              "https://mygta6map.com/fr/guides/soluce/chapitre-1/coming-home/",
+              "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+              "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
             ],
             "confidence": "sourced",
             "hint": "Effectue cette préparation si elle est proposée avant la mission suivante. Le caractère définitivement manquable n'est pas établi par la liste principale consultée.",
-            "solution": "La bijouterie The Siren’s Chest est située au sud-ouest de Key Lento. Prévois environ 475 $ : les sources donnent des prix divergents (425 à 475 $). Vérifie le prix affiché en jeu. Achète le cadeau avant Coming Home. Aucun effet précis sur la fin n'est confirmé."
+            "solution": "La bijouterie The Siren’s Chest est située au sud-ouest de Key Lento. Prévois environ 475 $ : les sources donnent des prix divergents (425 à 475 $). Vérifie le prix affiché en jeu. Achète le cadeau avant Coming Home. Aucun effet précis sur la fin n'est confirmé. Les cinq préparatifs ensemble sont associés à un niveau initial de relation de trois cœurs sur quatre selon GTA6Walk."
           },
           {
             "id": "ch1-haircut",
@@ -768,11 +776,13 @@ window.LEONIDA_DATA = [
               "https://www.supersoluce.com/soluce/gta-vi/les-missions-optionnelles-du-chapitre-1?support=ps5",
               "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-soluce-du-chapitre-1-toutes-les-missions-dans-lordre/",
               "https://vifieldguide.com/guides/optional-jobs/",
-              "https://mygta6map.com/fr/guides/soluce/chapitre-1/coming-home/"
+              "https://mygta6map.com/fr/guides/soluce/chapitre-1/coming-home/",
+              "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+              "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
             ],
             "confidence": "sourced",
             "hint": "Effectue cette préparation si elle est proposée avant la mission suivante. Le caractère définitivement manquable n'est pas établi par la liste principale consultée.",
-            "solution": "Rends-toi au salon The Chop lorsque son marqueur facultatif apparaît. Choisis ta coupe avant Coming Home. Aucun style particulier n'est établi comme nécessaire."
+            "solution": "Rends-toi au salon The Chop lorsque son marqueur facultatif apparaît. Choisis ta coupe avant Coming Home. Aucun style particulier n'est établi comme nécessaire. Les cinq préparatifs ensemble sont associés à un niveau initial de relation de trois cœurs sur quatre selon GTA6Walk."
           },
           {
             "id": "ch1-clothes",
@@ -783,11 +793,13 @@ window.LEONIDA_DATA = [
               "https://www.supersoluce.com/soluce/gta-vi/les-missions-optionnelles-du-chapitre-1?support=ps5",
               "https://atlasgta6.com/fr-FR/missions/coming-home",
               "https://grandsix.gg/fr/missions/feng-shui/",
-              "https://missiondex.com/fr/missions-principales/mission-coming-home/"
+              "https://missiondex.com/fr/missions-principales/mission-coming-home/",
+              "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+              "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
             ],
             "confidence": "sourced",
             "hint": "Effectue cette préparation si elle est proposée avant la mission suivante. Le caractère définitivement manquable n'est pas établi par la liste principale consultée.",
-            "solution": "Va au Manatee’s Rest et parle à l'amie de Lucia pour récupérer ses vêtements. Fais cette course avant Coming Home. Les guides orthographient différemment le prénom de cette amie ; le nom exact affiché en jeu reste à confirmer."
+            "solution": "Va au Manatee’s Rest et parle à l'amie de Lucia pour récupérer ses vêtements. Fais cette course avant Coming Home. Les guides orthographient différemment le prénom de cette amie ; le nom exact affiché en jeu reste à confirmer. Les cinq préparatifs ensemble sont associés à un niveau initial de relation de trois cœurs sur quatre selon GTA6Walk."
           },
           {
             "id": "ch1-clockout",
@@ -3009,11 +3021,12 @@ window.LEONIDA_DATA = [
             "title": "It’s A Date! — sortie de couple",
             "detail": "Accepte la sortie si elle apparaît.",
             "hint": "Accepte la sortie si elle apparaît.",
-            "solution": "Le rendez-vous est signalé au Courtyard Bar de Stockyard. Il augmente la relation ; aucune conséquence définitive du refus n'est établie.",
+            "solution": "Après Heavy Lifting, accepte le rendez-vous au Courtyard Bar de Stockyard. Prends un verre ensemble ; danser est facultatif. Le guide indique une amélioration de la relation, sans récompense financière. La classification principale ou facultative diverge.",
             "kind": "relation",
             "sources": [
               "https://gta6walk.com/fr/soluce/soluce-chapitre-4-etapes-courtes/",
-              "https://gtaexplained.com/gta-6-walkthrough-chapter-4/"
+              "https://gtaexplained.com/gta-6-walkthrough-chapter-4/",
+              "https://gta6-help.com/fr/gta-6/missions/its-a-date/"
             ],
             "confidence": "sourced"
           },

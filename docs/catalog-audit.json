@@ -151,9 +151,10 @@
       "status": "targeted-review",
       "sources": [
         "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+        "https://www.videogameschronicle.com/guide/gta-6-day-release-mission-walkthrough/"
       ],
-      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending.",
+      "scope": "Mission title and chapter checked against walkthrough indexes only; prerequisites, rewards, translation, exact order and solution remain pending. VGC confirms optional couple interactions during mission.",
       "finding": "Title or corresponding objective appears in walkthrough indexes; no fixed order inferred."
     },
     {
@@ -351,23 +352,48 @@
     },
     {
       "id": "ch1-groceries",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+        "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
+      ],
+      "scope": "Existence and placement before Coming Home corroborated; individual price and precise effects pending."
     },
     {
       "id": "ch1-flowers",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+        "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
+      ],
+      "scope": "Existence and placement before Coming Home corroborated; individual price and precise effects pending."
     },
     {
       "id": "ch1-necklace",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+        "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
+      ],
+      "scope": "Existence and placement before Coming Home corroborated; individual price and precise effects pending."
     },
     {
       "id": "ch1-haircut",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+        "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
+      ],
+      "scope": "Existence and placement before Coming Home corroborated; individual price and precise effects pending."
     },
     {
       "id": "ch1-clothes",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+        "https://gta6walk.com/fr/guides/romance-rendez-vous-jason-lucia/"
+      ],
+      "scope": "Existence and placement before Coming Home corroborated; individual price and precise effects pending."
     },
     {
       "id": "ch1-clockout",
@@ -1550,7 +1576,11 @@
     },
     {
       "id": "c4-date",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6-help.com/fr/gta-6/missions/its-a-date/"
+      ],
+      "scope": "Date location, prerequisite and relationship reward; classification disputed."
     },
     {
       "id": "c4-fee",
