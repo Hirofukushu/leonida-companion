@@ -834,7 +834,7 @@
     },
     {
       "id": "c2-moses-sales",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 1,
@@ -844,7 +844,13 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/",
+        "https://www.gta6walk.com/walkthrough/moses/"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "After Girls' Trip, registration and sale of untracked vehicles unlocked; second guide cites gameplay footage and PowerPyx."
     },
     {
       "id": "c2-photos",
@@ -894,7 +900,7 @@
     },
     {
       "id": "c2-garage",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 1,
@@ -904,7 +910,13 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gtafieldguide.com/missions/chapter-2/daily-driver/",
+        "https://www.youtube.com/watch?v=pUxlD-8gp94"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "Garage and real estate app after Daily Driver; video index confirms mission, not reward."
     },
     {
       "id": "c2-moses-jobs",
@@ -1613,7 +1625,7 @@
     },
     {
       "id": "c3-cargo",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 3,
@@ -1625,7 +1637,13 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.gta6walk.com/walkthrough/company-property/",
+        "https://www.planetgta6.com/en/guides/company-property/"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "Saved cargo affects later charges; all cargo Professional bonus reported by first source; sources overlap."
     },
     {
       "id": "c3-safe-practice",
@@ -3006,7 +3024,7 @@
     },
     {
       "id": "epilogue-collections",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -3017,7 +3035,13 @@
         "priority": "normal",
         "nextCheck": "Verify alternate locations and permanent availability.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://vicecityplaybook.com/guides/collectibles-and-activities/",
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "Around 3000 database entries reported; official completion subset only; not exhaustive item audit."
     },
     {
       "id": "post-books",
@@ -3086,7 +3110,7 @@
     },
     {
       "id": "post-watches",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -3097,7 +3121,12 @@
         "priority": "normal",
         "nextCheck": "Verify alternate locations and permanent availability.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://vicecityplaybook.com/guides/collectibles-and-activities/"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "34 luxury watches reported from PowerPyx database; individual availability not verified."
     },
     {
       "id": "post-couple",
@@ -3116,7 +3145,7 @@
     },
     {
       "id": "post-water",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -3127,7 +3156,13 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gta6tuto.com/wiki/activities/leisure-activities",
+        "https://heistatlas.com/en/guide/activities/"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "Fishing, kayaking and scuba listed; exact unlocks not verified."
     },
     {
       "id": "post-sports",
@@ -3286,7 +3321,7 @@
     },
     {
       "id": "post-activity-basejump",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 1,
@@ -3296,11 +3331,16 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "25 base jumps listed; no need to complete all for narrative goal."
     },
     {
       "id": "post-activity-flight",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 1,
@@ -3310,7 +3350,12 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/"
+      ],
+      "scope": "Search excerpts inspected 2026-11-29; source dependencies retained; not full certification.",
+      "finding": "202 under-bridge and 40 knife flights listed; exact locations not audited."
     },
     {
       "id": "post-activity-nightlife",
