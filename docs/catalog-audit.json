@@ -3677,6 +3677,146 @@
         "https://gta6.house/guides/gta-6-strangers-and-freaks-missions-guide"
       ],
       "scope": "Quest sequence and availability from indexed guides; placement indicative; no gameplay validation."
+    },
+    {
+      "id": "kenton-check",
+      "status": "targeted-review",
+      "sources": [
+        "https://openleonida.com/guides/gta-vi-strangers-and-freaks/",
+        "https://gta6notebook.com/guides/what-are-all-the-strangers-and-freaks-missions-in-gta-6/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Après les recherches sous-marines, vérifie les messages de Kenton."
+    },
+    {
+      "id": "kenton-finale",
+      "status": "targeted-review",
+      "sources": [
+        "https://openleonida.com/guides/gta-vi-strangers-and-freaks/",
+        "https://gta6notebook.com/guides/what-are-all-the-strangers-and-freaks-missions-in-gta-6/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Une dernière mission est répertoriée au chapitre 3, avec Jason selon OpenLeonida."
+    },
+    {
+      "id": "papa-start",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Cherche l’affiche dans le hall de l’appartement Bayside, puis le rendez-vous à Ocean Beach."
+    },
+    {
+      "id": "papa-trial",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Attends le message de l’équipe après la première rencontre."
+    },
+    {
+      "id": "papa-duo",
+      "status": "targeted-review",
+      "sources": [
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Prévois Jason et Lucia ensemble pour cette étape."
+    },
+    {
+      "id": "papa-stunts",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Poursuis les défis de cascade proposés par le contact."
+    },
+    {
+      "id": "papa-flight",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Après les défis, consulte le rendez-vous à Sundown Airfield."
+    },
+    {
+      "id": "papa-finale",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Attends l’invitation après le rendez-vous précédent."
+    },
+    {
+      "id": "randy-mamba",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Consulte la demande Dale Mamba."
+    },
+    {
+      "id": "randy-thrax",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Consulte la demande Mansion Thrax."
+    },
+    {
+      "id": "randy-delivery",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://openleonida.com/guides/gta-vi-strangers-and-freaks/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Vérifie les demandes restantes avant Delivery Day ; les deux véhicules ne représentent pas nécessairement toute la liste."
+    },
+    {
+      "id": "randy-gift",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Après Delivery Day, vérifie le rendez-vous Collect the Tempesta."
+    },
+    {
+      "id": "yasmani-gold",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://gta6autos.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Steal the Gold Blammer est répertoriée comme facultative et susceptible d’être passée."
+    },
+    {
+      "id": "yasmani-bank",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://gta6autos.com/guides/strangers-and-freaks/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Les Bank Jobs sont répertoriés comme facultatifs et susceptibles d’être passés."
     }
   ]
 }
