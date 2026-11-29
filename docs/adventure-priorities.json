@@ -1,0 +1,43 @@
+{
+  "goal": "Exhaustive narrative adventure, not platinum",
+  "priority": [
+    "unique scenes and invitations",
+    "missable quests",
+    "story choices and relationship",
+    "professional alignment",
+    "optional narrative strands",
+    "exploration and immersion"
+  ],
+  "optional": [
+    "repetitive collections",
+    "official completion",
+    "trophies"
+  ],
+  "gaps": [
+    {
+      "name": "Freddie",
+      "source": "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+      "finding": "Any chapter; initial unmarked encounter, then message after several game days; either protagonist.",
+      "status": "single-source verified; integration pending"
+    },
+    {
+      "name": "Scarlet",
+      "source": "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
+      "finding": "Any chapter; initial reading in Grayson, then invitation; either protagonist.",
+      "status": "single-source verified; integration pending"
+    },
+    {
+      "name": "Dodos Rising",
+      "source": "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/",
+      "finding": "Any chapter; four-part chain; first contact with protesters; either protagonist.",
+      "status": "single-source verified; integration pending"
+    }
+  ],
+  "additionalIndexGaps": [
+    "Kenton follow-up stages",
+    "Papa Audacity individual stages",
+    "Randy individual stages",
+    "Yasmani optional stages"
+  ],
+  "source": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+}

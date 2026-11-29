@@ -246,11 +246,19 @@
     },
     {
       "id": "shirley-rum",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest index membership only; exact trigger and consequences pending."
     },
     {
       "id": "shirley-scoot",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest index membership only; exact trigger and consequences pending."
     },
     {
       "id": "down-meditate",
@@ -317,7 +325,11 @@
     },
     {
       "id": "ch1-cal-fishing",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest index membership only; exact trigger and consequences pending."
     },
     {
       "id": "new-scan",
@@ -1206,15 +1218,27 @@
     },
     {
       "id": "c3-atm",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest index membership only; exact trigger and consequences pending."
     },
     {
       "id": "c3-payday",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest index membership only; exact trigger and consequences pending."
     },
     {
       "id": "c3-van",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest index membership only; exact trigger and consequences pending."
     },
     {
       "id": "c3-tyrone1",
@@ -1546,7 +1570,11 @@
     },
     {
       "id": "c4-eddie",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest index membership only; exact trigger and consequences pending."
     },
     {
       "id": "c4-nate-choice",
@@ -1570,7 +1598,11 @@
     },
     {
       "id": "c4-shayna",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+      ],
+      "scope": "Quest index membership only; exact trigger and consequences pending."
     },
     {
       "id": "c4-shayna-choice",
