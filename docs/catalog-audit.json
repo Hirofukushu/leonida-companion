@@ -4045,6 +4045,89 @@
       ],
       "scope": "Search excerpts retrieved 2026-11-29; source independence not established; display chapter not unlock; no gameplay test.",
       "finding": "Un inventaire décrit une suite d’indices et une apparition ; conditions exactes à confirmer."
+    },
+    {
+      "id": "enc-sal",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ],
+      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
+      "finding": "Aide Sal, puis surveille une nouvelle rencontre près du Red Raccoon Diner."
+    },
+    {
+      "id": "enc-beefslap",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://neoncoast.org/random-events",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ],
+      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
+      "finding": "Propose un trajet et suis les invitations du personnage."
+    },
+    {
+      "id": "enc-iguana",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://neoncoast.org/random-events",
+        "https://www.gtabase.com/gta-6/map/?feature=random-event"
+      ],
+      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
+      "finding": "Écoute les organisateurs avant de choisir de participer."
+    },
+    {
+      "id": "enc-bear-protest",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://www.gtabase.com/gta-6/map/?feature=random-event",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ],
+      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
+      "finding": "Parle au conducteur et décide de la suite."
+    },
+    {
+      "id": "enc-cat-raid",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ],
+      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
+      "finding": "Attends la fin de l'intervention avant de parler au propriétaire."
+    },
+    {
+      "id": "enc-paleo",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://www.gtabase.com/gta-6/map/?feature=random-event"
+      ],
+      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
+      "finding": "Écoute le personnage et accepte la course si elle est proposée."
+    },
+    {
+      "id": "enc-tourist-bear",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://www.gtabase.com/gta-6/map/?feature=random-event"
+      ],
+      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
+      "finding": "Aide le touriste si la scène apparaît ; plusieurs emplacements sont rapportés."
+    },
+    {
+      "id": "enc-sahara-delivery",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ],
+      "scope": "Search excerpts read 2026-11-29; multiple publishers, independence not established. Chapter 6 is conservative display placement, not an unlock claim. Region disagreements retained.",
+      "finding": "Propose ton aide et suis les indications de livraison."
     }
   ]
 }
