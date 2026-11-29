@@ -2436,9 +2436,10 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Consulte les demandes de Randy.",
             "hint": "Consulte les demandes de Randy.",
-            "solution": "La série de véhicules est répertoriée au chapitre 3 et peut se poursuivre après l'histoire.",
+            "solution": "15 véhicules supplémentaires après le Zorrusso de l’histoire (16 en le comptant). Consulte la liste en jeu ; les missions Mamba et Thrax sont distinctes.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.gta6walk.com/side-missions/randys-wish-list/",
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
             ]
           },
           {
@@ -2709,15 +2710,16 @@ window.LEONIDA_DATA = [
           {
             "id": "c3-atm",
             "title": "Yasmani — ATM Jobs",
-            "kind": "general",
+            "kind": "urgent",
             "confidence": "sourced",
-            "detail": "Surveille les nouvelles demandes après la série initiale.",
-            "hint": "Surveille les nouvelles demandes après la série initiale.",
-            "solution": "Activité récurrente répertoriée par PowerPyx. Certaines offres individuelles ont une échéance ; le guide PC Gamer mentionne 24 heures pour les trois premières offres ATM.",
+            "detail": "Offre limitée à une journée en jeu ; la manquer ne bloque pas la suite.",
+            "hint": "Priorité dès réception de l’invitation.",
+            "solution": "Après les bijoux et Credit Check, attends le contact. Les trois offres initiales expirent après une journée en jeu ; les missions suivantes restent accessibles.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/"
-            ]
+              "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/",
+              "https://www.gtabase.com/gta-6/strangers/yasmanis-atm-jobs"
+            ],
+            "availability": "missable"
           },
           {
             "id": "c3-payday",
@@ -2928,6 +2930,32 @@ window.LEONIDA_DATA = [
             "solution": "Bank Jobs — étapes susceptibles d’être passées selon PowerPyx.",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions"
+            ]
+          },
+          {
+            "id": "randy-delivery",
+            "title": "Randy — rendez-vous de livraison",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "Delivery Day : termine la liste complète et les deux missions de véhicules. Randy contacte ensuite le duo dans la journée selon PowerPyx.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-delivery-day-meet-randy-walkthrough/",
+              "https://www.gta6walk.com/side-missions/randys-wish-list/"
+            ]
+          },
+          {
+            "id": "randy-gift",
+            "title": "Randy — récupérer le cadeau",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "Collect the Tempesta — récompense après la livraison.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/"
             ]
           }
         ]
@@ -3751,38 +3779,6 @@ window.LEONIDA_DATA = [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
             ],
             "confidence": "sourced"
-          }
-        ]
-      },
-      {
-        "title": "Suites narratives — repères indicatifs",
-        "items": [
-          {
-            "id": "randy-delivery",
-            "title": "Randy — rendez-vous de livraison",
-            "kind": "general",
-            "confidence": "sourced",
-            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
-            "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Delivery Day — vérifie la liste complète de Randy. Les guides divergent sur le nombre de véhicules.",
-            "sources": [
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
-              "https://alcasthq.com/gta-6-strangers-and-freaks/",
-              "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
-            ]
-          },
-          {
-            "id": "randy-gift",
-            "title": "Randy — récupérer le cadeau",
-            "kind": "general",
-            "confidence": "sourced",
-            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
-            "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Collect the Tempesta — récompense après la livraison.",
-            "sources": [
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
-              "https://alcasthq.com/gta-6-strangers-and-freaks/"
-            ]
           }
         ]
       }
