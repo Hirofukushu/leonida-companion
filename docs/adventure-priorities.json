@@ -18,7 +18,7 @@
       "name": "Freddie",
       "source": "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
       "finding": "Initial unmarked encounter in North Leonard County; return after invitation several in-game days later. Either protagonist; $10,000 reward reported by PowerPyx.",
-      "status": "existence corroborated; integration pending",
+      "status": "Initial encounter integrated as early exploration suggestion; individual follow-up tracking pending",
       "secondarySource": "https://gta6.house/guides/gta-6-strangers-and-freaks-missions-guide",
       "reviewDate": "2026-11-29"
     },
@@ -26,7 +26,7 @@
       "name": "Scarlet",
       "source": "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
       "finding": "Initial unmarked encounter in Grayson, accept reading; return after message a few in-game days later. Either protagonist; no mission reward.",
-      "status": "existence corroborated; integration pending",
+      "status": "Initial encounter integrated as early exploration suggestion; individual follow-up tracking pending",
       "secondarySource": "https://gta6.house/guides/gta-6-strangers-and-freaks-missions-guide",
       "reviewDate": "2026-11-29"
     },
@@ -34,7 +34,7 @@
       "name": "Dodos Rising",
       "source": "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/",
       "finding": "Four missions; initial contact south of VCIA. Sources disagree on chapter 1 versus chapter 3 availability. First mission supports a nonlethal Professional bonus; no universal alignment effect inferred.",
-      "status": "existence corroborated; integration pending",
+      "status": "Initial encounter integrated as early exploration suggestion; individual follow-up tracking pending",
       "secondarySource": "https://gta6.house/guides/gta-6-strangers-and-freaks-missions-guide",
       "reviewDate": "2026-11-29",
       "chapterConfidence": "disputed"
@@ -52,5 +52,6 @@
     "secondaryIndex": "https://gta6.house/guides/gta-6-strangers-and-freaks-missions-guide",
     "independence": "Editorial independence not established; corroboration is not proof of independent gameplay testing.",
     "integrationRule": "Do not reveal future quest titles or assert earliest chapter when sources disagree."
-  }
+  },
+  "integrationRule": "Early suggestion after route-feng is a conservative UI anchor, not an asserted game unlock; no fixed deadline."
 }

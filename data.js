@@ -661,12 +661,14 @@ window.LEONIDA_DATA = [
             "detail": "Les recherches sous-marines de Kenton peuvent être reprises quand il recontacte Jason plus tard. Inutile de tout terminer avant la transition.",
             "kind": "general",
             "sources": [
-              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
+              "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ],
             "confidence": "sourced",
             "availability": "temporary",
             "hint": "Tu peux poursuivre cette série d'activités ultérieurement.",
-            "solution": "Le guide indique que les marqueurs de Kenton disparaissent temporairement puis reviennent plus tard."
+            "solution": "Le guide indique que les marqueurs de Kenton disparaissent temporairement puis reviennent plus tard.\nLa chaîne comporte deux étapes de plongée et de contact, puis une mission au chapitre 3. Ne considère pas la collecte comme la fin de cette histoire."
           },
           {
             "id": "ch1-cal-fishing",
@@ -926,11 +928,13 @@ window.LEONIDA_DATA = [
             "confidence": "crosschecked",
             "detail": "Quête d'exploration disponible au chapitre 1.",
             "hint": "Cherche une annonce dans un bar de Hamlet, puis appelle le nouveau contact. Rendez-vous de nuit.",
-            "solution": "Lis l'affiche au bar Skeeter’s à Hamlet, appelle Kirk depuis les contacts et rejoins le marqueur près de Pelican River de nuit. Suis son enquête, inspecte les indices et utilise la lampe si nécessaire. La quête se poursuit dans le chapitre suivant ; inutile de la précipiter.",
+            "solution": "Lis l'affiche au bar Skeeter’s à Hamlet, appelle Kirk depuis les contacts et rejoins le marqueur près de Pelican River de nuit. Suis son enquête, inspecte les indices et utilise la lampe si nécessaire. La quête se poursuit dans le chapitre suivant ; inutile de la précipiter.\nCherche les affiches et lance la première rencontre de nuit.",
             "sources": [
               "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/",
               "https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/",
-              "https://www.gta6.fr/guide/soluce-search-for-the-skunk-ape.html"
+              "https://www.gta6.fr/guide/soluce-search-for-the-skunk-ape.html",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -945,6 +949,50 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/",
               "https://www.videogameschronicle.com/guide/gta-6-skunk-ape-questline-walkthrough-all-effigy-locations-and-choices/"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Rencontres spontanées — exploration libre",
+        "items": [
+          {
+            "id": "explore-freddie",
+            "title": "Une rencontre dans le nord de Leonard County",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "À découvrir lors de l’exploration libre, sans échéance établie.",
+            "hint": "Explore la région lorsque le jeu te permet d’y accéder.",
+            "solution": "Explore le domaine de Freddie au nord du lac. Après le premier contact, attends son invitation quelques jours et reviens. Jason ou Lucia.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "explore-scarlet",
+            "title": "Une rencontre à Grayson",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "À découvrir lors de l’exploration libre, sans échéance établie.",
+            "hint": "Explore la région lorsque le jeu te permet d’y accéder.",
+            "solution": "Accepte une lecture auprès de Scarlet sur la route principale, puis reviens après son message. Jason ou Lucia.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+            ]
+          },
+          {
+            "id": "explore-dodos",
+            "title": "Une rencontre près de l’aéroport",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "À découvrir lors de l’exploration libre, sans échéance établie.",
+            "hint": "Explore la région lorsque le jeu te permet d’y accéder.",
+            "solution": "Parle aux manifestants au sud de VCIA, accepte de laisser tes coordonnées puis attends le contact. La première mission permet un bonus Professionnel en neutralisant le premier garde sans le tuer. Poursuis les quatre étapes de la chaîne.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
             ]
           }
         ]
@@ -1501,10 +1549,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Surveille les contacts lorsque Jason est disponible.",
             "hint": "Surveille les contacts lorsque Jason est disponible.",
-            "solution": "Cette rencontre est réservée à Jason. Les guides la situent au chapitre 2 ; aucune échéance définitive n'est documentée.",
+            "solution": "Cette rencontre est réservée à Jason. Les guides la situent au chapitre 2 ; aucune échéance définitive n'est documentée.\nLe premier contact se fait avec Jason.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -1526,10 +1575,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Reprends l'enquête déjà commencée si le contact revient.",
             "hint": "Reprends l'enquête déjà commencée si le contact revient.",
-            "solution": "La dernière mission de Kirk est réservée à Lucia et se déclenche de nuit. Elle est répertoriée comme disponible à partir du chapitre 2.",
+            "solution": "La dernière mission de Kirk est réservée à Lucia et se déclenche de nuit. Elle est répertoriée comme disponible à partir du chapitre 2.\nLa dernière rencontre se joue de nuit avec Lucia.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2231,9 +2281,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Jason, réponds à l'invitation après la première course.",
             "hint": "Avec Jason, réponds à l'invitation après la première course.",
-            "solution": "Deuxième activité de Yago. Surveille les appels suivants : la troisième course est temporaire.",
+            "solution": "Deuxième activité de Yago. Surveille les appels suivants : la troisième course est temporaire.\nCette étape est réservée à Jason.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2418,9 +2470,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Jason, surveille le prochain appel.",
             "hint": "Avec Jason, surveille le prochain appel.",
-            "solution": "Dernière activité de Yago répertoriée au chapitre 3. La course temporaire précédente est une occasion distincte.",
+            "solution": "Dernière activité de Yago répertoriée au chapitre 3. La course temporaire précédente est une occasion distincte.\nCette étape est réservée à Jason.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2473,9 +2527,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Lucia, surveille les invitations de cette série.",
             "hint": "Avec Lucia, surveille les invitations de cette série.",
-            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.",
+            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.\nCette chaîne est réservée à Lucia.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2485,9 +2541,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Lucia, surveille les invitations de cette série.",
             "hint": "Avec Lucia, surveille les invitations de cette série.",
-            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.",
+            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.\nCette chaîne est réservée à Lucia.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2497,9 +2555,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Lucia, surveille les invitations de cette série.",
             "hint": "Avec Lucia, surveille les invitations de cette série.",
-            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.",
+            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.\nCette chaîne est réservée à Lucia.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2509,9 +2569,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Lucia, surveille les invitations de cette série.",
             "hint": "Avec Lucia, surveille les invitations de cette série.",
-            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.",
+            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.\nCette chaîne est réservée à Lucia.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -2521,9 +2583,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Avec Lucia, surveille les invitations de cette série.",
             "hint": "Avec Lucia, surveille les invitations de cette série.",
-            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.",
+            "solution": "PowerPyx répertorie cette étape dans la série d'Andy. Elle peut être poursuivie après l'histoire ; le déclencheur précis n'est pas confirmé ici.\nCette chaîne est réservée à Lucia.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
@@ -3311,12 +3375,14 @@ window.LEONIDA_DATA = [
             "title": "Pilot Pete — Passing the Torch",
             "detail": "Avec Jason, surveille l'appel après cette étape.",
             "hint": "Avec Jason, surveille l'appel après cette étape.",
-            "solution": "Le rendez-vous est situé à Sundown Private Airfield. Explore le hangar avant de poursuivre les objectifs. La série reste généralement disponible après l'histoire selon le sommaire.",
+            "solution": "Le rendez-vous est situé à Sundown Private Airfield. Explore le hangar avant de poursuivre les objectifs. La série reste généralement disponible après l'histoire selon le sommaire.\nCette chaîne est réservée à Jason.",
             "kind": "general",
             "sources": [
               "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/",
               "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ],
             "confidence": "sourced"
           },
@@ -3342,11 +3408,13 @@ window.LEONIDA_DATA = [
             "title": "Pilot Pete — Backseat Pilot",
             "detail": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
             "hint": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
-            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.",
+            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.\nCette chaîne est réservée à Jason.",
             "kind": "general",
             "sources": [
               "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ],
             "confidence": "sourced"
           },
@@ -3355,11 +3423,13 @@ window.LEONIDA_DATA = [
             "title": "Pilot Pete — Pete’s Deliveries: Southpoint Airfield",
             "detail": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
             "hint": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
-            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.",
+            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.\nCette chaîne est réservée à Jason.",
             "kind": "general",
             "sources": [
               "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ],
             "confidence": "sourced"
           },
@@ -3368,11 +3438,13 @@ window.LEONIDA_DATA = [
             "title": "Pilot Pete — Pete’s Deliveries: Avery Allen & Co.",
             "detail": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
             "hint": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
-            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.",
+            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.\nCette chaîne est réservée à Jason.",
             "kind": "general",
             "sources": [
               "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ],
             "confidence": "sourced"
           },
@@ -3381,11 +3453,13 @@ window.LEONIDA_DATA = [
             "title": "Pilot Pete — Deliver Packages",
             "detail": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
             "hint": "Surveille le message suivant ; respecte le délai affiché pendant l'activité.",
-            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.",
+            "solution": "La série comporte cinq missions, selon le guide français. Les délais de réalisation ne signifient pas nécessairement une perte définitive de la série.\nCette chaîne est réservée à Jason.",
             "kind": "general",
             "sources": [
               "https://mygta6map.com/fr/guides/missions-secondaires/pilot-pete/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ],
             "confidence": "sourced"
           },
@@ -3813,13 +3887,14 @@ window.LEONIDA_DATA = [
             "title": "Reprendre les contacts en attente",
             "detail": "Surveille les appels des personnages rencontrés auparavant.",
             "hint": "Surveille les appels des personnages rencontrés auparavant.",
-            "solution": "Les chaînes nécessaires aux trophées restent accessibles après l’histoire selon PowerPyx ; les activités temporaires sont à distinguer.",
+            "solution": "Les chaînes nécessaires aux trophées restent accessibles après l’histoire selon PowerPyx ; les activités temporaires sont à distinguer.\nLes contacts peuvent attendre plusieurs jours ou semaines en jeu avant de rappeler. Les chaînes non signalées comme manquables restent généralement disponibles après l’histoire.",
             "kind": "general",
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
               "https://www.gtabase.com/fr/gta-6/missions-dinconnus/",
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+              "https://gta6walk.com/guides/strangers-and-freaks/"
             ]
           },
           {
