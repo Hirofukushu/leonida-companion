@@ -1276,6 +1276,41 @@ window.LEONIDA_DATA = [
             ]
           }
         ]
+      },
+      {
+        "title": "Rencontres spontanées — audit élargi",
+        "items": [
+          {
+            "id": "enc-rusty-drunk",
+            "title": "Une sortie de bar agitée",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Leonida Keys — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Rusty Anchor",
+            "solution": "Un client demande de l'aide pour rentrer.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Leonida Keys"
+          },
+          {
+            "id": "enc-cigarette-trick",
+            "title": "Un passant demande une cigarette",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Leonida Keys — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Bars de Key Lento",
+            "solution": "Une interaction facultative est rapportée à plusieurs endroits.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Leonida Keys"
+          }
+        ]
       }
     ]
   },
@@ -1986,6 +2021,86 @@ window.LEONIDA_DATA = [
               "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
             ],
             "confidence": "check"
+          }
+        ]
+      },
+      {
+        "title": "Rencontres spontanées — audit élargi",
+        "items": [
+          {
+            "id": "enc-kolt-ambush",
+            "title": "Une riposte sur la route",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Après Slam Dunk",
+            "solution": "Une embuscade peut survenir après le déblocage des opérations adverses.",
+            "sources": [
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+              "https://www.districtvi.games/fr/map/c/random-events"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Port Gellhorn"
+          },
+          {
+            "id": "enc-atv-rally",
+            "title": "Un défi de pilotage",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Près des rampes de quads",
+            "solution": "Un défi facultatif avec mise de 500 $ est rapporté.",
+            "sources": [
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+              "https://www.districtvi.games/fr/map/c/random-events"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Port Gellhorn"
+          },
+          {
+            "id": "enc-caleb-tractor",
+            "title": "Un conducteur de tracteur",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Routes rurales",
+            "solution": "Caleb demande un trajet ; écoute ses indications.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Port Gellhorn"
+          },
+          {
+            "id": "enc-harper-dog",
+            "title": "Une passagère demande de l'aide",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Garage Kolts",
+            "solution": "Harper demande de l'aide pour retrouver son chien.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Port Gellhorn"
+          },
+          {
+            "id": "enc-farm-wife",
+            "title": "Un appel à l'aide à la ferme",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Routes rurales",
+            "solution": "Une femme sollicite ton aide ; suis les choix affichés.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Port Gellhorn"
           }
         ]
       }
@@ -3321,6 +3436,101 @@ window.LEONIDA_DATA = [
               "https://gta6ops.com/guides/random-encounters/",
               "https://gtascoop.com/guides/gta-6-random-encounters/"
             ]
+          }
+        ]
+      },
+      {
+        "title": "Rencontres spontanées — audit élargi",
+        "items": [
+          {
+            "id": "enc-beach-grappler",
+            "title": "Un défi sur la promenade",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Vice Beach",
+            "solution": "Un défi de lutte est rapporté, avec une récompense de 1 000 $.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Vice City"
+          },
+          {
+            "id": "enc-bikini-robbery",
+            "title": "Une intervention dans un commerce",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Prêteur sur gages",
+            "solution": "Deux personnes ont besoin d'aide pour sortir.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Vice City"
+          },
+          {
+            "id": "enc-sewer-voice",
+            "title": "Une voix sous la rue",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Bouches d'égout",
+            "solution": "Une conversation peut se poursuivre à un autre endroit.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Vice City"
+          },
+          {
+            "id": "enc-ai-ceo",
+            "title": "Un passant dans le parc",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Vice Beach, de nuit",
+            "solution": "Un ancien dirigeant parle de sa vie ; aucune récompense établie.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ],
+            "encounterType": "ambient",
+            "encounterRegion": "Vice City"
+          },
+          {
+            "id": "enc-jackson",
+            "title": "Une proposition après un entraînement",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Griffin Shooting Range",
+            "solution": "Trois médailles d'or dans une épreuve sont rapportées comme condition.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://gta6ops.com/guides/random-encounters/"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Vice City"
+          },
+          {
+            "id": "enc-kitty-tail",
+            "title": "Une voiture de police à suivre",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Vice City — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Crosstown, après Here, Kitty Kitty",
+            "solution": "Une autre manière de découvrir un laboratoire est rapportée.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Vice City"
           }
         ]
       }
@@ -5299,6 +5509,86 @@ window.LEONIDA_DATA = [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://www.gtabase.com/gta-6/map/?feature=random-event"
             ]
+          }
+        ]
+      },
+      {
+        "title": "Rencontres spontanées — audit élargi",
+        "items": [
+          {
+            "id": "enc-prepper",
+            "title": "Un abri inhabituel",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Ambrosia — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Zone rurale",
+            "solution": "Un occupant propose des défis facultatifs.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Ambrosia"
+          },
+          {
+            "id": "enc-barn",
+            "title": "Des appels depuis une grange",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Ambrosia — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Zone rurale",
+            "solution": "Une personne retenue demande de l'aide.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Ambrosia"
+          },
+          {
+            "id": "enc-ghost-road",
+            "title": "Une route nocturne étrange",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Mount Kalaga — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Sassafrass Road",
+            "solution": "Une apparition est rapportée ; conditions précises incertaines.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Mount Kalaga"
+          },
+          {
+            "id": "enc-self-driving",
+            "title": "Un véhicule au comportement étrange",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Mount Kalaga — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Plusieurs régions possibles",
+            "solution": "Le système antivol peut prendre le contrôle du véhicule.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Mount Kalaga"
+          },
+          {
+            "id": "enc-atm-request",
+            "title": "Une demande près d'un distributeur",
+            "kind": "general",
+            "confidence": "check",
+            "detail": "Port Gellhorn — repère facultatif ; disponibilité exacte non confirmée.",
+            "hint": "Plusieurs régions possibles",
+            "solution": "Une personne demande de l'argent après un retrait.",
+            "sources": [
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+            ],
+            "encounterType": "interactive",
+            "encounterRegion": "Port Gellhorn"
           }
         ]
       }
