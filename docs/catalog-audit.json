@@ -3819,6 +3819,106 @@
       ],
       "scope": "Retrieved guide evidence; exact unlock and gameplay unverified.",
       "finding": "Bank Jobs — étapes susceptibles d’être passées selon PowerPyx."
+    },
+    {
+      "id": "enc-alan",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=random-event",
+        "https://games.gg/fr/grand-theft-auto-vi/guides/grand-theft-auto-6-alans-request-comment-trouver-janet-la-femme-dalan/",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ],
+      "scope": "Published pages retrieved 2026-11-29; source independence not established for aggregated guides. Chapter is display anchor, not unlock. No gameplay validation.",
+      "finding": "Accepte de conduire Alan à La Medusa, puis suis les indices vers Dolphin Dr. Termine la conversation avec Alan."
+    },
+    {
+      "id": "enc-whale",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=random-event",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ],
+      "scope": "Published pages retrieved 2026-11-29; source independence not established for aggregated guides. Chapter is display anchor, not unlock. No gameplay validation.",
+      "finding": "Si les trois personnes t’interpellent, prends leur photo."
+    },
+    {
+      "id": "enc-scooter",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=random-event",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ],
+      "scope": "Published pages retrieved 2026-11-29; source independence not established for aggregated guides. Chapter is display anchor, not unlock. No gameplay validation.",
+      "finding": "Si une personne se fait dérober son portefeuille, aide-la si possible. Le lieu précis varie selon les guides."
+    },
+    {
+      "id": "enc-tiger",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=random-event",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ],
+      "scope": "Published pages retrieved 2026-11-29; source independence not established for aggregated guides. Chapter is display anchor, not unlock. No gameplay validation.",
+      "finding": "Tu peux aider à dégager le véhicule. Évite d’ouvrir les portes arrière si tu souhaites éviter une confrontation."
+    },
+    {
+      "id": "enc-merman",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/?feature=random-event",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ],
+      "scope": "Published pages retrieved 2026-11-29; source independence not established for aggregated guides. Chapter is display anchor, not unlock. No gameplay validation.",
+      "finding": "Interagis avec le personnage si tu le rencontres. L’emplacement précis et la récompense divergent."
+    },
+    {
+      "id": "enc-hunters",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta-top.com/en/gta-6/random-events",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ],
+      "scope": "Published pages retrieved 2026-11-29; source independence not established for aggregated guides. Chapter is display anchor, not unlock. No gameplay validation.",
+      "finding": "Aide à transporter le blessé jusqu’à l’hôpital. Les guides divergent sur le point de départ exact."
+    },
+    {
+      "id": "enc-dumpster",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta-top.com/en/gta-6/random-events",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ],
+      "scope": "Published pages retrieved 2026-11-29; source independence not established for aggregated guides. Chapter is display anchor, not unlock. No gameplay validation.",
+      "finding": "Si le personnage demande des médicaments, tu peux lui en donner et poursuivre le dialogue. Une suite est possible."
+    },
+    {
+      "id": "enc-fox",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta-top.com/en/gta-6/random-events",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ],
+      "scope": "Published pages retrieved 2026-11-29; source independence not established for aggregated guides. Chapter is display anchor, not unlock. No gameplay validation.",
+      "finding": "Si la rencontre apparaît, tu peux choisir d’intervenir ou non. Les conditions exactes et la récompense restent incertaines."
+    },
+    {
+      "id": "enc-neighbors",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ],
+      "scope": "Published pages retrieved 2026-11-29; source independence not established for aggregated guides. Chapter is display anchor, not unlock. No gameplay validation.",
+      "finding": "Marv et Jaylah commentent les événements récents. Dialogue récurrent, pas une mission à terminer."
+    },
+    {
+      "id": "enc-dog",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta-top.com/en/gta-6/random-events",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
+      ],
+      "scope": "Published pages retrieved 2026-11-29; source independence not established for aggregated guides. Chapter is display anchor, not unlock. No gameplay validation.",
+      "finding": "Plusieurs guides rapportent une rencontre après quelques minutes de nage loin des bateaux. Durée et disponibilité non garanties."
     }
   ]
 }
