@@ -214,40 +214,46 @@ window.LEONIDA_DATA = [
           {
             "id": "route-building",
             "title": "Building a Life",
-            "detail": "Mission principale ; intitulé français en jeu à confirmer.",
+            "detail": "Séquence au domicile après Clear Skies. Certains guides la comptent séparément, d’autres non.",
             "kind": "general",
             "sources": [
+              "https://gta.guide/gta-6/guides/walkthrough",
+              "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "La chronologie du compagnon conserve cette étape par compatibilité."
           },
           {
             "id": "route-release",
             "title": "Permission de Sortie (Day Release)",
-            "detail": "Mission principale ; explorer les interactions facultatives avant de partir.",
+            "detail": "Disponible après Down to Earth, sur appel. Peut être réalisée avant ou après Clear Skies.",
             "kind": "general",
             "sources": [
+              "https://gta.guide/gta-6/guides/walkthrough",
+              "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "Vérifie les invitations facultatives avant de commencer."
           },
           {
             "id": "route-swamped",
             "title": "Bourbier (Swamped)",
-            "detail": "Mission principale ; vérifier les invitations facultatives avant d'aller au marqueur.",
+            "detail": "Disponible après Day Release, Clear Skies et Building a Life.",
             "kind": "general",
             "sources": [
+              "https://gta.guide/gta-6/guides/walkthrough",
+              "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "Si le marqueur manque, vérifie les trois étapes précédentes."
           },
           {
             "id": "route-dongone",
@@ -255,12 +261,15 @@ window.LEONIDA_DATA = [
             "detail": "Mission principale après Bourbier : récupérer les objets disponibles dans la caravane et le véhicule.",
             "kind": "general",
             "sources": [
+              "https://solucemode.com/en/missions/chapter-1-walkthrough/",
+              "https://gta6wiki.wiki/wiki/chapter-one-route",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
             "confidence": "sourced",
-            "hint": "Inspecte les éléments accessibles avant de terminer la mission."
+            "hint": "Inspecte les objets accessibles avant de terminer. Un objet unique est signalé par les guides.",
+            "solution": "Vérifie les objets de la caravane et le contenu du véhicule avant sa remise. Consulte les objectifs associés."
           },
           {
             "id": "route-recalibration",
@@ -268,14 +277,16 @@ window.LEONIDA_DATA = [
             "detail": "Mission principale précédant la séquence de transition de chapitre.",
             "kind": "general",
             "sources": [
+              "https://www.vice-atlas.com/briefings/gta6-recalibration-walkthrough/",
+              "https://gta6wiki.eu/missions/recalibration/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/",
               "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/"
             ],
             "confidence": "sourced",
-            "hint": "Avant de rejoindre le marqueur, termine les activités auxquelles tu tiens et conserve une sauvegarde séparée.",
-            "solution": "L'étape démarre au retour au domicile après un appel. Le guide de cette mission et celui de la suivante divergent sur la dernière fenêtre exacte d'exploration : mieux vaut anticiper."
+            "hint": "Par prudence, termine les activités temporaires et crée une sauvegarde séparée avant cette étape.",
+            "solution": "Les guides divergent sur le début exact du verrouillage de l’exploration. Anticipe les préparatifs plutôt que de compter sur une dernière fenêtre."
           },
           {
             "id": "route-tourist",
@@ -283,39 +294,45 @@ window.LEONIDA_DATA = [
             "detail": "POINT DE NON-RETOUR : créer une sauvegarde séparée et terminer les activités facultatives souhaitées AVANT de lancer cette mission.",
             "kind": "urgent",
             "sources": [
+              "https://www.gta6box.com/missions/gta-6-mission-list/",
+              "https://www.vice-atlas.com/briefings/gta6-recalibration-walkthrough/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
               "https://www.gta6.fr/guide/soluce-tourist-trap.html"
             ],
             "confidence": "sourced",
-            "hint": "Vérifie ta sauvegarde et les activités facultatives avant de commencer.",
-            "solution": "Cette mission est explicitement décrite comme un point de non-retour pour le chapitre 1. Les activités de plongée de Kenton, de pêche de Cal et les repaires Kingfishers sont signalées comme accessibles à nouveau plus tard."
+            "hint": "Vérifie la sauvegarde séparée, les activités temporaires et les préparatifs financiers avant de commencer.",
+            "solution": "Les trois dernières missions s’enchaînent sans retour à l’exploration libre avant le chapitre suivant. Les conseils financiers précis restent à confirmer en jeu."
           },
           {
             "id": "route-home",
             "title": "Home Sweet Home",
-            "detail": "Mission principale ; intitulé français exact dans le jeu à confirmer.",
+            "detail": "Mission de Lucia dans la séquence finale du chapitre. S’enchaîne après Tourist Trap.",
             "kind": "general",
             "sources": [
+              "https://gta.guide/gta-6/guides/walkthrough",
+              "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/",
               "https://www.jeuxvideo.com/news/2115487/chapitre-1-gta-6-comment-finir-toutes-les-missions-principales.htm"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "La préparation doit être effectuée avant la transition."
           },
           {
             "id": "route-discharge",
             "title": "Discharge Time",
-            "detail": "Fin du chapitre. Intitulé français exact dans le jeu à confirmer.",
+            "detail": "Dernière mission du chapitre 1, dans la séquence finale sans exploration libre.",
             "kind": "general",
             "sources": [
+              "https://gta.guide/gta-6/guides/walkthrough",
+              "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions",
               "https://www.gtabase.com/fr/gta-6/missions/"
             ],
             "confidence": "sourced",
-            "hint": "Suis le marqueur de la mission et vérifie les objectifs facultatifs associés dans cette fiche."
+            "hint": "Le chapitre suivant commence après cette étape."
           }
         ]
       },
