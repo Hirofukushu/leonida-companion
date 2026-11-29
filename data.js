@@ -3223,7 +3223,7 @@ window.LEONIDA_DATA = [
           {
             "id": "c4-call-nate",
             "title": "Call Nate",
-            "detail": "Consulte ton téléphone avec Lucia.",
+            "detail": "Après Amateur Hour, consulte le téléphone de Lucia. Tu peux appeler ou attendre le contact.",
             "hint": "Consulte ton téléphone avec Lucia.",
             "solution": "Étape courte indiquée au sommaire ; suis le journal.",
             "kind": "general",
@@ -4017,9 +4017,9 @@ window.LEONIDA_DATA = [
           {
             "id": "post-tower",
             "title": "Curiosité au sommet d'une tour",
-            "detail": "Explore les points de vue élevés de Vice City.",
+            "detail": "Explore les points de vue élevés du sud de Vice-Dale County ; le lieu exact reste à confirmer.",
             "hint": "Explore les points de vue élevés de Vice City.",
-            "solution": "Un œuf caché sur une tour de Vice City est signalé par plusieurs guides. Le point d'accès exact n'est pas confirmé dans les extraits consultés.",
+            "solution": "Un guide situe cette scène sur une tour du sud de Vice-Dale County. L'emplacement précis et le point d'accès restent à confirmer.",
             "kind": "collect",
             "confidence": "sourced",
             "sources": [
