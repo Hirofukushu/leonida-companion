@@ -3,7 +3,7 @@ test('startup, navigation and reload preserve a working interface',async({page})
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('./');
  await expect(page.locator('#main')).not.toBeEmpty();
- await expect(page.locator('#app-version')).toHaveText('v0.8.0');
+ await expect(page.locator('#app-version')).toHaveText('v0.9.0');
  await page.locator('.sidebar > nav > button[data-view="chapitres"]').click();
  await expect(page.locator('.sidebar > nav > button[data-view="chapitres"]')).toHaveClass(/active/);
  await expect(page.locator('#main')).not.toBeEmpty();
@@ -115,7 +115,7 @@ test('passive companion supports two-step progression without exposing future mi
  expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('leonida-companion-state-v1')).checked['route-gear-up'])).toBe(true);
  page.on('dialog',d=>d.accept());
  await panel.locator('[data-passive-finish]').click();
- expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('leonida-companion-state-v1')).currentMission['1'])).toBe('route-just-scratch');
+ expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('leonida-companion-state-v1')).currentMission['1'])).toBe('route-lab-fees');
  await expect(panel).toBeVisible();
  expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);
  await panel.locator('[data-passive-toggle]').click();
