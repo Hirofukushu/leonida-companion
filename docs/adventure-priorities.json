@@ -41,10 +41,8 @@
     }
   ],
   "additionalIndexGaps": [
-    "Kenton follow-up stages",
-    "Papa Audacity individual stages",
-    "Randy individual stages",
-    "Yasmani optional stages"
+    "Yasmani other individual offer deadlines",
+    "Unindexed spontaneous encounters"
   ],
   "source": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
   "sourceReview": {
@@ -55,13 +53,22 @@
   },
   "integrationRule": "Early suggestion after route-feng is a conservative UI anchor, not an asserted game unlock; no fixed deadline.",
   "narrativeResume": {
-    "chains": 13,
-    "scope": "Existing catalogue sequences; no new factual claims",
+    "chains": 17,
+    "scope": "Existing and newly indexed catalogue sequences; availability remains indicative",
     "visibility": "Declared chapter and mission, prerequisites, unfinished steps; excludes missable and temporary entries",
     "limitations": [
       "No live game connection",
       "Cross-chapter availability not independently confirmed",
       "Merle conclusion remains in chapter 6 catalogue pending evidence for earlier placement"
+    ]
+  },
+  "expandedSideStories": {
+    "entries": 14,
+    "sourceReview": "PowerPyx, AlcastHQ, GTA Master, GTA 6 Notebook retrieved; guide agreement on mission names, not exact unlocks",
+    "limitations": [
+      "Kenton temporary disappearance",
+      "Yasmani other skippable offers",
+      "No gameplay verification"
     ]
   }
 }

@@ -1618,9 +1618,11 @@
       "id": "c3-randy",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-delivery-day-meet-randy-walkthrough/",
+        "https://www.gta6walk.com/side-missions/randys-wish-list/"
       ],
-      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
+      "scope": "Detailed guide comparison; no gameplay test.",
+      "finding": "15 additional cars, 16 including story Zorrusso; separate Mamba and Thrax missions; Delivery Day chapter 3."
     },
     {
       "id": "c3-nextjob",
@@ -1832,9 +1834,11 @@
       "id": "c3-atm",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/",
+        "https://www.gtabase.com/gta-6/strangers/yasmanis-atm-jobs"
       ],
-      "scope": "Quest index membership only; exact trigger and consequences pending."
+      "scope": "Two detailed walkthroughs agree; no gameplay test.",
+      "finding": "Initial three offers expire after one in-game day; later jobs remain available. Jewelry Jobs and Credit Check required."
     },
     {
       "id": "c3-payday",
@@ -3677,6 +3681,144 @@
         "https://gta6.house/guides/gta-6-strangers-and-freaks-missions-guide"
       ],
       "scope": "Quest sequence and availability from indexed guides; placement indicative; no gameplay validation."
+    },
+    {
+      "id": "kenton-check",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6notebook.com/guides/what-are-all-the-strangers-and-freaks-missions-in-gta-6/"
+      ],
+      "scope": "Retrieved guide evidence; exact unlock and gameplay unverified.",
+      "finding": "Check in with Kenton"
+    },
+    {
+      "id": "kenton-finale",
+      "status": "targeted-review",
+      "sources": [
+        "https://gta6notebook.com/guides/what-are-all-the-strangers-and-freaks-missions-in-gta-6/"
+      ],
+      "scope": "Retrieved guide evidence; exact unlock and gameplay unverified.",
+      "finding": "Maritime Dispute — Jason, chapitre 3 indiqué par le guide."
+    },
+    {
+      "id": "papa-start",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+      ],
+      "scope": "Retrieved guide evidence; exact unlock and gameplay unverified.",
+      "finding": "The Unknown Stuntman — affiche dans le hall Bayside."
+    },
+    {
+      "id": "papa-trial",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/",
+        "https://sweatschool.app/gta-6/gameplay/strangers-and-freaks-overview/"
+      ],
+      "scope": "Retrieved guide evidence; exact unlock and gameplay unverified.",
+      "finding": "Trial by Tire — attends le message de l’équipe. Par prudence conserve le personnage utilisé pour la première rencontre."
+    },
+    {
+      "id": "papa-duo",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+      ],
+      "scope": "Retrieved guide evidence; exact unlock and gameplay unverified.",
+      "finding": "Quit Your Job, Sell Your House — les deux personnages sont nécessaires."
+    },
+    {
+      "id": "papa-stunts",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+      ],
+      "scope": "Retrieved guide evidence; exact unlock and gameplay unverified.",
+      "finding": "AudaCity Stunts — sept défis, selon GTA Master."
+    },
+    {
+      "id": "papa-flight",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+      ],
+      "scope": "Retrieved guide evidence; exact unlock and gameplay unverified.",
+      "finding": "Catching a Whale — rendez-vous à Sundown Airfield."
+    },
+    {
+      "id": "papa-finale",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+      ],
+      "scope": "Retrieved guide evidence; exact unlock and gameplay unverified.",
+      "finding": "The Audacity — invitation à une soirée de lancement."
+    },
+    {
+      "id": "randy-mamba",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Consulte la demande Dale Mamba."
+    },
+    {
+      "id": "randy-thrax",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/"
+      ],
+      "scope": "Two published guide indexes or walkthroughs; exact timing and gameplay not validated.",
+      "finding": "Consulte la demande Mansion Thrax."
+    },
+    {
+      "id": "randy-delivery",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-delivery-day-meet-randy-walkthrough/",
+        "https://www.gta6walk.com/side-missions/randys-wish-list/"
+      ],
+      "scope": "Detailed guide comparison; no gameplay test.",
+      "finding": "15 additional cars, 16 including story Zorrusso; separate Mamba and Thrax missions; Delivery Day chapter 3."
+    },
+    {
+      "id": "randy-gift",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/"
+      ],
+      "scope": "Retrieved guide evidence; exact unlock and gameplay unverified.",
+      "finding": "Collect the Tempesta — récompense après la livraison."
+    },
+    {
+      "id": "yasmani-gold",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions"
+      ],
+      "scope": "Retrieved guide evidence; exact unlock and gameplay unverified.",
+      "finding": "Steal the Gold Blammer — étape susceptible d’être passée selon PowerPyx ; privilégie-la si elle apparaît."
+    },
+    {
+      "id": "yasmani-bank",
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions"
+      ],
+      "scope": "Retrieved guide evidence; exact unlock and gameplay unverified.",
+      "finding": "Bank Jobs — étapes susceptibles d’être passées selon PowerPyx."
     }
   ]
 }

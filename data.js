@@ -1090,6 +1090,23 @@ window.LEONIDA_DATA = [
             ]
           }
         ]
+      },
+      {
+        "title": "Suites narratives — repères indicatifs",
+        "items": [
+          {
+            "id": "kenton-check",
+            "title": "Kenton — reprendre contact",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "Check in with Kenton",
+            "sources": [
+              "https://gta6notebook.com/guides/what-are-all-the-strangers-and-freaks-missions-in-gta-6/"
+            ]
+          }
+        ]
       }
     ]
   },
@@ -2419,9 +2436,10 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Consulte les demandes de Randy.",
             "hint": "Consulte les demandes de Randy.",
-            "solution": "La série de véhicules est répertoriée au chapitre 3 et peut se poursuivre après l'histoire.",
+            "solution": "15 véhicules supplémentaires après le Zorrusso de l’histoire (16 en le comptant). Consulte la liste en jeu ; les missions Mamba et Thrax sont distinctes.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+              "https://www.gta6walk.com/side-missions/randys-wish-list/",
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
             ]
           },
           {
@@ -2692,15 +2710,16 @@ window.LEONIDA_DATA = [
           {
             "id": "c3-atm",
             "title": "Yasmani — ATM Jobs",
-            "kind": "general",
+            "kind": "urgent",
             "confidence": "sourced",
-            "detail": "Surveille les nouvelles demandes après la série initiale.",
-            "hint": "Surveille les nouvelles demandes après la série initiale.",
-            "solution": "Activité récurrente répertoriée par PowerPyx. Certaines offres individuelles ont une échéance ; le guide PC Gamer mentionne 24 heures pour les trois premières offres ATM.",
+            "detail": "Offre limitée à une journée en jeu ; la manquer ne bloque pas la suite.",
+            "hint": "Priorité dès réception de l’invitation.",
+            "solution": "Après les bijoux et Credit Check, attends le contact. Les trois offres initiales expirent après une journée en jeu ; les missions suivantes restent accessibles.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
-              "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/"
-            ]
+              "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/",
+              "https://www.gtabase.com/gta-6/strangers/yasmanis-atm-jobs"
+            ],
+            "availability": "missable"
           },
           {
             "id": "c3-payday",
@@ -2764,6 +2783,179 @@ window.LEONIDA_DATA = [
             "solution": "Série facultative listée par PowerPyx.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Suites narratives — repères indicatifs",
+        "items": [
+          {
+            "id": "kenton-finale",
+            "title": "Kenton — dernier rendez-vous",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "Maritime Dispute — Jason, chapitre 3 indiqué par le guide.",
+            "sources": [
+              "https://gta6notebook.com/guides/what-are-all-the-strangers-and-freaks-missions-in-gta-6/"
+            ]
+          },
+          {
+            "id": "papa-start",
+            "title": "Une affiche de cascade",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "The Unknown Stuntman — affiche dans le hall Bayside.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+              "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+            ]
+          },
+          {
+            "id": "papa-trial",
+            "title": "Cascade — deuxième rendez-vous",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "Trial by Tire — attends le message de l’équipe. Par prudence conserve le personnage utilisé pour la première rencontre.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+              "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/",
+              "https://sweatschool.app/gta-6/gameplay/strangers-and-freaks-overview/"
+            ]
+          },
+          {
+            "id": "papa-duo",
+            "title": "Cascade — rendez-vous en duo",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "Quit Your Job, Sell Your House — les deux personnages sont nécessaires.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+            ]
+          },
+          {
+            "id": "papa-stunts",
+            "title": "Cascade — série de défis",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "AudaCity Stunts — sept défis, selon GTA Master.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+              "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+            ]
+          },
+          {
+            "id": "papa-flight",
+            "title": "Cascade — nouveau rendez-vous",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "Catching a Whale — rendez-vous à Sundown Airfield.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+              "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+            ]
+          },
+          {
+            "id": "papa-finale",
+            "title": "Cascade — invitation finale",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "The Audacity — invitation à une soirée de lancement.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+              "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+            ]
+          },
+          {
+            "id": "randy-mamba",
+            "title": "Randy — demande de véhicule A",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "Consulte la demande Dale Mamba.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/"
+            ]
+          },
+          {
+            "id": "randy-thrax",
+            "title": "Randy — demande de véhicule B",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "Consulte la demande Mansion Thrax.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/"
+            ]
+          },
+          {
+            "id": "yasmani-gold",
+            "title": "Yasmani — demande facultative supplémentaire",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "Steal the Gold Blammer — étape susceptible d’être passée selon PowerPyx ; privilégie-la si elle apparaît.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions"
+            ]
+          },
+          {
+            "id": "yasmani-bank",
+            "title": "Yasmani — autres demandes facultatives",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "Bank Jobs — étapes susceptibles d’être passées selon PowerPyx.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions"
+            ]
+          },
+          {
+            "id": "randy-delivery",
+            "title": "Randy — rendez-vous de livraison",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "Delivery Day : termine la liste complète et les deux missions de véhicules. Randy contacte ensuite le duo dans la journée selon PowerPyx.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-delivery-day-meet-randy-walkthrough/",
+              "https://www.gta6walk.com/side-missions/randys-wish-list/"
+            ]
+          },
+          {
+            "id": "randy-gift",
+            "title": "Randy — récupérer le cadeau",
+            "kind": "general",
+            "confidence": "sourced",
+            "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
+            "hint": "Consulte les invitations et marqueurs en jeu.",
+            "solution": "Collect the Tempesta — récompense après la livraison.",
+            "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
+              "https://alcasthq.com/gta-6-strangers-and-freaks/"
             ]
           }
         ]
