@@ -1012,7 +1012,7 @@
     },
     {
       "id": "c2-choice",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 1,
@@ -1022,7 +1022,13 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.gta6.fr/guide/soluce-afternoon-delight.html",
+        "https://questcompendium.com/guides/grand-theft-auto-vi/afternoon-delight-checking-out/"
+      ],
+      "finding": "Accepting adds a scene and clothing stop; French guide reports relationship/profile effects, exact profile gain not corroborated.",
+      "scope": "Search excerpts inspected; no full certification."
     },
     {
       "id": "ch2-side",
@@ -3025,7 +3031,7 @@
     },
     {
       "id": "post-wyman",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -3036,7 +3042,13 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.gta-companion.com/guides/hidden-cars",
+        "https://gtaexplained.com/gta-6-rare-cars/"
+      ],
+      "finding": "Ultimate Edition, chapter 2 strand; first garage location disputed.",
+      "scope": "Search excerpts inspected; no full certification."
     },
     {
       "id": "post-penumbra",
@@ -3060,7 +3072,7 @@
     },
     {
       "id": "post-thrax",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 1,
@@ -3070,11 +3082,18 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+        "https://gtasixzone.com/gta-6-rare-cars/",
+        "https://www.gtalab.gg/en/guides/vehicles"
+      ],
+      "finding": "Separate delivery target and keepable variant; No Flusher trail reported.",
+      "scope": "Search excerpts inspected; no full certification."
     },
     {
       "id": "post-ridgway",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 1,
@@ -3084,11 +3103,17 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://openleonida.com/guides/gta-vi-rare-cars-locations/",
+        "https://leonidaplayers.com/guides/gta-6-standout-vehicles-rare-car-locations-list"
+      ],
+      "finding": "Secret bunker/hangar associated with Russo trail; exact access not verified.",
+      "scope": "Search excerpts inspected; no full certification."
     },
     {
       "id": "post-standouts",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -3099,7 +3124,13 @@
         "priority": "normal",
         "nextCheck": "Verify alternate locations and permanent availability.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://allthings.how/gta-6-rare-cars-standout-vehicles-locations/",
+        "https://www.gta-companion.com/guides/hidden-cars"
+      ],
+      "finding": "280 variants reported; separate from base-model scans; individual availability not audited.",
+      "scope": "Search excerpts inspected; no full certification."
     },
     {
       "id": "epilogue-collections",
