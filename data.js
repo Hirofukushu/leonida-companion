@@ -1682,7 +1682,7 @@ window.LEONIDA_DATA = [
             "title": "Équipement à vérifier avant de quitter la pièce",
             "detail": "Inspecte le lit avant de poursuivre.",
             "hint": "Inspecte le lit avant de poursuivre.",
-            "solution": "Inspecte le lit avant de quitter le motel ; variante exacte à confirmer.",
+            "solution": "Lorsque tu reprends le contrôle de Jason, vérifie le fusil sur le lit avant de quitter le motel. La perte définitive de cet équipement n’est pas établie.",
             "kind": "unique",
             "sources": [
               "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
@@ -4245,7 +4245,7 @@ window.LEONIDA_DATA = [
             "title": "Sorties en couple",
             "detail": "Reprends les interactions communes proposées en exploration libre.",
             "hint": "Reprends les interactions communes proposées en exploration libre.",
-            "solution": "Consulte les activités et invitations encore proposées aux deux personnages. Ne suppose pas que les rendez-vous narratifs uniques sont rejouables.",
+            "solution": "Prends régulièrement ton partenaire avec toi dès que le jeu le permet : promenades, trajets et sorties peuvent déclencher des conversations inédites sur leur passé. Ne suppose pas que les rendez-vous narratifs uniques sont rejouables.",
             "kind": "relation",
             "confidence": "sourced",
             "sources": [
