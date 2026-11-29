@@ -1101,9 +1101,8 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
             "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Après les recherches sous-marines, vérifie les messages de Kenton.",
+            "solution": "Check in with Kenton",
             "sources": [
-              "https://openleonida.com/guides/gta-vi-strangers-and-freaks/",
               "https://gta6notebook.com/guides/what-are-all-the-strangers-and-freaks-missions-in-gta-6/"
             ]
           }
@@ -2796,9 +2795,8 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
             "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Une dernière mission est répertoriée au chapitre 3, avec Jason selon OpenLeonida.",
+            "solution": "Maritime Dispute — Jason, chapitre 3 indiqué par le guide.",
             "sources": [
-              "https://openleonida.com/guides/gta-vi-strangers-and-freaks/",
               "https://gta6notebook.com/guides/what-are-all-the-strangers-and-freaks-missions-in-gta-6/"
             ]
           },
@@ -2809,7 +2807,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
             "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Cherche l’affiche dans le hall de l’appartement Bayside, puis le rendez-vous à Ocean Beach.",
+            "solution": "The Unknown Stuntman — affiche dans le hall Bayside.",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
               "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
@@ -2822,10 +2820,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
             "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Attends le message de l’équipe après la première rencontre.",
+            "solution": "Trial by Tire — attends le message de l’équipe. Par prudence conserve le personnage utilisé pour la première rencontre.",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
-              "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+              "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/",
+              "https://sweatschool.app/gta-6/gameplay/strangers-and-freaks-overview/"
             ]
           },
           {
@@ -2835,8 +2834,9 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
             "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Prévois Jason et Lucia ensemble pour cette étape.",
+            "solution": "Quit Your Job, Sell Your House — les deux personnages sont nécessaires.",
             "sources": [
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
               "https://alcasthq.com/gta-6-strangers-and-freaks/",
               "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
             ]
@@ -2848,7 +2848,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
             "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Poursuis les défis de cascade proposés par le contact.",
+            "solution": "AudaCity Stunts — sept défis, selon GTA Master.",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
               "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
@@ -2861,7 +2861,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
             "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Après les défis, consulte le rendez-vous à Sundown Airfield.",
+            "solution": "Catching a Whale — rendez-vous à Sundown Airfield.",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
               "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
@@ -2874,7 +2874,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
             "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Attends l’invitation après le rendez-vous précédent.",
+            "solution": "The Audacity — invitation à une soirée de lancement.",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
               "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
@@ -2913,10 +2913,9 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
             "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Steal the Gold Blammer est répertoriée comme facultative et susceptible d’être passée.",
+            "solution": "Steal the Gold Blammer — étape susceptible d’être passée selon PowerPyx ; privilégie-la si elle apparaît.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
-              "https://gta6autos.com/guides/strangers-and-freaks/"
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions"
             ]
           },
           {
@@ -2926,10 +2925,9 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
             "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Les Bank Jobs sont répertoriés comme facultatifs et susceptibles d’être passés.",
+            "solution": "Bank Jobs — étapes susceptibles d’être passées selon PowerPyx.",
             "sources": [
-              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
-              "https://gta6autos.com/guides/strangers-and-freaks/"
+              "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions"
             ]
           }
         ]
@@ -3766,10 +3764,11 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
             "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Vérifie les demandes restantes avant Delivery Day ; les deux véhicules ne représentent pas nécessairement toute la liste.",
+            "solution": "Delivery Day — vérifie la liste complète de Randy. Les guides divergent sur le nombre de véhicules.",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
-              "https://openleonida.com/guides/gta-vi-strangers-and-freaks/"
+              "https://alcasthq.com/gta-6-strangers-and-freaks/",
+              "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
             ]
           },
           {
@@ -3779,7 +3778,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Repère facultatif ; disponibilité exacte à vérifier.",
             "hint": "Consulte les invitations et marqueurs en jeu.",
-            "solution": "Après Delivery Day, vérifie le rendez-vous Collect the Tempesta.",
+            "solution": "Collect the Tempesta — récompense après la livraison.",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
               "https://alcasthq.com/gta-6-strangers-and-freaks/"
