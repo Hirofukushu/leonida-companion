@@ -688,9 +688,12 @@ window.LEONIDA_DATA = [
             "detail": "Scanner les véhicules rencontrés dès le début permet d'avancer sur l'objectif final. Il ne faut pas scanner tous les véhicules.",
             "kind": "collect",
             "sources": [
-              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap",
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "confidence": "crosschecked"
+            "confidence": "crosschecked",
+            "solution": "Scanne progressivement 200 modèles de véhicules distincts pour le 100 % officiel, y compris bateaux et aéronefs."
           },
           {
             "id": "new-animals",
@@ -698,9 +701,12 @@ window.LEONIDA_DATA = [
             "detail": "Étudier les espèces rencontrées ; la checklist des 100 % ne demande qu'une partie des espèces disponibles.",
             "kind": "collect",
             "sources": [
-              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+              "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap",
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "confidence": "crosschecked"
+            "confidence": "crosschecked",
+            "solution": "Observe 100 espèces ou variantes animales distinctes aux jumelles pour le 100 % officiel ; la chasse n’est pas nécessaire pour ce compteur."
           }
         ]
       },
@@ -4143,7 +4149,7 @@ window.LEONIDA_DATA = [
             "title": "Golf, billard et mini-golf",
             "detail": "Choisis une activité de détente.",
             "hint": "Choisis une activité de détente.",
-            "solution": "Le menu Aide recense trois mini-golfs et deux parcours de golf. Le billard est notamment proposé au Rusty Anchor. Les putts et le billard entraînent le Focus.",
+            "solution": "Pour le 100 % officiel : bats 5 adversaires distincts au billard et joue sur 2 sites de mini-golf. Le golf classique n’est pas un critère distinct.",
             "kind": "general",
             "confidence": "crosschecked",
             "sources": [
@@ -4151,7 +4157,9 @@ window.LEONIDA_DATA = [
               "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
               "https://allthings.how/gta-6-activities-list/",
               "https://allthings.how/gta-6-how-to-level-up-focus/",
-              "https://gtaguide.fr/articles/gta-6-ameliorations-permanentes-sante-focus-endurance-quetes/"
+              "https://gtaguide.fr/articles/gta-6-ameliorations-permanentes-sante-focus-endurance-quetes/",
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ]
           },
           {
@@ -4403,9 +4411,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "confidence": "sourced",
             "sources": [
-              "https://allthings.how/gta-6-activities-list/"
+              "https://allthings.how/gta-6-activities-list/",
+              "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+              "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
             ],
-            "solution": "Consulte Pause > Aide > Exploration > Activités pour les règles et les lieux disponibles."
+            "solution": "Pour le 100 % officiel : gagne 30 courses distinctes et obtiens 10 médailles d’or dans les défis de course."
           }
         ]
       }

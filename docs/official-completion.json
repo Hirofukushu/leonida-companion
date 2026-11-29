@@ -1,0 +1,185 @@
+{
+  "sources": [
+    "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+    "https://www.gtabase.com/articles/gta-6/gta-6-100-completion-guide-interactive-checklist"
+  ],
+  "verified": "2026-11-29",
+  "note": "Reference only; not connected to UI. Weights are for completed requirements; partial weighting not verified.",
+  "requirements": [
+    {
+      "id": "story",
+      "target": 1,
+      "weight": 50
+    },
+    {
+      "id": "optional",
+      "target": 100,
+      "weight": 6
+    },
+    {
+      "id": "gang",
+      "target": 39,
+      "weight": 3
+    },
+    {
+      "id": "bank",
+      "target": 22,
+      "weight": 2
+    },
+    {
+      "id": "payday",
+      "target": 7,
+      "weight": 2
+    },
+    {
+      "id": "smash",
+      "target": 34,
+      "weight": 2
+    },
+    {
+      "id": "stickups",
+      "target": 50,
+      "weight": 2
+    },
+    {
+      "id": "narcotics",
+      "target": 100000,
+      "weight": 2
+    },
+    {
+      "id": "jewelry",
+      "target": 100000,
+      "weight": 2
+    },
+    {
+      "id": "bills",
+      "target": 250000,
+      "weight": 2
+    },
+    {
+      "id": "vaults",
+      "target": 8,
+      "weight": 2
+    },
+    {
+      "id": "vehicleSales",
+      "target": 200000,
+      "weight": 2
+    },
+    {
+      "id": "kenton",
+      "target": 5,
+      "weight": 1
+    },
+    {
+      "id": "cards",
+      "target": 15,
+      "weight": 1
+    },
+    {
+      "id": "locations",
+      "target": 100,
+      "weight": 1
+    },
+    {
+      "id": "diving",
+      "target": 33,
+      "weight": 1
+    },
+    {
+      "id": "books",
+      "target": 30,
+      "weight": 1
+    },
+    {
+      "id": "meditation",
+      "target": 15,
+      "weight": 1
+    },
+    {
+      "id": "flamingos",
+      "target": 100,
+      "weight": 1
+    },
+    {
+      "id": "playlists",
+      "target": 2,
+      "weight": 1
+    },
+    {
+      "id": "styles",
+      "target": 70,
+      "weight": 1
+    },
+    {
+      "id": "races",
+      "target": 30,
+      "weight": 1
+    },
+    {
+      "id": "raceGold",
+      "target": 10,
+      "weight": 1
+    },
+    {
+      "id": "shooting",
+      "target": 42,
+      "weight": 1
+    },
+    {
+      "id": "arcade",
+      "target": 4,
+      "weight": 1
+    },
+    {
+      "id": "pool",
+      "target": 5,
+      "weight": 1
+    },
+    {
+      "id": "minigolf",
+      "target": 2,
+      "weight": 1
+    },
+    {
+      "id": "basket",
+      "target": 90,
+      "weight": 1
+    },
+    {
+      "id": "drones",
+      "target": 42,
+      "weight": 1
+    },
+    {
+      "id": "stunts",
+      "target": 300,
+      "weight": 1
+    },
+    {
+      "id": "challenges",
+      "target": 70,
+      "weight": 1
+    },
+    {
+      "id": "bret",
+      "target": 15,
+      "weight": 1
+    },
+    {
+      "id": "vehicles",
+      "target": 200,
+      "weight": 1
+    },
+    {
+      "id": "equipment",
+      "target": 50,
+      "weight": 1
+    },
+    {
+      "id": "animals",
+      "target": 100,
+      "weight": 1
+    }
+  ]
+}

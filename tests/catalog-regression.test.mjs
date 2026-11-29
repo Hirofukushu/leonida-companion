@@ -18,3 +18,5 @@ test('audited early activity timing',()=>{const l=w.LEONIDA_TIMELINE.links;asser
 test('audited chapter four activity windows',()=>{const l=w.LEONIDA_TIMELINE.chapters['4'].links;assert.equal(l['c4-shayna'].mission,'c4-lawyer');assert.equal(l['felipe'].reminderUntil,'c4-power');assert.equal(all.find(i=>i.id==='c4-shayna').confidence,'check');assert.equal(all.find(i=>i.id==='felipe').availability,'missable')});
 
 test('audit inventory covers every catalogue ID exactly once',()=>{const a=JSON.parse(readFileSync(new URL('../docs/catalog-audit.json',import.meta.url),'utf8'));assert.equal(a.entries.length,all.length);assert.equal(new Set(a.entries.map(e=>e.id)).size,all.length);for(const e of a.entries){assert.ok(ids.has(e.id));if(e.status==='targeted-review')assert.ok(e.sources.length)}});
+
+test('official completion reference has 35 unique requirements and weights total 100',()=>{const q=JSON.parse(readFileSync(new URL('../docs/official-completion.json',import.meta.url),'utf8')).requirements;assert.equal(q.length,35);assert.equal(new Set(q.map(x=>x.id)).size,35);assert.equal(q.reduce((s,x)=>s+x.weight,0),100);assert.equal(q.find(x=>x.id==='story').weight,50)});
