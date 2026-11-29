@@ -1,3 +1,4 @@
+import {readFile} from 'node:fs/promises';
 import {test,expect} from '@playwright/test';
 const key='leonida-companion-state-v1';
 const settings=page=>page.locator('.sidebar > nav > button[data-view="parametres"]');
@@ -34,7 +35,7 @@ test.describe('offline cache',()=>{
  await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller),{timeout:20000}).toBe(true);
  const chromium=browserName==='chromium';
  if(chromium) await context.setOffline(true);else expect((await request.post('/__test/outage/on')).status()).toBe(204);
- try{if(!chromium) expect((await request.get('/?origin-probe=1')).status()).toBe(503);await page.reload();await expect(page.locator('#main')).not.toBeEmpty();await settings(page).click();await expect(page.locator('#text-size')).toHaveValue('large');await expect(page.locator('#app-version')).toHaveText('v0.5.11');}finally{if(chromium) await context.setOffline(false);else expect((await request.post('/__test/outage/off')).status()).toBe(204);}
+ try{if(!chromium) expect((await request.get('/?origin-probe=1')).status()).toBe(503);await page.reload();await expect(page.locator('#main')).not.toBeEmpty();await settings(page).click();await expect(page.locator('#text-size')).toHaveValue('large');await expect(page.locator('#app-version')).toHaveText('v0.6.0');}finally{if(chromium) await context.setOffline(false);else expect((await request.post('/__test/outage/off')).status()).toBe(204);}
  });
 });
 
@@ -243,4 +244,23 @@ test('financial observations validate, persist and support goal removal and undo
  await page.reload();await duoTab(page,'finances');
  await expect(available).toHaveValue('100');await expect(goal).toHaveValue('');
  expect((await storedDuo(page)).finances.goal).toBeNull();
+});
+
+test('full exported backup round trip preserves all personal modules',async({page})=>{
+ await seedGuideStage(page,'route-feng',{'route-feng':true});
+ await duoTab(page,'profils');await page.locator('#profile-jason').selectOption('Professionnel');await page.locator('[data-profile-save="jason"]').click();
+ await duoTab(page,'couple');await page.locator('#relationship-level').selectOption('4');await page.locator('[data-relationship-save]').click();
+ await duoTab(page,'finances');await page.locator('#finance-available').fill('200');await page.locator('#finance-savings').fill('50');await page.locator('[data-finance-save]').click();
+ await page.locator('.sidebar > nav > button[data-view="journal"]').click();await page.locator('[data-journal-new]').click();await page.locator('#journal-title').fill('Audit de test');await page.locator('#journal-body').fill('Données fictives');await page.locator('[data-journal-save]').click();
+ await settings(page).click();await page.locator('#text-size').selectOption('large');
+ const original=await storedDuo(page);
+ const [download]=await Promise.all([page.waitForEvent('download'),page.locator('[data-export]').click()]);
+ const bytes=await readFile(await download.path());const exported=JSON.parse(bytes.toString());
+ expect(exported.format).toBe('leonida-companion');expect(exported.version).toBe(1);
+ for(const k of Object.keys(original))expect(exported[k]).toEqual(original[k]);
+ await page.evaluate(k=>localStorage.removeItem(k),key);await page.reload();await settings(page).click();
+ page.once('dialog',d=>d.accept());await page.locator('#importFile').setInputFiles({name:'roundtrip.json',mimeType:'application/json',buffer:bytes});
+ await expect(page.locator('#text-size')).toHaveValue('large');
+ await page.reload();await settings(page).click();
+ expect(await storedDuo(page)).toEqual(original);
 });
