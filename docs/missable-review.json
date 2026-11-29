@@ -138,6 +138,40 @@
       "sources": [
         "https://www.gta6walk.com/collectibles/missables/"
       ]
+    },
+    {
+      "id": "ch1-clothes",
+      "availability": "missable",
+      "note": "Terminer avant Coming Home.",
+      "sources": [
+        "https://www.gta6walk.com/collectibles/missables/"
+      ]
+    },
+    {
+      "id": "ch1-floor-stash",
+      "availability": "missable",
+      "note": "Récupérer avant Tourist Trap.",
+      "sources": [
+        "https://heistplaybook.com/guides/gta-6-missables/",
+        "https://www.vyceframes.com/en/guides/missables"
+      ]
+    },
+    {
+      "id": "c4-heist-item",
+      "availability": "missable",
+      "note": "Inspecter le sol avant de monter dans le véhicule.",
+      "sources": [
+        "https://gta6ops.com/collectibles/missable-collectibles/"
+      ]
+    },
+    {
+      "id": "down-meditate",
+      "availability": "missable",
+      "note": "Scène unique du chapitre 1 ; utilité pour le trophée discutée dans les guides, sans enjeu pour le 100 %.",
+      "sources": [
+        "https://www.gta6walk.com/collectibles/missables/",
+        "https://gta6.evergamer.com/missables"
+      ]
     }
   ],
   "uncertainty": "Several secondary guides derive from PowerPyx; independent gameplay verification not established."

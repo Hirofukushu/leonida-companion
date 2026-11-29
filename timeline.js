@@ -363,6 +363,18 @@ window.LEONIDA_TIMELINE = {
       "timing": "after",
       "category": "side",
       "placement": "indicative"
+    },
+    "enc-rusty-drunk": {
+      "mission": "route-feng",
+      "timing": "after",
+      "category": "side",
+      "placement": "indicative"
+    },
+    "ch1-floor-stash": {
+      "mission": "route-recalibration",
+      "timing": "after",
+      "category": "urgent",
+      "reminderUntil": "route-tourist"
     }
   },
   "notes": "Les liens définissent le moment pratique d'affichage, pas une preuve de fenêtre d'apparition ou de caractère manquable. Les échéances incertaines sont indiquées dans chaque fiche. Les identifiants des objectifs restent stables. v0.8 : ordre indicatif d'après PowerPyx ; plusieurs missions peuvent être réalisées dans un ordre différent. Seules les fenêtres explicitement étayées produisent un rappel persistant. v0.11 : rappels des cinq préparatifs avant Coming Home ; fenêtre établie par des extraits de guides, non testée en jeu. v0.12 : la sauvegarde préventive est avancée avant Recalibration par prudence ; l'échéance exacte est contradictoire entre deux guides. v0.13 : 22 fiches de missions principales et tâches bancaires intégrées en sous-objectifs. Le décompte varie selon les guides. Les deux activités de récupération sont distinctes. Les enquêtes de Kirk sont rattachées à un repère pratique, sans preuve de déblocage par cette mission.",
@@ -590,6 +602,41 @@ window.LEONIDA_TIMELINE = {
           "mission": "c2-coffee",
           "timing": "later",
           "category": "unique"
+        },
+        "enc-kolt-ambush": {
+          "mission": "c2-slam",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "enc-atv-rally": {
+          "mission": "c2-moved",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "enc-caleb-tractor": {
+          "mission": "c2-moved",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "enc-harper-dog": {
+          "mission": "c2-moved",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "enc-farm-wife": {
+          "mission": "c2-moved",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "c2-free-registration": {
+          "mission": "c2-moses",
+          "timing": "after",
+          "category": "urgent"
         }
       },
       "notes": "Ordre indicatif, tâches intermédiaires regroupées ; certaines étapes se chevauchent. Sources indexées et guides complets, disponibilité incertaine signalée."
@@ -1028,6 +1075,48 @@ window.LEONIDA_TIMELINE = {
           "mission": "c3-welcome",
           "timing": "after",
           "category": "general",
+          "placement": "indicative"
+        },
+        "enc-beach-grappler": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "enc-bikini-robbery": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "enc-sewer-voice": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "enc-ai-ceo": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "enc-jackson": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "enc-kitty-tail": {
+          "mission": "c3-tyrone",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "enc-cigarette-trick": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
           "placement": "indicative"
         }
       },
