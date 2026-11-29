@@ -303,6 +303,42 @@ window.LEONIDA_TIMELINE = {
       "category": "side",
       "placement": "indicative",
       "requires": "ch1-kenton"
+    },
+    "enc-alan": {
+      "mission": "route-feng",
+      "timing": "after",
+      "category": "side",
+      "placement": "indicative"
+    },
+    "enc-whale": {
+      "mission": "route-feng",
+      "timing": "after",
+      "category": "side",
+      "placement": "indicative"
+    },
+    "enc-scooter": {
+      "mission": "route-feng",
+      "timing": "after",
+      "category": "side",
+      "placement": "indicative"
+    },
+    "enc-tiger": {
+      "mission": "route-feng",
+      "timing": "after",
+      "category": "side",
+      "placement": "indicative"
+    },
+    "enc-merman": {
+      "mission": "route-feng",
+      "timing": "after",
+      "category": "side",
+      "placement": "indicative"
+    },
+    "enc-dog": {
+      "mission": "route-feng",
+      "timing": "after",
+      "category": "side",
+      "placement": "indicative"
     }
   },
   "notes": "Les liens définissent le moment pratique d'affichage, pas une preuve de fenêtre d'apparition ou de caractère manquable. Les échéances incertaines sont indiquées dans chaque fiche. Les identifiants des objectifs restent stables. v0.8 : ordre indicatif d'après PowerPyx ; plusieurs missions peuvent être réalisées dans un ordre différent. Seules les fenêtres explicitement étayées produisent un rappel persistant. v0.11 : rappels des cinq préparatifs avant Coming Home ; fenêtre établie par des extraits de guides, non testée en jeu. v0.12 : la sauvegarde préventive est avancée avant Recalibration par prudence ; l'échéance exacte est contradictoire entre deux guides. v0.13 : 22 fiches de missions principales et tâches bancaires intégrées en sous-objectifs. Le décompte varie selon les guides. Les deux activités de récupération sont distinctes. Les enquêtes de Kirk sont rattachées à un repère pratique, sans preuve de déblocage par cette mission.",
@@ -891,6 +927,30 @@ window.LEONIDA_TIMELINE = {
           "category": "side",
           "placement": "indicative",
           "requires": "randy-delivery"
+        },
+        "enc-hunters": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "enc-dumpster": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "enc-fox": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
+        },
+        "enc-neighbors": {
+          "mission": "c3-welcome",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative"
         }
       },
       "notes": "Ordre indicatif selon PowerPyx ; certaines missions simultanées. Les 38 entrées du sommaire sont représentées par des missions ou des sous-objectifs. Les activités ouvertes sans déclencheur précis sont rattachées à titre de repère."
