@@ -4,9 +4,11 @@ test('startup, navigation and reload preserve a working interface',async({page})
  await page.goto('./');
  await expect(page.locator('#main')).not.toBeEmpty();
  await expect(page.locator('#app-version')).toHaveText('v0.5.0');
- await page.locator('button[data-view="chapitres"]').click();
+ await page.locator('nav button[data-view="chapitres"]').click();
+ await expect(page.locator('nav button[data-view="chapitres"]')).toHaveClass(/active/);
  await expect(page.locator('#main')).not.toBeEmpty();
- await page.locator('button[data-view="parametres"]').click();
+ await page.locator('nav button[data-view="parametres"]').click();
+ await expect(page.locator('nav button[data-view="parametres"]')).toHaveClass(/active/);
  await expect(page.locator('#main')).not.toBeEmpty();
  await page.reload();
  await expect(page.locator('#main')).not.toBeEmpty();
