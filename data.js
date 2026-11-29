@@ -1216,7 +1216,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Vérifie les affaires laissées en garantie avant de partir.",
             "hint": "Vérifie les affaires laissées en garantie avant de partir.",
-            "solution": "Règle les 900 $ indiqués dans les guides auprès de Linda pour récupérer le collier si tu l'avais acheté au chapitre 1. Vérifie le montant affiché.",
+            "solution": "Si tu avais acheté le collier au chapitre 1, règle rapidement la note auprès de Linda pour le récupérer. Les guides signalent un montant initial de 900 $ susceptible d’augmenter. Vérifie le montant affiché.",
             "sources": [
               "https://www.powerpyx.com/gta-6-behind-on-payments-walkthrough/",
               "https://metaforge.app/gta-6/gta-6-chapter-2-missables-point-of-no-return"
