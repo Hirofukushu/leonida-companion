@@ -2334,7 +2334,7 @@ window.LEONIDA_DATA = [
             "title": "Raul’s Next Job",
             "kind": "general",
             "confidence": "sourced",
-            "detail": "Surveille le prochain appel.",
+            "detail": "Après Credit Check, poursuis les autres activités en attendant le contact de Raul.",
             "hint": "Surveille le prochain appel.",
             "solution": "Tâche intermédiaire de l'histoire indiquée dans le sommaire de PowerPyx.",
             "sources": [
@@ -2368,9 +2368,9 @@ window.LEONIDA_DATA = [
             "title": "Heist Planning",
             "kind": "general",
             "confidence": "sourced",
-            "detail": "Consulte le nouveau marqueur de préparation.",
+            "detail": "Consulte le suivi des préparatifs dans le journal : cette étape n’a pas de marqueur propre.",
             "hint": "Consulte le nouveau marqueur de préparation.",
-            "solution": "Étape intermédiaire listée par les guides ; suis le journal.",
+            "solution": "Cette fiche suit les préparatifs et se valide automatiquement à leur achèvement ou au lancement de la mission suivante.",
             "sources": [
               "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
               "https://gta6walk.com/walkthrough/errands-chapter-3/"
