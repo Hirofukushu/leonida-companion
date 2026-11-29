@@ -3992,19 +3992,22 @@
       "sources": [
         "https://gta6ops.com/guides/random-encounters/",
         "https://meowdb.com/gta6/activities",
-        "https://leonidex.app/routes/random-events/"
+        "https://leonidex.app/routes/random-events/",
+        "https://gta6map.io/location/random-event"
       ],
-      "scope": "Provisional details; additional references listed, not all independently rechecked in this batch.",
-      "finding": "Un personnage costumé propose une interaction autour de photos. Suis les choix affichés. L’emplacement précis et les effets sur le Focus restent incertains."
+      "scope": "2026-11-29: retrieved source excerpts checked; maps may share data, no independent gameplay confirmation. Confidence remains provisional.",
+      "finding": "Un homme costumé diffuse en direct sur une plage des Shoeless Keys. Des selfies sont possibles ; les effets sur le Focus ne sont pas établis."
     },
     {
       "id": "enc-hunters",
       "status": "targeted-review",
       "sources": [
-        "https://gta6pocket.com/en/random-events/"
+        "https://gta6pocket.com/en/random-events/",
+        "https://www.wikigtavi.com/map/random-events",
+        "https://www.districtvi.games/map/c/random-events"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Transport vers l’hôpital rapporté ; disponibilité non établie."
+      "scope": "2026-11-29: retrieved source excerpts checked; maps may share data, no independent gameplay confirmation. Confidence remains provisional.",
+      "finding": "Un chasseur blessé doit être conduit à l’hôpital. Plusieurs cartes mentionnent une variante du Laird 350 en récompense ; vérifie en jeu."
     },
     {
       "id": "enc-dumpster",
@@ -4242,13 +4245,14 @@
     },
     {
       "id": "enc-rusty-drunk",
-      "status": "pending-review",
+      "status": "targeted-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
-        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://jeffed.studio/guides/gta-6/random-event/"
       ],
-      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
-      "finding": "Un client demande de l'aide pour rentrer."
+      "scope": "2026-11-29: retrieved source excerpts checked; maps may share data, no independent gameplay confirmation. Confidence remains provisional.",
+      "finding": "Un homme demande de l’argent devant le Rusty Anchor. Tu peux lui payer son retour. GTA Scoop précise que la scène provient d’une carte communautaire, sans confirmation indépendante."
     },
     {
       "id": "enc-cigarette-trick",
@@ -4256,30 +4260,36 @@
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
-        "https://gtarocks.com/en/random-events"
+        "https://gtarocks.com/en/random-events",
+        "https://maps.tildrix.dev/en/gta-6/random-events?l=1"
       ],
-      "scope": "2026-11-29: GTA Rocks locates the gang-tip encounter in La Perle, not Keys.",
-      "finding": "Un passant demande une cigarette et peut indiquer une planque. Déclenchement non garanti."
+      "scope": "2026-11-29: retrieved source excerpts checked; maps may share data, no independent gameplay confirmation. Confidence remains provisional.",
+      "finding": "Un passant peut proposer un tour avec une cigarette, notamment à Key Lento. La piste de planque à Vice City pourrait être une rencontre distincte ; ne pas les confondre."
     },
     {
       "id": "enc-kolt-ambush",
-      "status": "pending-review",
+      "status": "targeted-review",
       "sources": [
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
-        "https://www.districtvi.games/fr/map/c/random-events"
+        "https://www.districtvi.games/fr/map/c/random-events",
+        "https://www.gtabase.com/gta-6/map/?feature=random-event",
+        "https://jeffed.studio/guides/gta-6/random-event/",
+        "https://www.districtvi.games/map/c/random-events"
       ],
-      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
-      "finding": "Une embuscade peut survenir après le déblocage des opérations adverses."
+      "scope": "2026-11-29: retrieved source excerpts checked; maps may share data, no independent gameplay confirmation. Confidence remains provisional.",
+      "finding": "Après Slam Dunk et le déblocage des opérations adverses, une riposte routière est signalée. Aucun horaire garanti."
     },
     {
       "id": "enc-atv-rally",
-      "status": "pending-review",
+      "status": "targeted-review",
       "sources": [
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
-        "https://www.districtvi.games/fr/map/c/random-events"
+        "https://www.districtvi.games/fr/map/c/random-events",
+        "https://jeffed.studio/guides/gta-6/random-event/",
+        "https://maps.tildrix.dev/en/gta-6/random-events?l=1"
       ],
-      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
-      "finding": "Un défi facultatif avec mise de 500 $ est rapporté."
+      "scope": "2026-11-29: retrieved source excerpts checked; maps may share data, no independent gameplay confirmation. Confidence remains provisional.",
+      "finding": "Un groupe observe des sauts en quad et propose un défi au-dessus d’un bâtiment. Une mise de 500 $ est rapportée."
     },
     {
       "id": "enc-caleb-tractor",
@@ -4307,33 +4317,36 @@
     },
     {
       "id": "enc-farm-wife",
-      "status": "pending-review",
+      "status": "targeted-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
-        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://www.gtabase.com/gta-6/map/?feature=random-event",
+        "https://www.wikigtavi.com/map/random-events"
       ],
-      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
-      "finding": "Une femme sollicite ton aide ; suis les choix affichés."
+      "scope": "2026-11-29: retrieved source excerpts checked; maps may share data, no independent gameplay confirmation. Confidence remains provisional.",
+      "finding": "Une femme en robe de chambre demande de venir aider son mari blessé dans leur maison. L’issue reste à vérifier."
     },
     {
       "id": "enc-beach-grappler",
-      "status": "pending-review",
+      "status": "targeted-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
-      "finding": "Un défi de lutte est rapporté, avec une récompense de 1 000 $."
+      "scope": "2026-11-29: retrieved source excerpts checked; maps may share data, no independent gameplay confirmation. Confidence remains provisional.",
+      "finding": "Un défi de lutte est signalé à Vice City ; GTA Scoop indique 1 000 $ de récompense. Déclenchement non confirmé."
     },
     {
       "id": "enc-bikini-robbery",
-      "status": "pending-review",
+      "status": "targeted-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
-        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://gtamap.tildrix.dev/fr/gta-6/random-events"
       ],
-      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
-      "finding": "Deux personnes ont besoin d'aide pour sortir."
+      "scope": "2026-11-29: retrieved source excerpts checked; maps may share data, no independent gameplay confirmation. Confidence remains provisional.",
+      "finding": "Deux femmes se retrouvent coincées lors d’un cambriolage du prêteur sur gages. Une possibilité de les aider est rapportée."
     },
     {
       "id": "enc-sewer-voice",
@@ -4347,13 +4360,14 @@
     },
     {
       "id": "enc-ai-ceo",
-      "status": "pending-review",
+      "status": "targeted-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
-        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://maps.tildrix.dev/en/gta-6/random-events?l=1"
       ],
-      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
-      "finding": "Un ancien dirigeant parle de sa vie ; aucune récompense établie."
+      "scope": "2026-11-29: retrieved source excerpts checked; maps may share data, no independent gameplay confirmation. Confidence remains provisional.",
+      "finding": "Un ancien dirigeant est signalé parmi les rencontres, possiblement de nuit. Aucun lieu précis ni récompense confirmés."
     },
     {
       "id": "enc-jackson",
@@ -4367,13 +4381,13 @@
     },
     {
       "id": "enc-kitty-tail",
-      "status": "pending-review",
+      "status": "targeted-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
         "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
       ],
-      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
-      "finding": "Une autre manière de découvrir un laboratoire est rapportée."
+      "scope": "2026-11-29: retrieved source excerpts checked; maps may share data, no independent gameplay confirmation. Confidence remains provisional.",
+      "finding": "Suivre un véhicule de police peut conduire à un laboratoire Kitty Litter ; GTA Scoop rapporte 2 000 $. Ne considère pas cette piste comme obligatoire."
     },
     {
       "id": "enc-prepper",
@@ -4419,13 +4433,15 @@
     },
     {
       "id": "enc-atm-request",
-      "status": "pending-review",
+      "status": "targeted-review",
       "sources": [
         "https://gtascoop.com/guides/gta-6-random-encounters/",
-        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://maps.tildrix.dev/en/gta-6/random-events?l=1",
+        "https://gitm.gg/guides/gta-6-random-events/"
       ],
-      "scope": "Provisional lead from earlier batch; individual source passage not reverified in this review. Do not treat as corroborated.",
-      "finding": "Une personne demande de l'argent après un retrait."
+      "scope": "2026-11-29: retrieved source excerpts checked; maps may share data, no independent gameplay confirmation. Confidence remains provisional.",
+      "finding": "Une demande de 500 $ après un retrait est signalée sur une carte. Un témoignage de jeu décrit une autre sollicitation après un dépôt : ne confonds pas ces variantes."
     },
     {
       "id": "ch1-floor-stash",
