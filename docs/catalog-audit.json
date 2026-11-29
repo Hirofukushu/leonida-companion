@@ -219,7 +219,13 @@
     },
     {
       "id": "brian-spare",
-      "status": "pending"
+      "status": "targeted-review",
+      "scope": "Direct walkthrough comparison; no full factual certification.",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
+        "https://www.planetgta6.com/en/guides/hey-arnold/"
+      ],
+      "finding": "Both choices complete the mission; PowerPyx reports identical story outcome for Arnold. Criminal profile effect and ending prerequisites remain unverified."
     },
     {
       "id": "gone-fishing",
@@ -419,7 +425,14 @@
     },
     {
       "id": "ch1-mandy-cigar",
-      "status": "pending"
+      "status": "targeted-review",
+      "scope": "Direct walkthrough comparison; no full factual certification.",
+      "sources": [
+        "https://grandtheft.gg/missions/pipework/",
+        "https://gta6chapters.wiki/missions/pipework",
+        "https://www.vice-atlas.com/briefings/gta6-pipework-walkthrough/"
+      ],
+      "finding": "Optional cigar pickup corroborated; sources disagree on exact pickup location and quantity. Vice Atlas explicitly relies on PowerPyx for missability. Permanent loss and item uniqueness not established."
     },
     {
       "id": "ch1-transition-finances",
