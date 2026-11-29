@@ -176,7 +176,8 @@ test('vigilance hides completed alerts and restores unchecked alerts',async({pag
  await nav.click();
  const alert=page.locator('.alert-section input[data-task="ch1-save"]');
  await expect(alert).toBeVisible();
- await alert.check();
+ await alert.click();
+ await expect.poll(()=>page.evaluate(k=>JSON.parse(localStorage.getItem(k)).checked['ch1-save'],key)).toBe(true);
  await expect(alert).toHaveCount(0);
  await page.reload();await nav.click();
  await expect(alert).toHaveCount(0);
