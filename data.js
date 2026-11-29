@@ -1383,7 +1383,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Examine les affiches au motel puis explore les environs du garage.",
             "hint": "Examine les affiches au motel puis explore les environs du garage.",
-            "solution": "Le numéro de signalement se trouve sur les affiches du motel. En face de chez Moses, explore le bâtiment et photographie les trois indices. Les cartes de la source montrent trois lieux à examiner à Port Gellhorn. La conclusion nécessite les deux personnages disponibles. Retourne au repère après le dernier appel. La possibilité de terminer plus tard n'est pas confirmée.",
+            "solution": "Le numéro de signalement se trouve sur les affiches du motel. En face de chez Moses, explore le bâtiment et photographie les trois indices. Les cartes de la source montrent trois lieux à examiner à Port Gellhorn. La conclusion nécessite les deux personnages disponibles. Retourne au repère après le dernier appel. Des joueurs signalent un blocage possible au chapitre 3 : termine cette enquête au chapitre 2 par prudence.",
             "sources": [
               "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-creepy-photos-missing-persons-side-mission-in-gta-6-chapter-2"
             ]
@@ -1655,7 +1655,7 @@ window.LEONIDA_DATA = [
             "title": "Partie de billard facultative",
             "detail": "Si tu en as envie, passe au Delights.",
             "hint": "Si tu en as envie, passe au Delights.",
-            "solution": "Une rencontre de billard est signalée au Delights. Des guides indiquent que le club rouvre plus tard ; aucune perte définitive n'est confirmée.",
+            "solution": "Une rencontre de billard est signalée au Delights. Les guides divergent sur la disponibilité ultérieure de cette rencontre : joue avant Checking Out par prudence.",
             "kind": "general",
             "sources": [
               "https://comicbook.com/gaming/feature/gta-6-every-major-missable-mission-reward-in-each-chapter-of-the-game/",
@@ -3724,7 +3724,7 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Vérifie l'objectif d'épargne avant de lancer le final.",
             "hint": "Vérifie l'objectif d'épargne avant de lancer le final.",
-            "solution": "Le seuil de 2 000 000 $ n’est pas requis pour lancer le final. Les conditions exactes de la variante recherchée restent distinctes et incertaines. Garde les honoraires disponibles.",
+            "solution": "Le seuil de 2 000 000 $ n’est pas requis pour lancer le final, mais PowerPyx le documente pour la variante recherchée. Garde les honoraires disponibles séparément.",
             "sources": [
               "https://www.pcgamer.com/games/grand-theft-auto/gta-6-endings/",
               "https://gta6gang.com/guides/gta6-endings.html",
