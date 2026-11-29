@@ -963,7 +963,7 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "À découvrir lors de l’exploration libre, sans échéance établie.",
             "hint": "Explore la région lorsque le jeu te permet d’y accéder.",
-            "solution": "Explore le domaine de Freddie au nord du lac. Après le premier contact, attends son invitation quelques jours et reviens. Jason ou Lucia.",
+            "solution": "Explore le domaine de Freddie au nord du lac. Après le premier contact, attends son invitation quelques jours et reviens pour Retest Freddie’s Defenses. Jason ou Lucia.",
             "sources": [
               "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
@@ -989,8 +989,9 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "À découvrir lors de l’exploration libre, sans échéance établie.",
             "hint": "Explore la région lorsque le jeu te permet d’y accéder.",
-            "solution": "Parle aux manifestants au sud de VCIA, accepte de laisser tes coordonnées puis attends le contact. La première mission permet un bonus Professionnel en neutralisant le premier garde sans le tuer. Poursuis les quatre étapes de la chaîne.",
+            "solution": "Parle aux manifestants au sud de VCIA, accepte de laisser tes coordonnées puis attends le contact. La première mission permet un bonus Professionnel en neutralisant le premier garde sans le tuer. Les deux premières missions peuvent être réalisées dans les deux ordres, puis viennent Twin Flames et Dodo Rise. La dernière nécessite Lucia. Les guides divergent sur le personnage requis pour Twin Flames.",
             "sources": [
+            "https://gta6walk.com/guides/strangers-and-freaks/",
               "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
             ]
@@ -1383,8 +1384,9 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "detail": "Examine les affiches au motel puis explore les environs du garage.",
             "hint": "Examine les affiches au motel puis explore les environs du garage.",
-            "solution": "Le numéro de signalement se trouve sur les affiches du motel. En face de chez Moses, explore le bâtiment et photographie les trois indices. Les cartes de la source montrent trois lieux à examiner à Port Gellhorn. La conclusion nécessite les deux personnages disponibles. Retourne au repère après le dernier appel. Des joueurs signalent un blocage possible au chapitre 3 : termine cette enquête au chapitre 2 par prudence.",
+            "solution": "Le numéro de signalement se trouve sur les affiches du motel. En face de chez Moses, explore le bâtiment et photographie les trois indices. Les cartes de la source montrent trois lieux à examiner à Port Gellhorn. La conclusion propose deux parcours selon que tu viens seul ou accompagné ; les deux sont documentés. Pour découvrir une séquence de coopération, viens avec ton partenaire. Retourne au repère après le dernier appel. Des joueurs signalent un blocage possible au chapitre 3 : termine cette enquête au chapitre 2 par prudence.",
             "sources": [
+            "https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations/",
               "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-creepy-photos-missing-persons-side-mission-in-gta-6-chapter-2"
             ]
           },
@@ -3908,10 +3910,11 @@ window.LEONIDA_DATA = [
             "title": "Dr Merle — enquête insolite",
             "detail": "Recherche les marqueurs de Merle.",
             "hint": "Recherche les marqueurs de Merle.",
-            "solution": "Le parcours No Flushers comporte des repérages près des sanitaires et se conclut par un rendez-vous à Frank’s Waffles. Le guide The Final Flush détaille cette étape ; l'ordre de tous les déclencheurs reste à vérifier.",
+            "solution": "Dès le chapitre 1, scanne avec WAiNK une affiche Stop! Don’t flush dans les sanitaires de Corsair Key. Suis ensuite le message vers Frank’s Waffles. Cette aventure offre une amélioration permanente de l’endurance.",
             "kind": "general",
             "confidence": "sourced",
             "sources": [
+            "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-final-flush-hidden-side-mission-in-gta-6-and-get-a-permanent-stamina-increase",
               "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
               "https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/"
             ]
