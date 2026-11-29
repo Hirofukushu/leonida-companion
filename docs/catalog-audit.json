@@ -361,7 +361,7 @@
     },
     {
       "id": "ch1-profile",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -372,7 +372,13 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://allthings.how/gta-6-non-lethal-takedowns/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-criminal-profile-honor-system-explained/"
+      ],
+      "finding": "Separate profiles and nonlethal focus gains supported by game UI and reviewer play; numerical thresholds unknown.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "ch1-save",
@@ -1075,7 +1081,7 @@
     },
     {
       "id": "c2-kelly-map",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 1,
@@ -1085,7 +1091,12 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.gtavl.com/news/gta-6-chapter-2-missables/"
+      ],
+      "finding": "Map opposite Linda's desk reveals local shops and activities; source attributes IGN, independent confirmation pending.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c2-pool",
@@ -1118,7 +1129,7 @@
     },
     {
       "id": "c2-checkout-equipment",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 3,
@@ -1130,11 +1141,17 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.keengamer.com/articles/guides/gta-6-chapter-2-guide-all-missables-and-things-to-do-before-checking-out/",
+        "https://game-checklists.com/gta6/guides/missables/"
+      ],
+      "finding": "Shotgun on bed after regaining Jason; permanent loss not established.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c2-outfitters",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 1,
@@ -1144,7 +1161,12 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://leonidaplayers.com/guides/gta-6-chapter-2-missables-checking-out-point-of-no-return"
+      ],
+      "finding": "Single guide reports Darknite Drifter $2400; no confirmed deadline.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c3-welcome",
@@ -1508,7 +1530,7 @@
     },
     {
       "id": "c3-tool",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -1519,7 +1541,14 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://atlasgta6.com/missions/meet-the-heders",
+        "https://heisthomie.com/guides/missions/meet-the-heders",
+        "https://gta6interactivemap.app/missions/meet-the-heders/"
+      ],
+      "finding": "Cut-off tool unlock corroborated; shared underlying walkthroughs possible.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c3-richardson",
@@ -1839,7 +1868,7 @@
     },
     {
       "id": "c3-dunk",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 1,
@@ -1849,7 +1878,12 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gta6hintbook.com/missions/dunks-robbery-tips/"
+      ],
+      "finding": "Tips under map robberies in chapter 3; source aggregates other guides.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c4-ocean",
@@ -2228,7 +2262,7 @@
     },
     {
       "id": "c4-nate-choice",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2239,11 +2273,16 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://heistatlas.com/en/database/missions/making-gainz/"
+      ],
+      "finding": "Source attributes lasting physique change to PowerPyx and exact rating to Gamers Heroes; not independent.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c4-remote",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2254,7 +2293,12 @@
         "priority": "normal",
         "nextCheck": "Verify alternate locations and permanent availability.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://heistatlas.com/en/database/missions/making-gainz/"
+      ],
+      "finding": "Trauma room magazine accessible chapter 4; exact furniture not checked.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c4-call-nate",
@@ -2569,7 +2613,7 @@
     },
     {
       "id": "c5-stealth",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2580,7 +2624,13 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gtaexplained.com/gta-6-walkthrough-chapter-5/",
+        "https://gta6gang.com/guides/gta6-chapter-5-walkthrough.html"
+      ],
+      "finding": "Professional bonus for unseen hatch approach; likely common PowerPyx source.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c5-baby-choice",
@@ -2700,7 +2750,7 @@
     },
     {
       "id": "c5-balance",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 4,
@@ -2713,11 +2763,17 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gtaexplained.com/gta-6-walkthrough-chapter-5/",
+        "https://gta6.house/library/items/family-savings"
+      ],
+      "finding": "Finale loss outside savings reported by one walkthrough; irreversible savings supported by game screenshot.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "c5-income",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -2728,7 +2784,13 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://gtaculture.com/guides/gta-6-mission-list",
+        "https://gtaexplained.com/gta-6-walkthrough-chapter-5/"
+      ],
+      "finding": "Fee and savings preparation supported; specific income route not checked, keep provisional.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "final-save",
@@ -2902,7 +2964,7 @@
     },
     {
       "id": "post-events",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 1,
@@ -2912,7 +2974,13 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/",
+        "https://openleonida.com/guides/gta-vi-activities-side-content/"
+      ],
+      "finding": "Dynamic encounters documented; map counts change.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "post-vaults",
@@ -3205,7 +3273,7 @@
     },
     {
       "id": "post-bottles",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -3216,7 +3284,12 @@
         "priority": "normal",
         "nextCheck": "Verify alternate locations and permanent availability.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.gtabase.com/gta-6/map/"
+      ],
+      "finding": "Both categories present; counts change across map snapshots.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "post-watches",
@@ -3240,7 +3313,7 @@
     },
     {
       "id": "post-couple",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 2,
@@ -3251,7 +3324,13 @@
         "priority": "high",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6s-best-lore-drops-happen-when-youre-chilling-with-your-partner-so-stop-leaving-them-at-home-all-the-time/",
+        "https://gta6land.com/fr/fonctionnalites/quality-time-activities"
+      ],
+      "finding": "Reviewer reports unique lore in ordinary outings; activities strengthen relationship.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "post-water",
@@ -3285,7 +3364,7 @@
     },
     {
       "id": "post-fitness",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 4,
@@ -3298,7 +3377,13 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://allthings.how/gta-6-non-lethal-takedowns/",
+        "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/"
+      ],
+      "finding": "Focus and strength training supported by game UI and walkthrough.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "post-arcade",
@@ -3469,7 +3554,7 @@
     },
     {
       "id": "post-activity-nightlife",
-      "status": "pending",
+      "status": "targeted-review",
       "inventoryReview": {
         "status": "triaged",
         "sourceCount": 1,
@@ -3479,7 +3564,13 @@
         "priority": "normal",
         "nextCheck": "Verify direct evidence for trigger, availability, reward and claimed effects.",
         "note": "Existing references inventoried only; no external source verification performed in this pass."
-      }
+      },
+      "sources": [
+        "https://www.gtabase.com/gta-6/side-missions/",
+        "https://openleonida.com/guides/gta-vi-activities-side-content/"
+      ],
+      "finding": "Dancing and nightlife listed; exact unlocks not checked.",
+      "scope": "Search excerpts inspected 2026-11-29; partial review only; source independence and exact details may remain unresolved."
     },
     {
       "id": "post-activity-race-rating",
