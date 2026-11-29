@@ -3277,6 +3277,21 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://exploregta6.com/locations/random-event"
             ]
+          },
+          {
+            "id": "enc-sahara-delivery",
+            "title": "Un livreur en difficulté",
+            "kind": "general",
+            "confidence": "check",
+            "encounterType": "interactive",
+            "encounterRegion": "Vice City",
+            "detail": "Vice City — signalé dès le chapitre 3, déclenchement variable.",
+            "hint": "Observe les véhicules de livraison endommagés.",
+            "solution": "Propose ton aide et suis les trois livraisons. Quitte les propriétés après la remise.",
+            "sources": [
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://gtascoop.com/guides/gta-6-random-encounters/"
+            ]
           }
         ]
       }
@@ -5251,20 +5266,6 @@ window.LEONIDA_DATA = [
             "sources": [
               "https://gtascoop.com/guides/gta-6-random-encounters/",
               "https://www.gtabase.com/gta-6/map/?feature=random-event"
-            ]
-          },
-          {
-            "id": "enc-sahara-delivery",
-            "title": "Un livreur en difficulté",
-            "kind": "general",
-            "confidence": "check",
-            "encounterType": "interactive",
-            "encounterRegion": "Vice City",
-            "detail": "Vice City — chapitre de disponibilité non établi ; repère conservateur.",
-            "hint": "Observe les véhicules de livraison endommagés.",
-            "solution": "Aide le livreur puis suis les trois livraisons indiquées ; distinct de l’accident de circulation.",
-            "sources": [
-              "https://gta6ops.com/guides/random-encounters/"
             ]
           }
         ]
