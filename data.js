@@ -469,9 +469,12 @@ window.LEONIDA_DATA = [
             "confidence": "sourced",
             "sources": [
               "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
-              "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/"
+              "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/",
+              "https://completegta6.com/collectibles/gta-6-meditation-spots-locations-missable/"
             ],
-            "availability": "missable"
+            "availability": "missable",
+            "hint": "Surveille les invitations matinales au domicile.",
+            "solution": "Après Terre à Terre, suis Lucia sur la terrasse et accepte la méditation. Le moment exact peut varier. Les guides divergent sur la nécessité de cette séance pour le trophée ; fais-la par précaution."
           },
           {
             "id": "cal-bar",
@@ -481,9 +484,11 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "sources": [
               "https://gta-top.com/en/gta-6/missables",
-              "https://www.gta6walk.com/fr/soluce/chapitre-1/"
+              "https://www.gta6walk.com/fr/soluce/chapitre-1/",
+              "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide"
             ],
-            "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé."
+            "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé.",
+            "solution": "Un guide situe la sortie au début de Bourbier, avant d’atteindre la marina. Fenêtre non confirmée : privilégie la première invitation disponible."
           }
         ]
       },
@@ -496,7 +501,12 @@ window.LEONIDA_DATA = [
             "detail": "Inspecter le yacht et parler aux personnages accessibles avant de partir.",
             "kind": "unique",
             "confidence": "check",
-            "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé."
+            "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé.",
+            "solution": "Deux guides situent cet accessoire sur le pont intermédiaire du yacht, près du couple à proximité de la descente. Vérifie sur place ; disponibilité ultérieure non confirmée.",
+            "sources": [
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-1-liste/",
+              "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide"
+            ]
           },
           {
             "id": "donnie-glasses",
@@ -506,10 +516,13 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "sources": [
               "https://leonipedia.com/fr/guides/missables/",
-              "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/"
+              "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/",
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-1-liste/",
+              "https://retrobroker.com/en-US/pe/blog/gta-6-meditation-spots-guide"
             ],
             "safeTitle": "Accessoire facultatif à vérifier",
-            "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé."
+            "hint": "Vérifie si cette interaction ou cet objet est effectivement proposé dans ton jeu. Ne retarde pas une mission uniquement pour cet objectif non confirmé.",
+            "solution": "Un guide situe les lunettes dans la salle de bains de la caravane. Inspecte cette pièce avant de partir ; emplacement précis non confirmé."
           },
           {
             "id": "donnie-revolver",
@@ -810,8 +823,11 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "confidence": "sourced",
             "sources": [
-              "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/"
-            ]
+              "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/",
+              "https://gtaguide.fr/articles/gta-6-que-faire-avant-finir-chapitre-1-liste/"
+            ],
+            "hint": "Inspecte le sol avant de quitter la propriété.",
+            "solution": "Récupère la boîte de cigares Macizo jetée au sol. Le guide français indique trois cigares et un bonus de concentration contre un peu de vie. Unicité non établie."
           }
         ]
       },
