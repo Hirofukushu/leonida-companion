@@ -229,27 +229,60 @@
     },
     {
       "id": "gone-fishing",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough/",
+        "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Starts after prologue; house unlock supported. Guides differ on exact endpoint."
     },
     {
       "id": "ashes",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtaguides.org/gta-6/interactive-map/guides/chapter-1-missables/",
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Bedside location corroborated; exact furniture differs."
     },
     {
       "id": "lethal",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Dining table reported; independent confirmation pending."
     },
     {
       "id": "orca",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Window sideboard reported; independent confirmation pending."
     },
     {
       "id": "offhook",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtaguides.org/gta-6/interactive-map/guides/chapter-1-missables/",
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Storage room below house corroborated."
     },
     {
       "id": "bodycopy",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Balcony table reported; independent confirmation pending."
     },
     {
       "id": "shirley-rum",
@@ -281,11 +314,23 @@
     },
     {
       "id": "cal-bar",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gta.guide/gta-6/guides/walkthrough",
+        "https://gtaguides.org/gta-6/interactive-map/guides/chapter-1-missables/",
+        "https://www.gta6walk.com/walkthrough/errands-chapter-1/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Invitation after Day Release; guides recommend before meeting Brian in Swamped. Later availability not established."
     },
     {
       "id": "lucia-glasses",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gta.guide/gta-6/guides/walkthrough"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Yacht pickup reported by chapter guide; independent confirmation pending."
     },
     {
       "id": "donnie-glasses",
@@ -305,11 +350,25 @@
     },
     {
       "id": "ch1-save",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gta.guide/gta-6/guides/walkthrough",
+        "https://gtaguides.org/gta-6/interactive-map/guides/chapter-1-missables/",
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Separate manual save before Tourist Trap; earlier save before Recalibration prudent."
     },
     {
       "id": "ch1-shirley-check",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gta.guide/gta-6/guides/walkthrough",
+        "https://gtaguides.org/gta-6/interactive-map/guides/chapter-1-missables/",
+        "https://www.gta6walk.com/walkthrough/errands-chapter-1/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Both errands before Tourist Trap; second about one in-game day later."
     },
     {
       "id": "ch1-donnie-bag",
@@ -321,7 +380,13 @@
     },
     {
       "id": "ch1-lostdrugs",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gta.guide/gta-6/guides/walkthrough",
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "After Don Gone; guides report deadline Tourist Trap; later availability remains unconfirmed."
     },
     {
       "id": "ch1-kenton",
@@ -413,15 +478,32 @@
     },
     {
       "id": "ch1-deposit",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gta6walk.com/walkthrough/errands-chapter-1/",
+        "https://gta.guide/gta-6/guides/walkthrough"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Deposit task follows Buck Me; exact ordering relative to Down to Earth not established."
     },
     {
       "id": "ch1-savefuture",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.gta6walk.com/walkthrough/errands-chapter-1/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Follows deposit per guide; no ending threshold established."
     },
     {
       "id": "ch1-fishing-cash",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough/",
+        "https://www.videogameschronicle.com/guide/gta-6-gone-fishing-mission-walkthrough/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Optional trailer cash corroborated; professional reputation and missability reported by PowerPyx."
     },
     {
       "id": "ch1-mandy-cigar",
@@ -436,7 +518,13 @@
     },
     {
       "id": "ch1-transition-finances",
-      "status": "pending"
+      "status": "targeted-review",
+      "sources": [
+        "https://gta.guide/gta-6/guides/walkthrough",
+        "https://gtafieldguide.com/missions/chapter-1/tourist-trap/"
+      ],
+      "scope": "Targeted chapter-one source review; not full certification; source independence not assumed.",
+      "finding": "Carried cash lost at transition; family savings retained; $5000 is advice, not mandatory."
     },
     {
       "id": "ch1-find-lost-drugs",
