@@ -41,3 +41,5 @@ test('resume supports out-of-order completion and excludes expired-risk entries'
 test('indicative placement is not a confirmed unlock phase',()=>{const phase=new Function(section('const timelinePhase=','const timelineView=')+'return timelinePhase;')();assert.equal(phase({timing:'after',placement:'indicative'}),'indicative');assert.equal(phase({timing:'after'}),'after');assert.equal(phase(undefined),undefined);});
 
 test('exploration respects visibility and excludes unrelated objectives',()=>{const select=new Function(section('const explorationItems=','const explorationView=')+'return explorationItems;')();const items=[{id:'a',encounterType:'interactive'},{id:'b',encounterType:'ambient'},{id:'c',encounterType:'interactive'},{id:'d'}];assert.deepEqual(select(items,i=>i.id!=='c').map(i=>i.id),['a','b']);});
+
+test('ambient scenes never penalize adventure completion',()=>{const select=new Function(section('const progressionItems=','const percent=')+'return progressionItems;')();assert.deepEqual(select([{id:'story'},{id:'ambient',encounterType:'ambient'},{id:'side',encounterType:'interactive'}]).map(i=>i.id),['story','side']);});
