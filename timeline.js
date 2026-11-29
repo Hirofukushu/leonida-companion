@@ -769,9 +769,11 @@ window.LEONIDA_TIMELINE = {
           "requires": "c3-andy4"
         },
         "c3-atm": {
-          "mission": "c3-jewelry",
-          "timing": "later",
-          "category": "general"
+          "mission": "c3-credit",
+          "timing": "after",
+          "category": "urgent",
+          "requires": "c3-sell",
+          "reminderUntil": "c3-heist"
         },
         "c3-payday": {
           "mission": "c3-jewelry",
@@ -872,6 +874,23 @@ window.LEONIDA_TIMELINE = {
           "timing": "after",
           "category": "side",
           "placement": "indicative"
+        },
+        "randy-delivery": {
+          "mission": "c3-keys",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative",
+          "requires": [
+            "randy-mamba",
+            "randy-thrax"
+          ]
+        },
+        "randy-gift": {
+          "mission": "c3-keys",
+          "timing": "after",
+          "category": "side",
+          "placement": "indicative",
+          "requires": "randy-delivery"
         }
       },
       "notes": "Ordre indicatif selon PowerPyx ; certaines missions simultanées. Les 38 entrées du sommaire sont représentées par des missions ou des sous-objectifs. Les activités ouvertes sans déclencheur précis sont rattachées à titre de repère."
@@ -1064,23 +1083,6 @@ window.LEONIDA_TIMELINE = {
           "timing": "later",
           "category": "general",
           "requires": "c4-billy4"
-        },
-        "randy-delivery": {
-          "mission": "c4-ocean",
-          "timing": "after",
-          "category": "side",
-          "placement": "indicative",
-          "requires": [
-            "randy-mamba",
-            "randy-thrax"
-          ]
-        },
-        "randy-gift": {
-          "mission": "c4-ocean",
-          "timing": "after",
-          "category": "side",
-          "placement": "indicative",
-          "requires": "randy-delivery"
         }
       },
       "notes": "39 étapes de référence couvertes, tâches courtes et options regroupées ; ordre indicatif. Plusieurs sources ne sont accessibles que par extraits. Les titres anglais ne sont pas présentés comme des traductions officielles."
