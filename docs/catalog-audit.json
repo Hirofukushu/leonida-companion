@@ -4095,10 +4095,11 @@
       "id": "enc-sahara-delivery",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/guides/random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://gtascoop.com/guides/gta-6-random-encounters/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Aide le livreur puis suis les trois livraisons indiquées ; distinct de l’accident de circulation."
+      "scope": "2026-11-29: GTA Scoop updated Nov 29, section Sahara driver, explicitly reports chapter 3 and attributes observation to Game Rant; GTA6Ops updated Nov 28 confirms separate three-delivery event. Independence and exact unlock unconfirmed.",
+      "finding": "Propose ton aide et suis les trois livraisons. Quitte les propriétés après la remise."
     }
   ]
 }
