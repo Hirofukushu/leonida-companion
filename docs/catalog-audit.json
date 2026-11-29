@@ -3871,10 +3871,11 @@
       "id": "enc-alan",
       "status": "targeted-review",
       "sources": [
-        "https://gtascoop.com/guides/gta-6-random-encounters/"
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://openleonida.com/guides/gta-vi-random-events/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Deux emplacements de départ rapportés à Key Lento ; privilégie les appels à l’aide. Le trajet via La Medusa est documenté."
+      "scope": "Provisional details; additional references listed, not all independently rechecked in this batch.",
+      "finding": "Aide Alan à retrouver Janet en suivant les indications des bars de Key Lento. Privilégie une résolution sans tirer. Un paiement ultérieur de 300 $ est rapporté ; le déclenchement exact reste incertain."
     },
     {
       "id": "enc-whale",
@@ -3891,28 +3892,33 @@
       "status": "targeted-review",
       "sources": [
         "https://www.gtabase.com/gta-6/map/?feature=random-event",
-        "https://gtascoop.com/guides/gta-6-random-encounters/"
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://powerupgaming.co.uk/2026/11/23/gta-6-the-weirdest-things-you-can-discover-in-leonida/"
       ],
-      "scope": "Provisional inventory; prior retrieval claims not independently established in this review.",
-      "finding": "Si une personne se fait dérober son portefeuille, aide-la si possible. Le lieu précis varie selon les guides."
+      "scope": "Provisional details; additional references listed, not all independently rechecked in this batch.",
+      "finding": "Une personne âgée dérobe le portefeuille d’un touriste. Interviens sans violence excessive et rends le portefeuille si possible. Les guides divergent sur le lieu exact ; ne confonds pas cette scène avec les variantes ailleurs."
     },
     {
       "id": "enc-tiger",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/guides/random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://meowdb.com/gta6/activities",
+        "https://leonidex.app/routes/random-events/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Aide à dégager le véhicule ; évite d’ouvrir l’arrière si tu ne veux pas de confrontation."
+      "scope": "Provisional details; additional references listed, not all independently rechecked in this batch.",
+      "finding": "Des personnes demandent de l’aide pour dégager un véhicule. L’ouverture de l’arrière peut déclencher une confrontation avec un tigre. Ne confonds pas cette scène avec celle du motel."
     },
     {
       "id": "enc-merman",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/guides/random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://meowdb.com/gta6/activities",
+        "https://leonidex.app/routes/random-events/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Interaction avec le personnage costumé et son matériel photo ; suis les demandes affichées."
+      "scope": "Provisional details; additional references listed, not all independently rechecked in this batch.",
+      "finding": "Un personnage costumé propose une interaction autour de photos. Suis les choix affichés. L’emplacement précis et les effets sur le Focus restent incertains."
     },
     {
       "id": "enc-hunters",
@@ -3956,19 +3962,24 @@
       "status": "targeted-review",
       "sources": [
         "https://gta6ops.com/guides/random-encounters/",
-        "https://gtascoop.com/guides/gta-6-random-encounters/"
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://gta-6wiki.com/easter-eggs/",
+        "https://openleonida.com/guides/gta-vi-random-events/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Un véhicule nautique et un chien sont rapportés dans la baie ; durée de nage non confirmée."
+      "scope": "Provisional details; additional references listed, not all independently rechecked in this batch.",
+      "finding": "Plusieurs guides rapportent une rencontre après environ cinq minutes seul dans l’eau. Accompagne le chien jusqu’à son îlot si tu veux découvrir la scène complète. Une cache d’environ 1 200 $ est rapportée ; ni le délai ni le déclenchement ne sont garantis."
     },
     {
       "id": "enc-jimmy",
       "status": "targeted-review",
       "sources": [
-        "https://gta6pocket.com/en/random-events/"
+        "https://gta6pocket.com/en/random-events/",
+        "https://openleonida.com/guides/gta-vi-random-events/",
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://leonidex.app/routes/random-events/"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Horaire rapporté, non garanti."
+      "scope": "Provisional details; additional references listed, not all independently rechecked in this batch.",
+      "finding": "Un marin propose une interaction nocturne pouvant donner accès à un harpon Arras Bullhead. Suis les choix affichés. Les guides divergent sur le bar et la localisation exacte."
     },
     {
       "id": "enc-parrot",
@@ -3984,19 +3995,22 @@
       "id": "enc-plane",
       "status": "targeted-review",
       "sources": [
-        "https://gta6ops.com/guides/random-encounters/"
+        "https://gta6ops.com/guides/random-encounters/",
+        "https://powerupgaming.co.uk/2026/11/23/gta-6-the-weirdest-things-you-can-discover-in-leonida/",
+        "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters"
       ],
-      "scope": "2026-11-29: retrieved guide text supports encounter description; independence, exact unlock and gameplay not certified.",
-      "finding": "Suis la fumée vers le site ; reste attentif aux arrivées ultérieures."
+      "scope": "Provisional details; additional references listed, not all independently rechecked in this batch.",
+      "finding": "Suis la fumée vers l’épave et examine les objets récupérables. Des personnages peuvent arriver ensuite. Ne suppose pas une récompense fixe ou une fenêtre exclusive."
     },
     {
       "id": "enc-boar",
       "status": "targeted-review",
       "sources": [
-        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://leonidex.app/routes/random-events/"
       ],
-      "scope": "Search excerpts retrieved 2026-11-29; source independence not established; display chapter not unlock; no gameplay test.",
-      "finding": "Une scène avec un sanglier est répertoriée sur la carte ; interaction et répétition non établies."
+      "scope": "Provisional details; additional references listed, not all independently rechecked in this batch.",
+      "finding": "Une scène avec un sanglier est répertoriée près des Grassrivers ; interaction et répétition non établies."
     },
     {
       "id": "enc-gene",
@@ -4147,6 +4161,186 @@
       ],
       "scope": "2026-11-29: GTA Scoop updated Nov 29, section Sahara driver, explicitly reports chapter 3 and attributes observation to Game Rant; GTA6Ops updated Nov 28 confirms separate three-delivery event. Independence and exact unlock unconfirmed.",
       "finding": "Propose ton aide et suis les trois livraisons. Quitte les propriétés après la remise."
+    },
+    {
+      "id": "enc-rusty-drunk",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Un client demande de l'aide pour rentrer."
+    },
+    {
+      "id": "enc-cigarette-trick",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Une interaction facultative est rapportée à plusieurs endroits."
+    },
+    {
+      "id": "enc-kolt-ambush",
+      "status": "targeted-review",
+      "sources": [
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://www.districtvi.games/fr/map/c/random-events"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Une embuscade peut survenir après le déblocage des opérations adverses."
+    },
+    {
+      "id": "enc-atv-rally",
+      "status": "targeted-review",
+      "sources": [
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+        "https://www.districtvi.games/fr/map/c/random-events"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Un défi facultatif avec mise de 500 $ est rapporté."
+    },
+    {
+      "id": "enc-caleb-tractor",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Caleb demande un trajet ; écoute ses indications."
+    },
+    {
+      "id": "enc-harper-dog",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Harper demande de l'aide pour retrouver son chien."
+    },
+    {
+      "id": "enc-farm-wife",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Une femme sollicite ton aide ; suis les choix affichés."
+    },
+    {
+      "id": "enc-beach-grappler",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Un défi de lutte est rapporté, avec une récompense de 1 000 $."
+    },
+    {
+      "id": "enc-bikini-robbery",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Deux personnes ont besoin d'aide pour sortir."
+    },
+    {
+      "id": "enc-sewer-voice",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Une conversation peut se poursuivre à un autre endroit."
+    },
+    {
+      "id": "enc-ai-ceo",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Un ancien dirigeant parle de sa vie ; aucune récompense établie."
+    },
+    {
+      "id": "enc-jackson",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://gta6ops.com/guides/random-encounters/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Trois médailles d'or dans une épreuve sont rapportées comme condition."
+    },
+    {
+      "id": "enc-kitty-tail",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Une autre manière de découvrir un laboratoire est rapportée."
+    },
+    {
+      "id": "enc-prepper",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Un occupant propose des défis facultatifs."
+    },
+    {
+      "id": "enc-barn",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Une personne retenue demande de l'aide."
+    },
+    {
+      "id": "enc-ghost-road",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Une apparition est rapportée ; conditions précises incertaines."
+    },
+    {
+      "id": "enc-self-driving",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Le système antivol peut prendre le contrôle du véhicule."
+    },
+    {
+      "id": "enc-atm-request",
+      "status": "targeted-review",
+      "sources": [
+        "https://gtascoop.com/guides/gta-6-random-encounters/",
+        "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+      ],
+      "scope": "2026-11-29: two published guides or maps compared; independence and exact unlock unconfirmed. Placement indicative; chapter 6 deferred where no anchor established.",
+      "finding": "Une personne demande de l'argent après un retrait."
     }
   ]
 }
