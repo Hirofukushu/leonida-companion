@@ -914,21 +914,26 @@
         "note": "Existing references inventoried only; no external source verification performed in this pass."
       },
       "sources": [
-        "https://www.gamebrief.net/gta-6/gta-6-missables-time-sensitive-missions",
-        "https://gtasix.org/en/walkthrough/missables-chapter-2/",
         "https://www.pcgamer.com/games/grand-theft-auto/gta-6-missing-persons-locations/",
-        "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-creepy-photos-missing-persons-side-mission-in-gta-6-chapter-2"
+        "https://www.windowscentral.com/gaming/how-to-start-and-complete-the-creepy-photos-missing-persons-side-mission-in-gta-6-chapter-2",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://www.gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Direct search-result evidence reviewed; not full certification. Updated narrative guidance; exact triggers remain provisional.",
-      "finding": "Reported chapter 3 soft-lock; finish in chapter 2 as precaution, not confirmed universal bug."
+      "scope": "2026-11-29: PowerPyx, AlcastHQ and GTA6Walk index comparison; exact trigger and source independence not guaranteed.",
+      "finding": "Commence l’enquête des touristes disparus de Port Gellhorn. Les guides distinguent deux étapes, dont une suite à reprendre plus tard."
     },
     {
       "id": "c2-kyle1",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://www.gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
+      "scope": "2026-11-29: PowerPyx, AlcastHQ and GTA6Walk index comparison; exact trigger and source independence not guaranteed.",
+      "finding": "Cherche l’annonce de recrutement d’un pilote à McKittrick Farm. Suis le contact facultatif."
     },
     {
       "id": "c2-kyle2",
@@ -1046,19 +1051,25 @@
       "id": "c2-hunt",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://www.gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Current index or targeted missable review only; no full certification.",
-      "finding": "Bret chain listed; first mission Jason only."
+      "scope": "2026-11-29: PowerPyx, AlcastHQ and GTA6Walk index comparison; exact trigger and source independence not guaranteed.",
+      "finding": "Poursuis les contrats de chasse de Bret à ton rythme ; la série est distincte des missions principales."
     },
     {
       "id": "c2-kirk",
       "status": "targeted-review",
       "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-        "https://gta6walk.com/guides/strangers-and-freaks/"
+        "https://gta6walk.com/guides/strangers-and-freaks/",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://www.gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
+      "scope": "2026-11-29: PowerPyx, AlcastHQ and GTA6Walk index comparison; exact trigger and source independence not guaranteed.",
+      "finding": "Dernière étape avec Lucia, de nuit. Attends que le contact soit disponible ; aucun délai exclusif confirmé."
     },
     {
       "id": "c2-choice",
@@ -1804,10 +1815,14 @@
       "id": "c3-yago-end",
       "status": "targeted-review",
       "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-        "https://gta6walk.com/guides/strangers-and-freaks/"
+        "https://gta6walk.com/guides/strangers-and-freaks/",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://www.gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
+      "scope": "2026-11-29: PowerPyx, AlcastHQ and GTA6Walk index comparison; exact trigger and source independence not guaranteed.",
+      "finding": "Avec Jason, surveille le prochain appel après Bumper to Bumper. La course temporaire est une occasion distincte ; les guides divergent sur les conséquences de son expiration."
     },
     {
       "id": "c3-charges-choice",
@@ -1844,46 +1859,66 @@
       "id": "c3-andy1",
       "status": "targeted-review",
       "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-        "https://gta6walk.com/guides/strangers-and-freaks/"
+        "https://gta6walk.com/guides/strangers-and-freaks/",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://www.gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
+      "scope": "2026-11-29: PowerPyx, AlcastHQ and GTA6Walk index comparison; exact trigger and source independence not guaranteed.",
+      "finding": "Avec Lucia, suis les trois parties de Climbing the Cellerichain avant de passer à la demande suivante."
     },
     {
       "id": "c3-andy2",
       "status": "targeted-review",
       "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-        "https://gta6walk.com/guides/strangers-and-freaks/"
+        "https://gta6walk.com/guides/strangers-and-freaks/",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://www.gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
+      "scope": "2026-11-29: PowerPyx, AlcastHQ and GTA6Walk index comparison; exact trigger and source independence not guaranteed.",
+      "finding": "Avec Lucia, règle les frais demandés lorsque l’étape apparaît ; vérifie le montant en jeu."
     },
     {
       "id": "c3-andy3",
       "status": "targeted-review",
       "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-        "https://gta6walk.com/guides/strangers-and-freaks/"
+        "https://gta6walk.com/guides/strangers-and-freaks/",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://www.gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
+      "scope": "2026-11-29: PowerPyx, AlcastHQ and GTA6Walk index comparison; exact trigger and source independence not guaranteed.",
+      "finding": "Avec Lucia, rejoins le rendez-vous d’initiation lorsque le contact revient."
     },
     {
       "id": "c3-andy4",
       "status": "targeted-review",
       "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-        "https://gta6walk.com/guides/strangers-and-freaks/"
+        "https://gta6walk.com/guides/strangers-and-freaks/",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://www.gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
+      "scope": "2026-11-29: PowerPyx, AlcastHQ and GTA6Walk index comparison; exact trigger and source independence not guaranteed.",
+      "finding": "Avec Lucia, suis la demande de récupération du véhicule de Cellerica."
     },
     {
       "id": "c3-andy5",
       "status": "targeted-review",
       "sources": [
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
-        "https://gta6walk.com/guides/strangers-and-freaks/"
+        "https://gta6walk.com/guides/strangers-and-freaks/",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://www.gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Character restrictions or quest sequence only; exact timing and other claims pending."
+      "scope": "2026-11-29: PowerPyx, AlcastHQ and GTA6Walk index comparison; exact trigger and source independence not guaranteed.",
+      "finding": "Avec Lucia, rejoins le rendez-vous à l’entrepôt pour la dernière étape répertoriée."
     },
     {
       "id": "c3-atm",
@@ -1899,17 +1934,27 @@
       "id": "c3-payday",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://www.gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Quest index membership only; exact trigger and consequences pending."
+      "scope": "2026-11-29: PowerPyx, AlcastHQ and GTA6Walk index comparison; exact trigger and source independence not guaranteed.",
+      "finding": "Poursuis les offres de Yasmani lorsqu’elles apparaissent. Le délai des premières offres ATM ne doit pas être extrapolé à toutes les activités."
     },
     {
       "id": "c3-van",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+        "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://www.gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Quest index membership only; exact trigger and consequences pending."
+      "scope": "2026-11-29: PowerPyx, AlcastHQ and GTA6Walk index comparison; exact trigger and source independence not guaranteed.",
+      "finding": "Suis la dernière demande répertoriée de Yasmani lorsqu’elle apparaît. Aucun délai exclusif confirmé."
     },
     {
       "id": "c3-tyrone1",
@@ -3036,9 +3081,14 @@
       "id": "post-missing",
       "status": "targeted-review",
       "sources": [
-        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/"
+        "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/",
+        "https://www.gtabase.com/fr/gta-6/missions-dinconnus/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://www.gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Quest strand membership and general availability only; exact trigger, rewards and choices pending."
+      "scope": "2026-11-29: PowerPyx, AlcastHQ and GTA6Walk index comparison; exact trigger and source independence not guaranteed.",
+      "finding": "Reprends la seconde étape de l’enquête d’Alvan West si elle reste en attente. L’épilogue est un repère de reprise, pas une condition de déblocage."
     },
     {
       "id": "post-events",
@@ -3797,10 +3847,12 @@
       "sources": [
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
         "https://alcasthq.com/gta-6-strangers-and-freaks/",
-        "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/"
+        "https://gtamaster.com/gta-6/100-percent-walkthrough/strangers-and-freaks/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://www.gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Retrieved guide evidence; exact unlock and gameplay unverified.",
-      "finding": "Quit Your Job, Sell Your House — les deux personnages sont nécessaires."
+      "scope": "2026-11-29: PowerPyx, AlcastHQ and GTA6Walk index comparison; exact trigger and source independence not guaranteed.",
+      "finding": "Rejoins le rendez-vous avec Jason et Lucia ensemble ; cette étape exige le duo selon AlcastHQ."
     },
     {
       "id": "papa-stunts",
@@ -3867,10 +3919,12 @@
       "status": "targeted-review",
       "sources": [
         "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions",
-        "https://alcasthq.com/gta-6-strangers-and-freaks/"
+        "https://alcasthq.com/gta-6-strangers-and-freaks/",
+        "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+        "https://www.gta6walk.com/guides/strangers-and-freaks/"
       ],
-      "scope": "Retrieved guide evidence; exact unlock and gameplay unverified.",
-      "finding": "Collect the Tempesta — récompense après la livraison."
+      "scope": "2026-11-29: PowerPyx, AlcastHQ and GTA6Walk index comparison; exact trigger and source independence not guaranteed.",
+      "finding": "Récupère la Tempesta offerte après la livraison finale. Vérifie le marqueur de récompense."
     },
     {
       "id": "yasmani-gold",
