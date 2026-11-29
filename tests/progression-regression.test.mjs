@@ -31,3 +31,5 @@ for(const [name,options,expected] of [
  assert.equal(writes,expected==='b'||options.persist===false?1:0);
  });
 }
+
+test('prerequisites support legacy, all, any and combined conditions',()=>{const met=new Function(section('const prerequisitesMet=','const timelineView=')+'return prerequisitesMet;')();assert.equal(met(undefined,{}),true);assert.equal(met({requires:'a'},{a:true}),true);assert.equal(met({requires:['a','b']},{a:true}),false);assert.equal(met({requires:['a','b']},{b:true,a:true}),true);assert.equal(met({requiresAny:['a','b']},{b:true}),true);assert.equal(met({requiresAny:['a','b']},{}),false);assert.equal(met({requires:'a',requiresAny:['b','c']},{a:true,c:true}),true);assert.equal(met({requires:'a',requiresAny:['b','c']},{c:true}),false);assert.equal(met({requires:[]},{}),false);assert.equal(met({requires:'toString'},{}),false)});
