@@ -3,7 +3,7 @@ test('startup, navigation and reload preserve a working interface',async({page})
  const errors=[];page.on('pageerror',e=>errors.push(e.message));
  await page.goto('./');
  await expect(page.locator('#main')).not.toBeEmpty();
- await expect(page.locator('#app-version')).toHaveText('v0.5.11');
+ await expect(page.locator('#app-version')).toHaveText('v0.6.0');
  await page.locator('.sidebar > nav > button[data-view="chapitres"]').click();
  await expect(page.locator('.sidebar > nav > button[data-view="chapitres"]')).toHaveClass(/active/);
  await expect(page.locator('#main')).not.toBeEmpty();
@@ -64,4 +64,17 @@ test('hint levels reveal progressively and detailed sources require consent',asy
  await objective.locator('[data-hide]').click();
  await expect(objective.locator('.detail-block')).toHaveCount(0);
  await expect(objective.locator('[data-hint]')).toBeVisible();
+});
+
+test('all main and secondary views render without runtime errors or page overflow',async({page})=>{
+ const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('./');
+ const nav=view=>page.locator('.sidebar > nav > button[data-view="'+view+'"]');
+ const verify=async()=>{await expect(page.locator('#main')).not.toBeEmpty();expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1)).toBe(true);};
+ for(const view of ['accueil','chapitres','duo','alertes','journal','parametres']){await nav(view).click();await verify();}
+ await nav('chapitres').click();
+ for(const view of ['urgents','uniques','exploration','recherche']){await page.locator('.adventure-tools [data-view="'+view+'"]').click();await verify();}
+ await nav('duo').click();
+ for(const view of ['profils','couple','finances']){await page.locator('.duo-tabs [data-view="'+view+'"]').click();await verify();}
+ expect(errors).toEqual([]);
 });
