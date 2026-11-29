@@ -1107,9 +1107,10 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
             "hint": "Écoute les appels sur Sunbelt Hwy, près de Keylento Auto et des commerces.",
-            "solution": "Deux emplacements de départ rapportés à Key Lento ; privilégie les appels à l’aide. Le trajet via La Medusa est documenté.",
+            "solution": "Aide Alan à retrouver Janet en suivant les indications des bars de Key Lento. Privilégie une résolution sans tirer. Un paiement ultérieur de 300 $ est rapporté ; le déclenchement exact reste incertain.",
             "sources": [
-              "https://gtascoop.com/guides/gta-6-random-encounters/"
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://openleonida.com/guides/gta-vi-random-events/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Leonida Keys"
@@ -1135,11 +1136,12 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "confidence": "check",
             "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
-            "hint": "Observe les passants près des commerces.",
-            "solution": "Si une personne se fait dérober son portefeuille, aide-la si possible. Le lieu précis varie selon les guides.",
+            "hint": "Observe les passants près des quais et des commerces de Key Lento.",
+            "solution": "Une personne âgée dérobe le portefeuille d’un touriste. Interviens sans violence excessive et rends le portefeuille si possible. Les guides divergent sur le lieu exact ; ne confonds pas cette scène avec les variantes ailleurs.",
             "sources": [
               "https://www.gtabase.com/gta-6/map/?feature=random-event",
-              "https://gtascoop.com/guides/gta-6-random-encounters/"
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://powerupgaming.co.uk/2026/11/23/gta-6-the-weirdest-things-you-can-discover-in-leonida/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Leonida Keys"
@@ -1149,11 +1151,13 @@ window.LEONIDA_DATA = [
             "title": "Un véhicule immobilisé",
             "kind": "general",
             "confidence": "check",
-            "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
+            "detail": "Keys / lisière des Grassrivers — repère facultatif, localisation précise incertaine.",
             "hint": "Observe les appels à l’aide sur les routes secondaires.",
-            "solution": "Aide à dégager le véhicule ; évite d’ouvrir l’arrière si tu ne veux pas de confrontation.",
+            "solution": "Des personnes demandent de l’aide pour dégager un véhicule. L’ouverture de l’arrière peut déclencher une confrontation avec un tigre. Ne confonds pas cette scène avec celle du motel.",
             "sources": [
-              "https://gta6ops.com/guides/random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://meowdb.com/gta6/activities",
+              "https://leonidex.app/routes/random-events/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Leonida Keys"
@@ -1164,10 +1168,12 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "confidence": "check",
             "detail": "Key Lento — rencontre facultative, déclenchement non garanti.",
-            "hint": "Explore les plages et îlots proches.",
-            "solution": "Interaction avec le personnage costumé et son matériel photo ; suis les demandes affichées.",
+            "hint": "Explore les plages et îlots proches, notamment Shoeless Keys.",
+            "solution": "Un personnage costumé propose une interaction autour de photos. Suis les choix affichés. L’emplacement précis et les effets sur le Focus restent incertains.",
             "sources": [
-              "https://gta6ops.com/guides/random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://meowdb.com/gta6/activities",
+              "https://leonidex.app/routes/random-events/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Leonida Keys"
@@ -1178,11 +1184,13 @@ window.LEONIDA_DATA = [
             "kind": "general",
             "confidence": "check",
             "detail": "Gambit Bay — rencontre facultative, déclenchement non garanti.",
-            "hint": "Explore les eaux ouvertes.",
-            "solution": "Un véhicule nautique et un chien sont rapportés dans la baie ; durée de nage non confirmée.",
+            "hint": "Explore les eaux ouvertes de Gambit Bay, à distance des bateaux.",
+            "solution": "Plusieurs guides rapportent une rencontre après environ cinq minutes seul dans l’eau. Accompagne le chien jusqu’à son îlot si tu veux découvrir la scène complète. Une cache d’environ 1 200 $ est rapportée ; ni le délai ni le déclenchement ne sont garantis.",
             "sources": [
               "https://gta6ops.com/guides/random-encounters/",
-              "https://gtascoop.com/guides/gta-6-random-encounters/"
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://gta-6wiki.com/easter-eggs/",
+              "https://openleonida.com/guides/gta-vi-random-events/"
             ],
             "encounterType": "interactive",
             "encounterRegion": "Leonida Keys"
@@ -1195,10 +1203,13 @@ window.LEONIDA_DATA = [
             "encounterType": "interactive",
             "encounterRegion": "Leonida Keys",
             "detail": "Leonida Keys — repère facultatif, disponibilité non garantie.",
-            "hint": "Key Lento, près d’un bar au sud-ouest de la maison. Entre 2 et 4 h selon les guides.",
-            "solution": "Horaire rapporté, non garanti.",
+            "hint": "Explore les bars des Keys tard dans la nuit ; une fenêtre de 2 à 4 h est rapportée.",
+            "solution": "Un marin propose une interaction nocturne pouvant donner accès à un harpon Arras Bullhead. Suis les choix affichés. Les guides divergent sur le bar et la localisation exacte.",
             "sources": [
-              "https://gta6pocket.com/en/random-events/"
+              "https://gta6pocket.com/en/random-events/",
+              "https://openleonida.com/guides/gta-vi-random-events/",
+              "https://gtascoop.com/guides/gta-6-random-encounters/",
+              "https://leonidex.app/routes/random-events/"
             ]
           },
           {
@@ -1225,9 +1236,11 @@ window.LEONIDA_DATA = [
             "encounterRegion": "Grassrivers",
             "detail": "Grassrivers — repère facultatif, disponibilité non garantie.",
             "hint": "Routes vers Hamlet ; observé au chapitre 1 sur PS5.",
-            "solution": "Suis la fumée vers le site ; reste attentif aux arrivées ultérieures.",
+            "solution": "Suis la fumée vers l’épave et examine les objets récupérables. Des personnages peuvent arriver ensuite. Ne suppose pas une récompense fixe ou une fenêtre exclusive.",
             "sources": [
-              "https://gta6ops.com/guides/random-encounters/"
+              "https://gta6ops.com/guides/random-encounters/",
+              "https://powerupgaming.co.uk/2026/11/23/gta-6-the-weirdest-things-you-can-discover-in-leonida/",
+              "https://gta6playertracker.com/en/encyclopedia/guides/random-encounters"
             ]
           },
           {
@@ -1237,11 +1250,12 @@ window.LEONIDA_DATA = [
             "confidence": "check",
             "encounterType": "ambient",
             "encounterRegion": "Leonida Keys",
-            "detail": "Leonida Keys — repère facultatif, disponibilité non garantie.",
+            "detail": "Lisière Keys / Grassrivers — repère facultatif, localisation précise incertaine.",
             "hint": "Observe les abords forestiers.",
-            "solution": "Une scène avec un sanglier est répertoriée sur la carte ; interaction et répétition non établies.",
+            "solution": "Une scène avec un sanglier est répertoriée près des Grassrivers ; interaction et répétition non établies.",
             "sources": [
-              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/"
+              "https://ffr.community/carte-gta-6/categorie/evenements-aleatoires/",
+              "https://leonidex.app/routes/random-events/"
             ]
           }
         ]
